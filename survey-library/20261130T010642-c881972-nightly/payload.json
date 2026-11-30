@@ -1,0 +1,46 @@
+{
+  "content": "⚠️ survey-library nightly\ncancelled: 1 scenario not measured\nrun: <https://github.com/surveyjs/surveyjs-performance-monitor/actions/runs/46332857862>",
+  "embeds": [
+    {
+      "title": "Builds",
+      "description": "**today** [c881972fd](https://github.com/surveyjs/survey-library/commit/c881972fd1d69372300e18b43218cd3dc69e00d0) · 29.11.2026\n**yesterday** [64a5757ab](https://github.com/surveyjs/survey-library/commit/64a5757abeb973fb464603689d7290ee60f25fa7) · 27.11.2026\n**week** [12123f42f](https://github.com/surveyjs/survey-library/commit/12123f42f38d113258d785cb42c7da49f0ee8abe) · 20.11.2026\n**month** [e8cb1c328](https://github.com/surveyjs/survey-library/commit/e8cb1c3287eadc6dda86e8c92b61994feee6b249) · 30.10.2026"
+    },
+    {
+      "title": "Commits since yesterday (1)",
+      "description": "[#12442](https://github.com/surveyjs/survey-library/pull/12442) fix(angular): expand and collapse element titles with Enter and Space"
+    }
+  ],
+  "allowed_mentions": {
+    "parse": []
+  },
+  "attachments": [
+    {
+      "id": 0,
+      "filename": "overview.png"
+    },
+    {
+      "id": 1,
+      "filename": "core.md"
+    },
+    {
+      "id": 2,
+      "filename": "react.md"
+    },
+    {
+      "id": 3,
+      "filename": "survey-js-ui.md"
+    },
+    {
+      "id": 4,
+      "filename": "vue3.md"
+    },
+    {
+      "id": 5,
+      "filename": "angular.md"
+    },
+    {
+      "id": 6,
+      "filename": "results.tar.gz"
+    }
+  ]
+}
