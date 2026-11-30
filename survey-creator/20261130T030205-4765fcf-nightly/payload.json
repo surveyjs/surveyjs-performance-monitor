@@ -1,0 +1,34 @@
+{
+  "content": "📊 survey-creator nightly\nrun: <https://github.com/surveyjs/surveyjs-performance-monitor/actions/runs/46344473543>",
+  "embeds": [
+    {
+      "title": "Builds",
+      "description": "**today** [4765fcfe2](https://github.com/surveyjs/survey-creator/commit/4765fcfe220c8888864c6ab1dafc8bc8943e299e) · 27.11.2026 · library [c881972fd](https://github.com/surveyjs/survey-library/commit/c881972fd1d69372300e18b43218cd3dc69e00d0)\n**yesterday** [4765fcfe2](https://github.com/surveyjs/survey-creator/commit/4765fcfe220c8888864c6ab1dafc8bc8943e299e) · 27.11.2026 · library [64a5757ab](https://github.com/surveyjs/survey-library/commit/64a5757abeb973fb464603689d7290ee60f25fa7)\n**week** [b59784acb](https://github.com/surveyjs/survey-creator/commit/b59784acbee739c000e61ced47d18f4cc35ea6c0) · 20.11.2026 · library [12123f42f](https://github.com/surveyjs/survey-library/commit/12123f42f38d113258d785cb42c7da49f0ee8abe)\n**month** [f35a77ad9](https://github.com/surveyjs/survey-creator/commit/f35a77ad91db049102ec678d0566fde819775674) · 30.10.2026 · library [e8cb1c328](https://github.com/surveyjs/survey-library/commit/e8cb1c3287eadc6dda86e8c92b61994feee6b249)"
+    },
+    {
+      "title": "survey-library commits since yesterday (1)",
+      "description": "[#12442](https://github.com/surveyjs/survey-library/pull/12442) fix(angular): expand and collapse element titles with Enter and Space"
+    }
+  ],
+  "allowed_mentions": {
+    "parse": []
+  },
+  "attachments": [
+    {
+      "id": 0,
+      "filename": "overview.png"
+    },
+    {
+      "id": 1,
+      "filename": "core.md"
+    },
+    {
+      "id": 2,
+      "filename": "react.md"
+    },
+    {
+      "id": 3,
+      "filename": "results.tar.gz"
+    }
+  ]
+}
