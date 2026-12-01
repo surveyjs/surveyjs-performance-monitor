@@ -1,0 +1,38 @@
+{
+  "content": "📊 survey-creator nightly\nrun: <https://github.com/surveyjs/surveyjs-performance-monitor/actions/runs/46565568430>",
+  "embeds": [
+    {
+      "title": "Builds",
+      "description": "**today** [6e046888c](https://github.com/surveyjs/survey-creator/commit/6e046888c49ba8f3e369f1031fe85654d204aa26) · 30.11.2026 · library [828a6242b](https://github.com/surveyjs/survey-library/commit/828a6242b31ac2d2c3115ddd36409798a8d126d2)\n**yesterday** [4765fcfe2](https://github.com/surveyjs/survey-creator/commit/4765fcfe220c8888864c6ab1dafc8bc8943e299e) · 27.11.2026 · library [c881972fd](https://github.com/surveyjs/survey-library/commit/c881972fd1d69372300e18b43218cd3dc69e00d0)\n**week** [fabd8cb85](https://github.com/surveyjs/survey-creator/commit/fabd8cb857672b42819205a82d4a47f4bd562400) · 23.11.2026 · library [df947bd94](https://github.com/surveyjs/survey-library/commit/df947bd94a698495e93e7ffdd56a0e758d95fe1b)\n**month** [404f677cf](https://github.com/surveyjs/survey-creator/commit/404f677cf225e1edfaa9cdb5a855369f36a6bd86) · 31.10.2026 · library [6b98a70db](https://github.com/surveyjs/survey-library/commit/6b98a70dbe5e2c515a642cf9efce148caccaa68d)"
+    },
+    {
+      "title": "Commits since yesterday (4)",
+      "description": "[#8223](https://github.com/surveyjs/survey-creator/pull/8223) fix(i18n): correct more mistranslated Indonesian strings\n[#8224](https://github.com/surveyjs/survey-creator/pull/8224) \\[library:12448\\] test(filter): find All Filters next to the search box, shown by default\n[23fb7511d](https://github.com/surveyjs/survey-creator/commit/23fb7511db8a5439c5050dc92de08c8db8f0ad75) updated survey-creator translation for master \\[azurepipelines skip\\]\n[#8220](https://github.com/surveyjs/survey-creator/pull/8220) Update Filter UI texts in the Property Grid"
+    },
+    {
+      "title": "survey-library commits since yesterday (14)",
+      "description": "[#12448](https://github.com/surveyjs/survey-library/pull/12448) \\[creator:8224\\] Feature/filter UI defaults\n[#12450](https://github.com/surveyjs/survey-library/pull/12450) refactor(survey-core): name the survey's value-changed notification for what it does\n[#12447](https://github.com/surveyjs/survey-library/pull/12447) fix(survey-core): a select question with showOtherItem keeps a value that matches a hidde…\n[d5156bcf1](https://github.com/surveyjs/survey-library/commit/d5156bcf122d1e1e79ef55659d4510aad92fb6a7) updated survey-library translation for master \\[azurepipelines skip\\]\n[#12439](https://github.com/surveyjs/survey-library/pull/12439) Update texts in the Filter UI\n[81b64d06a](https://github.com/surveyjs/survey-library/commit/81b64d06ae05f479371ca6d92668b8aae2d6b940) Fix unit test\n[#12445](https://github.com/surveyjs/survey-library/pull/12445) fix(survey-core): survey.data and mergeData set the comment of a question in a choice pan…\n[#12444](https://github.com/surveyjs/survey-library/pull/12444) refactor(survey-core): remove dead internal members\n+6 more"
+    }
+  ],
+  "allowed_mentions": {
+    "parse": []
+  },
+  "attachments": [
+    {
+      "id": 0,
+      "filename": "overview.png"
+    },
+    {
+      "id": 1,
+      "filename": "core.md"
+    },
+    {
+      "id": 2,
+      "filename": "react.md"
+    },
+    {
+      "id": 3,
+      "filename": "results.tar.gz"
+    }
+  ]
+}
