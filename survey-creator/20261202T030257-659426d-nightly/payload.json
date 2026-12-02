@@ -1,0 +1,38 @@
+{
+  "content": "📊 survey-creator nightly\nrun: <https://github.com/surveyjs/surveyjs-performance-monitor/actions/runs/46799615900>",
+  "embeds": [
+    {
+      "title": "Builds",
+      "description": "**today** [659426dd2](https://github.com/surveyjs/survey-creator/commit/659426dd23cae1a3c41b203c6e7e6233516181a9) · 01.12.2026 · library [a6a4bbd3b](https://github.com/surveyjs/survey-library/commit/a6a4bbd3bf0bc732515070ca0430cb7c781bd515)\n**yesterday** [6e046888c](https://github.com/surveyjs/survey-creator/commit/6e046888c49ba8f3e369f1031fe85654d204aa26) · 30.11.2026 · library [828a6242b](https://github.com/surveyjs/survey-library/commit/828a6242b31ac2d2c3115ddd36409798a8d126d2)\n**week** [c913841a6](https://github.com/surveyjs/survey-creator/commit/c913841a6d46afeda573e5012ca696ec81c3dc08) · 24.11.2026 · library [a38b04055](https://github.com/surveyjs/survey-library/commit/a38b040551b2584e348db04f7cb2573598412c50)\n**month** [404f677cf](https://github.com/surveyjs/survey-creator/commit/404f677cf225e1edfaa9cdb5a855369f36a6bd86) · 31.10.2026 · library [6b98a70db](https://github.com/surveyjs/survey-library/commit/6b98a70dbe5e2c515a642cf9efce148caccaa68d)"
+    },
+    {
+      "title": "Commits since yesterday (2)",
+      "description": "[#8226](https://github.com/surveyjs/survey-creator/pull/8226) fix(i18n): correct more mistranslated Indonesian strings\n[#8228](https://github.com/surveyjs/survey-creator/pull/8228) fix: stop issue intake from processing pull requests"
+    },
+    {
+      "title": "survey-library commits since yesterday (15)",
+      "description": "[#12472](https://github.com/surveyjs/survey-library/pull/12472) refactor(survey-core): rename getPresetByName to getPreset in the Filter API\n[#12473](https://github.com/surveyjs/survey-library/pull/12473) feat(survey-core): calculateOnComplete computes a calculated value once, at survey comple…\n[#12454](https://github.com/surveyjs/survey-library/pull/12454) Add doccomments for the Filter API\n[#12470](https://github.com/surveyjs/survey-library/pull/12470) Feature/filter api adjustments\n[#12469](https://github.com/surveyjs/survey-library/pull/12469) fix(survey-core): readOnlyMode \"view\" wraps a long value without spaces\n[#12468](https://github.com/surveyjs/survey-library/pull/12468) fix(survey-core): horizontalScroll no longer reserves an empty scrollbar around the matrix\n[#12456](https://github.com/surveyjs/survey-library/pull/12456) fix: stop issue intake from processing pull requests\n[#12451](https://github.com/surveyjs/survey-library/pull/12451) perf: count survey writes, dump and compare the state after each op, add a trigger-walk f…\n+7 more"
+    }
+  ],
+  "allowed_mentions": {
+    "parse": []
+  },
+  "attachments": [
+    {
+      "id": 0,
+      "filename": "overview.png"
+    },
+    {
+      "id": 1,
+      "filename": "core.md"
+    },
+    {
+      "id": 2,
+      "filename": "react.md"
+    },
+    {
+      "id": 3,
+      "filename": "results.tar.gz"
+    }
+  ]
+}
