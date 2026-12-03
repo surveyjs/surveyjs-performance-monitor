@@ -1,0 +1,46 @@
+{
+  "content": "📊 survey-library nightly\nrun: <https://github.com/surveyjs/surveyjs-performance-monitor/actions/runs/47010723395>",
+  "embeds": [
+    {
+      "title": "Builds",
+      "description": "**today** [9cecce62b](https://github.com/surveyjs/survey-library/commit/9cecce62bd85eb5ec57b4c697b7cc9c80714a3e3) · 02.12.2026\n**yesterday** [a6a4bbd3b](https://github.com/surveyjs/survey-library/commit/a6a4bbd3bf0bc732515070ca0430cb7c781bd515) · 01.12.2026\n**week** [4ca360a52](https://github.com/surveyjs/survey-library/commit/4ca360a522219674bb7fbfd97928140b74a9e6b9) · 25.11.2026\n**month** [0c9e2a048](https://github.com/surveyjs/survey-library/commit/0c9e2a048067efd8101787ed7715f8522b79dab8) · 02.11.2026"
+    },
+    {
+      "title": "Commits since yesterday (7)",
+      "description": "[9cecce62b](https://github.com/surveyjs/survey-library/commit/9cecce62bd85eb5ec57b4c697b7cc9c80714a3e3) Release: 3.3.0 \\[azurepipelines skip\\]\n[03ad96fdb](https://github.com/surveyjs/survey-library/commit/03ad96fdb48232c9a8124da860b414be30b17167) updated survey-library docs \\[azurepipelines skip\\]\n[#12480](https://github.com/surveyjs/survey-library/pull/12480) fix(survey-core): getOriginalProperty finds properties inherited by a matrix column from …\n[#12478](https://github.com/surveyjs/survey-library/pull/12478) Records Model: Add doccomments for \\`filterExpression\\` and \\`getDataView\\`\n[#12477](https://github.com/surveyjs/survey-library/pull/12477) fix(survey-core): keep shadcn title sizes when Tailwind drops unused theme variables (\\#12…\n[#12476](https://github.com/surveyjs/survey-library/pull/12476) Add survey model runOnCompleteCalculations() function\n[#12463](https://github.com/surveyjs/survey-library/pull/12463) fix(survey-core): center Yes/No matrix cells in every displayMode (\\#12425)"
+    }
+  ],
+  "allowed_mentions": {
+    "parse": []
+  },
+  "attachments": [
+    {
+      "id": 0,
+      "filename": "overview.png"
+    },
+    {
+      "id": 1,
+      "filename": "core.md"
+    },
+    {
+      "id": 2,
+      "filename": "react.md"
+    },
+    {
+      "id": 3,
+      "filename": "survey-js-ui.md"
+    },
+    {
+      "id": 4,
+      "filename": "vue3.md"
+    },
+    {
+      "id": 5,
+      "filename": "angular.md"
+    },
+    {
+      "id": 6,
+      "filename": "results.tar.gz"
+    }
+  ]
+}
