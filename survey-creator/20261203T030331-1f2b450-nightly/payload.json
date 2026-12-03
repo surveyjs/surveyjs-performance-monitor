@@ -1,0 +1,38 @@
+{
+  "content": "⚠️ survey-creator nightly\ncancelled: 1 scenario not measured\nrun: <https://github.com/surveyjs/surveyjs-performance-monitor/actions/runs/47024637996>",
+  "embeds": [
+    {
+      "title": "Builds",
+      "description": "**today** [1f2b450b6](https://github.com/surveyjs/survey-creator/commit/1f2b450b624ec08d1479e167e7ffb30b10188751) · 02.12.2026 · library [9cecce62b](https://github.com/surveyjs/survey-library/commit/9cecce62bd85eb5ec57b4c697b7cc9c80714a3e3)\n**yesterday** [659426dd2](https://github.com/surveyjs/survey-creator/commit/659426dd23cae1a3c41b203c6e7e6233516181a9) · 01.12.2026 · library [a6a4bbd3b](https://github.com/surveyjs/survey-library/commit/a6a4bbd3bf0bc732515070ca0430cb7c781bd515)\n**week** [692ca32b1](https://github.com/surveyjs/survey-creator/commit/692ca32b11e2f3919fb9b05e0520efa514804503) · 25.11.2026 · library [4ca360a52](https://github.com/surveyjs/survey-library/commit/4ca360a522219674bb7fbfd97928140b74a9e6b9)\n**month** [ac6ea09af](https://github.com/surveyjs/survey-creator/commit/ac6ea09afc5de1aefc7fe03fc1e37a5048971996) · 02.11.2026 · library [0c9e2a048](https://github.com/surveyjs/survey-library/commit/0c9e2a048067efd8101787ed7715f8522b79dab8)"
+    },
+    {
+      "title": "Commits since yesterday (7)",
+      "description": "[1f2b450b6](https://github.com/surveyjs/survey-creator/commit/1f2b450b624ec08d1479e167e7ffb30b10188751) Release: 3.3.0 \\[azurepipelines skip\\]\n[2c97f65ab](https://github.com/surveyjs/survey-creator/commit/2c97f65ab62bd006477eea22e07c2435fe663b53) updated survey-creator docs \\[azurepipelines skip\\]\n[#8231](https://github.com/surveyjs/survey-creator/pull/8231) Fix/pg filter presets icon\n[fa99c43e7](https://github.com/surveyjs/survey-creator/commit/fa99c43e77b9f02f6e8f0f1df7b3b9456a086950) updated survey-creator translation for master \\[azurepipelines skip\\]\n[#8230](https://github.com/surveyjs/survey-creator/pull/8230) Property Grid: Update some UI text for the Filter control\n[#8229](https://github.com/surveyjs/survey-creator/pull/8229) fix(i18n): correct mistranslated and broken Indonesian strings\n[#8227](https://github.com/surveyjs/survey-creator/pull/8227) fix(property-grid): show \"Display mode\" for Yes/No (Boolean) matrix columns fix \\#8215"
+    },
+    {
+      "title": "survey-library commits since yesterday (7)",
+      "description": "[9cecce62b](https://github.com/surveyjs/survey-library/commit/9cecce62bd85eb5ec57b4c697b7cc9c80714a3e3) Release: 3.3.0 \\[azurepipelines skip\\]\n[03ad96fdb](https://github.com/surveyjs/survey-library/commit/03ad96fdb48232c9a8124da860b414be30b17167) updated survey-library docs \\[azurepipelines skip\\]\n[#12480](https://github.com/surveyjs/survey-library/pull/12480) fix(survey-core): getOriginalProperty finds properties inherited by a matrix column from …\n[#12478](https://github.com/surveyjs/survey-library/pull/12478) Records Model: Add doccomments for \\`filterExpression\\` and \\`getDataView\\`\n[#12477](https://github.com/surveyjs/survey-library/pull/12477) fix(survey-core): keep shadcn title sizes when Tailwind drops unused theme variables (\\#12…\n[#12476](https://github.com/surveyjs/survey-library/pull/12476) Add survey model runOnCompleteCalculations() function\n[#12463](https://github.com/surveyjs/survey-library/pull/12463) fix(survey-core): center Yes/No matrix cells in every displayMode (\\#12425)"
+    }
+  ],
+  "allowed_mentions": {
+    "parse": []
+  },
+  "attachments": [
+    {
+      "id": 0,
+      "filename": "overview.png"
+    },
+    {
+      "id": 1,
+      "filename": "core.md"
+    },
+    {
+      "id": 2,
+      "filename": "react.md"
+    },
+    {
+      "id": 3,
+      "filename": "results.tar.gz"
+    }
+  ]
+}
