@@ -1,0 +1,43 @@
+{
+  "content": "📊 survey-creator nightly\nrun: <https://github.com/surveyjs/surveyjs-performance-monitor/actions/runs/47256137820>",
+  "embeds": [
+    {
+      "title": "Builds",
+      "description": "**today** [b17f22c4b](https://github.com/surveyjs/survey-creator/commit/b17f22c4bf764399ccd76e69d8eae4324b996e0a) · 03.12.2026 · library [c3da7ed80](https://github.com/surveyjs/survey-library/commit/c3da7ed80fa869b31092436379bab328e9b09d04)\n**yesterday** [1f2b450b6](https://github.com/surveyjs/survey-creator/commit/1f2b450b624ec08d1479e167e7ffb30b10188751) · 02.12.2026 · library [9cecce62b](https://github.com/surveyjs/survey-library/commit/9cecce62bd85eb5ec57b4c697b7cc9c80714a3e3)\n**week** [b6eb4e787](https://github.com/surveyjs/survey-creator/commit/b6eb4e78727c4136d955e842f55ac267a0542227) · 26.11.2026 · library [09cfe4293](https://github.com/surveyjs/survey-library/commit/09cfe4293f07991064d99382b7b468ad96b271f8)\n**month** [ae8ab546f](https://github.com/surveyjs/survey-creator/commit/ae8ab546f6718a0c433f998753098128daf8bf29) · 03.11.2026 · library [03417f690](https://github.com/surveyjs/survey-library/commit/03417f690dc7d266bba7b5df5911b8f544dbeb00)"
+    },
+    {
+      "title": "Commits since yesterday (6)",
+      "description": "[b17f22c4b](https://github.com/surveyjs/survey-creator/commit/b17f22c4bf764399ccd76e69d8eae4324b996e0a) updated survey-creator translation for master \\[azurepipelines skip\\]\n[#8246](https://github.com/surveyjs/survey-creator/pull/8246) feat(property-grid): show calculateOnComplete for calculated values\n[#8237](https://github.com/surveyjs/survey-creator/pull/8237) Fix/circular imports\n[#8244](https://github.com/surveyjs/survey-creator/pull/8244) Improve expand/collapse manager\n[#8235](https://github.com/surveyjs/survey-creator/pull/8235) fix(survey-core): inherited properties of a matrix column with a specialized cell type\n[#8243](https://github.com/surveyjs/survey-creator/pull/8243) Stop disabling lazy rendering after adding a question \\[library:12489\\]"
+    },
+    {
+      "title": "survey-library commits since yesterday (11)",
+      "description": "[#12471](https://github.com/surveyjs/survey-library/pull/12471) perf(survey-core): paged dynamic panel/matrix skips record walks that nothing changed\n[#12490](https://github.com/surveyjs/survey-library/pull/12490) perf(survey-core): a value lookup copies the path array, not its items\n[#12495](https://github.com/surveyjs/survey-library/pull/12495) fix(survey-core): a random row order no longer reorders a matrix's rows in its JSON, fix …\n[#12493](https://github.com/surveyjs/survey-library/pull/12493) fix(survey-core): center the choices of a transposed matrix column shown in multiple colu…\n[#12496](https://github.com/surveyjs/survey-library/pull/12496) update multitext labels rtl\n[#12494](https://github.com/surveyjs/survey-library/pull/12494) fix(survey-core): scroll to a rendered element without waiting for the render timeout\n[#12474](https://github.com/surveyjs/survey-library/pull/12474) fix(survey-core): a paged dynamic panel or matrix keeps the state the unpaged one keeps\n[#12481](https://github.com/surveyjs/survey-library/pull/12481) build: fail the build and a test on a runtime import cycle\n+3 more"
+    },
+    {
+      "title": "react · 3 faster vs yesterday",
+      "description": "`huge/tabs/logic` 1663 ms · y 🟢 −30% · w 🟢 −30% · m 🟢 −11%\n`huge/select/element@q3978` 288 ms · y 🟢 −26% · w 🟢 −26% · m 🟢 −39%\n`huge/edit/add-question` 151 ms · y 🟢 −15% · w 🟢 −15% · m 🟢 −55%",
+      "color": 6266484
+    }
+  ],
+  "allowed_mentions": {
+    "parse": []
+  },
+  "attachments": [
+    {
+      "id": 0,
+      "filename": "overview.png"
+    },
+    {
+      "id": 1,
+      "filename": "core.md"
+    },
+    {
+      "id": 2,
+      "filename": "react.md"
+    },
+    {
+      "id": 3,
+      "filename": "results.tar.gz"
+    }
+  ]
+}
