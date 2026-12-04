@@ -1,0 +1,51 @@
+{
+  "content": "📊 survey-library nightly\nrun: <https://github.com/surveyjs/surveyjs-performance-monitor/actions/runs/47243594995>",
+  "embeds": [
+    {
+      "title": "Builds",
+      "description": "**today** [c3da7ed80](https://github.com/surveyjs/survey-library/commit/c3da7ed80fa869b31092436379bab328e9b09d04) · 03.12.2026\n**yesterday** [9cecce62b](https://github.com/surveyjs/survey-library/commit/9cecce62bd85eb5ec57b4c697b7cc9c80714a3e3) · 02.12.2026\n**week** [09cfe4293](https://github.com/surveyjs/survey-library/commit/09cfe4293f07991064d99382b7b468ad96b271f8) · 26.11.2026\n**month** [03417f690](https://github.com/surveyjs/survey-library/commit/03417f690dc7d266bba7b5df5911b8f544dbeb00) · 03.11.2026"
+    },
+    {
+      "title": "Commits since yesterday (11)",
+      "description": "[#12471](https://github.com/surveyjs/survey-library/pull/12471) perf(survey-core): paged dynamic panel/matrix skips record walks that nothing changed\n[#12490](https://github.com/surveyjs/survey-library/pull/12490) perf(survey-core): a value lookup copies the path array, not its items\n[#12495](https://github.com/surveyjs/survey-library/pull/12495) fix(survey-core): a random row order no longer reorders a matrix's rows in its JSON, fix …\n[#12493](https://github.com/surveyjs/survey-library/pull/12493) fix(survey-core): center the choices of a transposed matrix column shown in multiple colu…\n[#12496](https://github.com/surveyjs/survey-library/pull/12496) update multitext labels rtl\n[#12494](https://github.com/surveyjs/survey-library/pull/12494) fix(survey-core): scroll to a rendered element without waiting for the render timeout\n[#12474](https://github.com/surveyjs/survey-library/pull/12474) fix(survey-core): a paged dynamic panel or matrix keeps the state the unpaged one keeps\n[#12481](https://github.com/surveyjs/survey-library/pull/12481) build: fail the build and a test on a runtime import cycle\n[#12486](https://github.com/surveyjs/survey-library/pull/12486) perf(survey-core): build a matrix's rendered rows without re-marking the stripes per row\n[#12487](https://github.com/surveyjs/survey-library/pull/12487) Feature/option   do not hide dropdown popup on scroll\n[#12489](https://github.com/surveyjs/survey-library/pull/12489) Fix row's isNeedRender if element was inserted in design mode"
+    },
+    {
+      "title": "core · 1 faster vs yesterday",
+      "description": "`records-10k/load/data` 1092 ms · y 🟢 −13% · w 🟢 −15% · m 🟢 −47%",
+      "color": 6266484
+    }
+  ],
+  "allowed_mentions": {
+    "parse": []
+  },
+  "attachments": [
+    {
+      "id": 0,
+      "filename": "overview.png"
+    },
+    {
+      "id": 1,
+      "filename": "core.md"
+    },
+    {
+      "id": 2,
+      "filename": "react.md"
+    },
+    {
+      "id": 3,
+      "filename": "survey-js-ui.md"
+    },
+    {
+      "id": 4,
+      "filename": "vue3.md"
+    },
+    {
+      "id": 5,
+      "filename": "angular.md"
+    },
+    {
+      "id": 6,
+      "filename": "results.tar.gz"
+    }
+  ]
+}
