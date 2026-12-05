@@ -1,0 +1,46 @@
+{
+  "content": "📊 survey-library nightly\nrun: <https://github.com/surveyjs/surveyjs-performance-monitor/actions/runs/47459073022>",
+  "embeds": [
+    {
+      "title": "Builds",
+      "description": "**today** [77af82893](https://github.com/surveyjs/survey-library/commit/77af82893420fc9b94e80851e52660be91847aab) · 04.12.2026\n**yesterday** [c3da7ed80](https://github.com/surveyjs/survey-library/commit/c3da7ed80fa869b31092436379bab328e9b09d04) · 03.12.2026\n**week** [64a5757ab](https://github.com/surveyjs/survey-library/commit/64a5757abeb973fb464603689d7290ee60f25fa7) · 27.11.2026\n**month** [6aea7018b](https://github.com/surveyjs/survey-library/commit/6aea7018bae10717b5e6d5789058c98948390ca9) · 04.11.2026"
+    },
+    {
+      "title": "Commits since yesterday (3)",
+      "description": "[#12500](https://github.com/surveyjs/survey-library/pull/12500) feat(survey-core): export Scope and ValueScope from the public entry\n[0f06a5903](https://github.com/surveyjs/survey-library/commit/0f06a5903054c98e04911c62e9cbfc5fb8ce4b77) updated survey-library translation for master \\[azurepipelines skip\\]\n[#12498](https://github.com/surveyjs/survey-library/pull/12498) fix(popup): give the dialog close button an accessible name"
+    }
+  ],
+  "allowed_mentions": {
+    "parse": []
+  },
+  "attachments": [
+    {
+      "id": 0,
+      "filename": "overview.png"
+    },
+    {
+      "id": 1,
+      "filename": "core.md"
+    },
+    {
+      "id": 2,
+      "filename": "react.md"
+    },
+    {
+      "id": 3,
+      "filename": "survey-js-ui.md"
+    },
+    {
+      "id": 4,
+      "filename": "vue3.md"
+    },
+    {
+      "id": 5,
+      "filename": "angular.md"
+    },
+    {
+      "id": 6,
+      "filename": "results.tar.gz"
+    }
+  ]
+}
