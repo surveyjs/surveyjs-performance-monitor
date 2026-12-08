@@ -1,0 +1,38 @@
+{
+  "content": "📊 survey-creator nightly\nrun: <https://github.com/surveyjs/surveyjs-performance-monitor/actions/runs/47975550158>",
+  "embeds": [
+    {
+      "title": "Builds",
+      "description": "**today** [168ca921b](https://github.com/surveyjs/survey-creator/commit/168ca921b25e303396d4dcd341f380d0bce5c93a) · 07.12.2026 · library [9856bbbe4](https://github.com/surveyjs/survey-library/commit/9856bbbe408f721cad6e1dd2bfa53be6ce6517f9)\n**yesterday** [9ca5473c9](https://github.com/surveyjs/survey-creator/commit/9ca5473c951d2641a0b991882de2a48d6eb79154) · 04.12.2026 · library [77af82893](https://github.com/surveyjs/survey-library/commit/77af82893420fc9b94e80851e52660be91847aab)\n**week** [6e046888c](https://github.com/surveyjs/survey-creator/commit/6e046888c49ba8f3e369f1031fe85654d204aa26) · 30.11.2026 · library [828a6242b](https://github.com/surveyjs/survey-library/commit/828a6242b31ac2d2c3115ddd36409798a8d126d2)\n**month** [3056cea2c](https://github.com/surveyjs/survey-creator/commit/3056cea2cb41dce6fee33da4ec24b35cf9941a49) · 06.11.2026 · library [15cd3bdca](https://github.com/surveyjs/survey-library/commit/15cd3bdcaa9ce3188dd362d48027d639feacc0d5)"
+    },
+    {
+      "title": "Commits since yesterday (3)",
+      "description": "[#8258](https://github.com/surveyjs/survey-creator/pull/8258) Fix dragged item in presets\n[#8257](https://github.com/surveyjs/survey-creator/pull/8257) fix(i18n): correct mistranslated Korean strings\n[#8255](https://github.com/surveyjs/survey-creator/pull/8255) feat(creator): ICreatorPlugin.onReadOnlyChanged hook; the translation tab follows creator…"
+    },
+    {
+      "title": "survey-library commits since yesterday (12)",
+      "description": "[9856bbbe4](https://github.com/surveyjs/survey-library/commit/9856bbbe408f721cad6e1dd2bfa53be6ce6517f9) Merge branch 'master' of <https://github.com/surveyjs/survey-library>\n[03fd31115](https://github.com/surveyjs/survey-library/commit/03fd31115bd526af32f90b9e4d05c1af27b8046c) fix(survey-core): element toolbars take action ids from the survey\n[#12507](https://github.com/surveyjs/survey-library/pull/12507) fix(survey-core): a paged matrix or dynamic panel reads a record without a row through it…\n[#12511](https://github.com/surveyjs/survey-library/pull/12511) Disable animation while filtering and sorting panels\n[#12505](https://github.com/surveyjs/survey-library/pull/12505) fix(matrix): read a cell's answer by the column valueName on build\n[#12510](https://github.com/surveyjs/survey-library/pull/12510) fix(survey-core): correct Korean (ko) auto-translated strings\n[#12509](https://github.com/surveyjs/survey-library/pull/12509) refactor(linter): extract the name fixer and export it for Creator\n[#12508](https://github.com/surveyjs/survey-library/pull/12508) fix(survey-core): a lazy-loaded page keeps the dropdown popup height\n+4 more"
+    }
+  ],
+  "allowed_mentions": {
+    "parse": []
+  },
+  "attachments": [
+    {
+      "id": 0,
+      "filename": "overview.png"
+    },
+    {
+      "id": 1,
+      "filename": "core.md"
+    },
+    {
+      "id": 2,
+      "filename": "react.md"
+    },
+    {
+      "id": 3,
+      "filename": "results.tar.gz"
+    }
+  ]
+}
