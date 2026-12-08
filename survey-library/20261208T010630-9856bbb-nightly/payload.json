@@ -1,0 +1,71 @@
+{
+  "content": "📊 survey-library nightly\nrun: <https://github.com/surveyjs/surveyjs-performance-monitor/actions/runs/47959664207>",
+  "embeds": [
+    {
+      "title": "Builds",
+      "description": "**today** [9856bbbe4](https://github.com/surveyjs/survey-library/commit/9856bbbe408f721cad6e1dd2bfa53be6ce6517f9) · 07.12.2026\n**yesterday** [77af82893](https://github.com/surveyjs/survey-library/commit/77af82893420fc9b94e80851e52660be91847aab) · 04.12.2026\n**week** [828a6242b](https://github.com/surveyjs/survey-library/commit/828a6242b31ac2d2c3115ddd36409798a8d126d2) · 30.11.2026\n**month** [15cd3bdca](https://github.com/surveyjs/survey-library/commit/15cd3bdcaa9ce3188dd362d48027d639feacc0d5) · 07.11.2026"
+    },
+    {
+      "title": "Commits since yesterday (12)",
+      "description": "[9856bbbe4](https://github.com/surveyjs/survey-library/commit/9856bbbe408f721cad6e1dd2bfa53be6ce6517f9) Merge branch 'master' of <https://github.com/surveyjs/survey-library>\n[03fd31115](https://github.com/surveyjs/survey-library/commit/03fd31115bd526af32f90b9e4d05c1af27b8046c) fix(survey-core): element toolbars take action ids from the survey\n[#12507](https://github.com/surveyjs/survey-library/pull/12507) fix(survey-core): a paged matrix or dynamic panel reads a record without a row through it…\n[#12511](https://github.com/surveyjs/survey-library/pull/12511) Disable animation while filtering and sorting panels\n[#12505](https://github.com/surveyjs/survey-library/pull/12505) fix(matrix): read a cell's answer by the column valueName on build\n[#12510](https://github.com/surveyjs/survey-library/pull/12510) fix(survey-core): correct Korean (ko) auto-translated strings\n[#12509](https://github.com/surveyjs/survey-library/pull/12509) refactor(linter): extract the name fixer and export it for Creator\n[#12508](https://github.com/surveyjs/survey-library/pull/12508) fix(survey-core): a lazy-loaded page keeps the dropdown popup height\n[#12506](https://github.com/surveyjs/survey-library/pull/12506) fix(survey-core): linter and validatePropertyValues reject paneldynamic panelCount above …\n[#12503](https://github.com/surveyjs/survey-library/pull/12503) fix(expressions): keep a digit text answer as text in text parameters and pass-through re…\n[#12499](https://github.com/surveyjs/survey-library/pull/12499) perf(survey-core): a paged or filtered dynamic panel builds its view in one conditions pa…\n[#12497](https://github.com/surveyjs/survey-library/pull/12497) feat(survey-core): show calculateOnComplete in Creator's property grid"
+    },
+    {
+      "title": "core · 17 faster vs yesterday",
+      "description": "`records-10k/records/prev@orders` 125 ms · y 🟢 −28% · w 🟢 −28% · m 🟢 −25%\n`records-10k/records/sort-1@orders` 192 ms · y 🟢 −25% · w 🟢 −28% · m 🟢 −26%\n`records-10k/records/sort-reverse@orders` 198 ms · y 🟢 −24% · w 🟢 −27% · m 🟢 −24%\n`records-10k/records/last@orders` 121 ms · y 🟢 −24% · w 🟢 −30% · m 🟢 −28%\n`records-10k/records/sort-3@orders` 228 ms · y 🟢 −21% · w 🟢 −24% · m 🟢 −21%\n`records-10k/records/next@orders` 151 ms · y 🟢 −21% · w 🟢 −26% · m 🟢 −24%\n`records-10k/records/add-row@orders` 213 ms · y 🟢 −17% · w 🟢 −23% · m 🟢 −23%\n`records-10k/records/remove-row@orders` 634 ms · y 🟢 −15% · w 🟢 −20% · m 🟢 −56%\n… +9 in core.md",
+      "color": 6266484
+    },
+    {
+      "title": "react · 5 faster vs yesterday",
+      "description": "`records-10k/records/last@orders` 199 ms · y 🟢 −20% · w 🟢 −20% · m 🔴 heap: jsHeapGrowth 293.66 → 512.31\n`records-10k/records/next@orders` 199 ms · y 🟢 −19% · w 🟢 −21% · m 🟢 −16%\n`records-10k/records/sort-header@orders` 201 ms · y 🟢 −18% · w 🟢 −21% · m 🔴 heap: jsHeapGrowth 267.1 → 469.7\n`records-10k/records/add-row@orders` 433 ms · y 🟢 −16% · w 🟢 −20% · m 🟢 −18%\n`records-10k/load/paint` 2033 ms · y 🟢 −11% · w 🟢 −16% · m 🟢 −38%",
+      "color": 6266484
+    },
+    {
+      "title": "survey-js-ui · 6 faster vs yesterday",
+      "description": "`records-10k/records/next@orders` 328 ms · y 🟢 −20% · w 🟢 −21% · m 🟢 −18%\n`records-10k/records/last@orders` 195 ms · y 🟢 −20% · w 🟢 −22% · m 🔴 heap: jsHeapGrowth 271.01 → 491.48\n`records-10k/records/sort-header@orders` 290 ms · y 🟢 −17% · w 🟢 −20% · m 🟢 −21%\n`records-10k/records/add-row@orders` 328 ms · y 🟢 −16% · w 🟢 −20% · m 🟢 −18%\n`records-10k/records/edit-cell@orders` 243 ms · y 🟢 −14% · w 🟢 −20% · m 🟢 −20%\n`records-10k/load/paint` 1586 ms · y 🟢 −10% · w 🟢 −17% · m 🟢 −38%",
+      "color": 6266484
+    },
+    {
+      "title": "vue3 · 3 faster vs yesterday",
+      "description": "`records-10k/records/sort-header@orders` 224 ms · y 🟢 −19% · w 🟢 −22% · m 🔴 heap: jsHeapGrowth 310.74 → 621.19\n`records-10k/records/edit-cell@orders` 402 ms · y 🟢 −16% · w 🟢 −21% · m 🟢 −19%\n`records-10k/load/paint` 1171 ms · y 🟢 −9% · w 🟢 −17% · m 🟢 −39%",
+      "color": 6266484
+    },
+    {
+      "title": "angular · 2 faster vs yesterday",
+      "description": "`records-10k/records/sort-header@orders` 227 ms · y 🟢 −17% · w 🟢 −20% · m 🔴 heap: jsHeapGrowth 301.77 → 532.76\n`records-10k/records/edit-cell@orders` 255 ms · y 🟢 −15% · w 🟢 −18% · m 🟢 −34%",
+      "color": 6266484
+    }
+  ],
+  "allowed_mentions": {
+    "parse": []
+  },
+  "attachments": [
+    {
+      "id": 0,
+      "filename": "overview.png"
+    },
+    {
+      "id": 1,
+      "filename": "core.md"
+    },
+    {
+      "id": 2,
+      "filename": "react.md"
+    },
+    {
+      "id": 3,
+      "filename": "survey-js-ui.md"
+    },
+    {
+      "id": 4,
+      "filename": "vue3.md"
+    },
+    {
+      "id": 5,
+      "filename": "angular.md"
+    },
+    {
+      "id": 6,
+      "filename": "results.tar.gz"
+    }
+  ]
+}
