@@ -1,0 +1,34 @@
+{
+  "content": "📊 survey-creator nightly\nrun: <https://github.com/surveyjs/surveyjs-performance-monitor/actions/runs/48461204760>",
+  "embeds": [
+    {
+      "title": "Builds",
+      "description": "**today** [b9ff7b61a](https://github.com/surveyjs/survey-creator/commit/b9ff7b61a3f8c63f9fcdb66af537547ab65dbec1) · 08.12.2026 · library [8d09b798f](https://github.com/surveyjs/survey-library/commit/8d09b798f1cdc8de4f155e61ea3d46e82d69c1bc)\n**yesterday** [b9ff7b61a](https://github.com/surveyjs/survey-creator/commit/b9ff7b61a3f8c63f9fcdb66af537547ab65dbec1) · 08.12.2026 · library [897a2c54c](https://github.com/surveyjs/survey-library/commit/897a2c54c3219bb52d50d1c2e07ce8b1ad5756ae)\n**week** [1f2b450b6](https://github.com/surveyjs/survey-creator/commit/1f2b450b624ec08d1479e167e7ffb30b10188751) · 02.12.2026 · library [9cecce62b](https://github.com/surveyjs/survey-library/commit/9cecce62bd85eb5ec57b4c697b7cc9c80714a3e3)\n**month** [4c4b57d2d](https://github.com/surveyjs/survey-creator/commit/4c4b57d2d95fdc85418c83438e661753af3a3e11) · 09.11.2026 · library [d7f801866](https://github.com/surveyjs/survey-library/commit/d7f801866d9cca9cedf8ce155172020c9e52905c)"
+    },
+    {
+      "title": "survey-library commits since yesterday (4)",
+      "description": "[#12532](https://github.com/surveyjs/survey-library/pull/12532) Rename isObsolete property in function into into visible\n[#12531](https://github.com/surveyjs/survey-library/pull/12531) Update UI texts for custom functions\n[#12530](https://github.com/surveyjs/survey-library/pull/12530) feat(functions): mark a registered function as obsolete\n[#9266](https://github.com/surveyjs/survey-library/pull/9266) fix(angular, vue3): render the complete page between the header and footer layout contain…"
+    }
+  ],
+  "allowed_mentions": {
+    "parse": []
+  },
+  "attachments": [
+    {
+      "id": 0,
+      "filename": "overview.png"
+    },
+    {
+      "id": 1,
+      "filename": "core.md"
+    },
+    {
+      "id": 2,
+      "filename": "react.md"
+    },
+    {
+      "id": 3,
+      "filename": "results.tar.gz"
+    }
+  ]
+}
