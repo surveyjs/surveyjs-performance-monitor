@@ -1,0 +1,38 @@
+{
+  "content": "📊 survey-creator nightly\nrun: <https://github.com/surveyjs/surveyjs-performance-monitor/actions/runs/48702772391>",
+  "embeds": [
+    {
+      "title": "Builds",
+      "description": "**today** [141411698](https://github.com/surveyjs/survey-creator/commit/14141169856cfe269835010ab19c443fa829e217) · 10.12.2026 · library [eda3f9337](https://github.com/surveyjs/survey-library/commit/eda3f93378e2a9b32746693c560e2f4108b5b2cf)\n**yesterday** [b9ff7b61a](https://github.com/surveyjs/survey-creator/commit/b9ff7b61a3f8c63f9fcdb66af537547ab65dbec1) · 08.12.2026 · library [8d09b798f](https://github.com/surveyjs/survey-library/commit/8d09b798f1cdc8de4f155e61ea3d46e82d69c1bc)\n**week** [b17f22c4b](https://github.com/surveyjs/survey-creator/commit/b17f22c4bf764399ccd76e69d8eae4324b996e0a) · 03.12.2026 · library [c3da7ed80](https://github.com/surveyjs/survey-library/commit/c3da7ed80fa869b31092436379bab328e9b09d04)\n**month** [e8dbc17ab](https://github.com/surveyjs/survey-creator/commit/e8dbc17abafc1d5ada888694eebd33bcf8a48a59) · 10.11.2026 · library [4d2704f53](https://github.com/surveyjs/survey-library/commit/4d2704f53761b2864b3b81bb0b55104dd73e0182)"
+    },
+    {
+      "title": "Commits since yesterday (3)",
+      "description": "[#8268](https://github.com/surveyjs/survey-creator/pull/8268) Change the limit from 15M to 17M\n[e07a4c16c](https://github.com/surveyjs/survey-creator/commit/e07a4c16c4e3716a03059c35353333ce27f90261) updated survey-creator translation for master \\[azurepipelines skip\\]\n[#8266](https://github.com/surveyjs/survey-creator/pull/8266) feat(json-editor): add a Format JSON action and format the text when …"
+    },
+    {
+      "title": "survey-library commits since yesterday (2)",
+      "description": "[#12537](https://github.com/surveyjs/survey-library/pull/12537) feat(survey-core): function descriptions in the localization strings\n[03c90cd95](https://github.com/surveyjs/survey-library/commit/03c90cd95a88ddf4640a1d2d930fc9c7d5d4c38b) Hide other unneeded custom functions"
+    }
+  ],
+  "allowed_mentions": {
+    "parse": []
+  },
+  "attachments": [
+    {
+      "id": 0,
+      "filename": "overview.png"
+    },
+    {
+      "id": 1,
+      "filename": "core.md"
+    },
+    {
+      "id": 2,
+      "filename": "react.md"
+    },
+    {
+      "id": 3,
+      "filename": "results.tar.gz"
+    }
+  ]
+}
