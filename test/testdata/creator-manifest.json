@@ -29,6 +29,42 @@
         "suites": [
           "react"
         ]
+      },
+      {
+        "env": "PERF_LIB_UI_DIR",
+        "package": "survey-vue3-ui",
+        "cwd": "packages/survey-vue3-ui",
+        "commands": [
+          "npm run build"
+        ],
+        "dir": "packages/survey-vue3-ui/build",
+        "suites": [
+          "vue3"
+        ]
+      },
+      {
+        "env": "PERF_LIB_UI_DIR",
+        "package": "survey-angular-ui",
+        "cwd": "packages/survey-angular-ui",
+        "commands": [
+          "npm run build"
+        ],
+        "dir": "packages/survey-angular-ui/build",
+        "suites": [
+          "angular"
+        ]
+      },
+      {
+        "env": "PERF_LIB_UI_DIR",
+        "package": "survey-js-ui",
+        "cwd": "packages/survey-js-ui",
+        "commands": [
+          "npm run build"
+        ],
+        "dir": "packages/survey-js-ui/build",
+        "suites": [
+          "survey-creator-js"
+        ]
       }
     ]
   },
@@ -70,6 +106,59 @@
       ],
       "suites": [
         "react"
+      ]
+    },
+    {
+      "env": "PERF_UI_DIR",
+      "cwd": "packages/survey-creator-vue",
+      "install": [
+        "npm install"
+      ],
+      "commands": [
+        "npm run build"
+      ],
+      "dir": "packages/survey-creator-vue/build",
+      "src": [
+        "packages/survey-creator-vue/src"
+      ],
+      "suites": [
+        "vue3"
+      ]
+    },
+    {
+      "env": "PERF_UI_DIR",
+      "cwd": "packages/survey-creator-angular",
+      "install": [
+        "npm install"
+      ],
+      "commands": [
+        "npm run build"
+      ],
+      "dir": "packages/survey-creator-angular/build",
+      "src": [
+        "packages/survey-creator-angular/src"
+      ],
+      "suites": [
+        "angular"
+      ]
+    },
+    {
+      "env": "PERF_UI_DIR",
+      "cwd": "packages/survey-creator-js",
+      "install": [
+        "npm install"
+      ],
+      "commands": [
+        "npm run build"
+      ],
+      "dir": "packages/survey-creator-js/build",
+      "src": [
+        "packages/survey-creator-js/src",
+        "packages/survey-creator-js/entries",
+        "packages/survey-creator-react/src"
+      ],
+      "suites": [
+        "survey-creator-js"
       ]
     }
   ],
@@ -143,15 +232,97 @@
         "-c",
         "playwright.perf.config.ts"
       ]
+    },
+    "vue3": {
+      "ids": [
+        "huge/designer/collapse-all",
+        "huge/designer/expand-all",
+        "huge/designer/object-selector",
+        "huge/edit/add-question",
+        "huge/load/paint",
+        "huge/select/element@q3978",
+        "huge/tabs/designer",
+        "huge/tabs/preview",
+        "huge/tabs/translation",
+        "typical/edit/title-type",
+        "typical/load/paint",
+        "typical/select/element@matrixdynamic1",
+        "typical/tabs/theme"
+      ],
+      "cwd": "packages/survey-creator-vue",
+      "script": "node_modules/@playwright/test/cli.js",
+      "args": [
+        "test",
+        "-c",
+        "playwright.perf.config.ts"
+      ]
+    },
+    "angular": {
+      "ids": [
+        "huge/designer/collapse-all",
+        "huge/designer/expand-all",
+        "huge/designer/object-selector",
+        "huge/edit/add-question",
+        "huge/load/paint",
+        "huge/select/element@q3978",
+        "huge/tabs/designer",
+        "huge/tabs/preview",
+        "huge/tabs/translation",
+        "typical/edit/title-type",
+        "typical/load/paint",
+        "typical/select/element@matrixdynamic1",
+        "typical/tabs/theme"
+      ],
+      "cwd": "packages/survey-creator-angular",
+      "script": "node_modules/@playwright/test/cli.js",
+      "args": [
+        "test",
+        "-c",
+        "playwright.perf.config.ts"
+      ]
+    },
+    "survey-creator-js": {
+      "ids": [
+        "huge/designer/collapse-all",
+        "huge/designer/expand-all",
+        "huge/designer/object-selector",
+        "huge/edit/add-question",
+        "huge/edit/property",
+        "huge/load/paint",
+        "huge/select/element@q3978",
+        "huge/tabs/designer",
+        "huge/tabs/json",
+        "huge/tabs/logic",
+        "huge/tabs/preview",
+        "huge/tabs/roundtrip",
+        "huge/tabs/translation",
+        "locales/tabs/translation",
+        "typical/edit/add-question",
+        "typical/edit/delete",
+        "typical/edit/property",
+        "typical/edit/title-type",
+        "typical/load/paint",
+        "typical/select/element@matrixdynamic1",
+        "typical/select/element@survey",
+        "typical/select/element@text1",
+        "typical/tabs/theme"
+      ],
+      "cwd": "packages/survey-creator-js",
+      "script": "node_modules/@playwright/test/cli.js",
+      "args": [
+        "test",
+        "-c",
+        "playwright.perf.config.ts"
+      ]
     }
   },
   "machine": {
-    "key": "linux-6-amd-epyc-rome-processor-16c-node24-chromiumnone",
-    "os": "linux-6",
-    "cpu": "AMD EPYC-Rome Processor",
-    "cores": 16,
-    "availableParallelism": 16,
-    "node": "24.15.0",
+    "key": "win32-10-intel-core-ultra-7-258v-8c-node24-chromiumnone",
+    "os": "win32-10",
+    "cpu": "Intel(R) Core(TM) Ultra 7 258V",
+    "cores": 8,
+    "availableParallelism": 8,
+    "node": "24.12.0",
     "chromium": null,
     "extra": ""
   }

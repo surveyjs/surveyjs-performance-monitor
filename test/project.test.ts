@@ -54,7 +54,7 @@ describe("the project config", () => {
     const c = loadProject(real, "survey-creator");
     expect(c.build).toBeNull();
     expect(c.library).toEqual({ repo: "https://github.com/surveyjs/survey-library", branch: "master" });
-    expect(c.tool).toEqual({ dirs: [".", "packages/survey-creator-core"], optional: ["perf/react19"] });
+    expect(c.tool).toEqual({ dirs: [".", "packages/survey-creator-core"], optional: ["perf/react19", "perf/vue3", "perf/angular"] });
     expect(c.discordEnv).toBe("PERF_DISCORD_WEBHOOK");
     expect(loadProject(real, "survey-library").library).toBeNull();
     expect(() => uiDir(c, "x")).toThrow("survey-creator has no build recipe");

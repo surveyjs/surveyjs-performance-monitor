@@ -299,9 +299,10 @@ describe("siblingStubs", () => {
     const T = fs.mkdtempSync(path.join(os.tmpdir(), "perf-stubs-"));
     try {
       const files = siblingStubs(path.join(T, "runner"), creatorManifest);
-      const core = path.join(T, "survey-library/packages/survey-core/build/package.json");
-      const react = path.join(T, "survey-library/packages/survey-react-ui/build/package.json");
-      expect(files.sort()).toEqual([core, react].sort());
+      const stub = (name: string): string => path.join(T, "survey-library/packages/" + name + "/build/package.json");
+      const core = stub("survey-core");
+      const react = stub("survey-react-ui");
+      expect(files.sort()).toEqual([core, react, stub("survey-vue3-ui"), stub("survey-angular-ui"), stub("survey-js-ui")].sort());
       expect(JSON.parse(fs.readFileSync(core, "utf8"))).toEqual({ name: "survey-core", version: "0.0.0", private: true });
       expect(JSON.parse(fs.readFileSync(react, "utf8")).name).toBe("survey-react-ui");
       expect(siblingStubs(path.join(T, "runner"), manifest)).toEqual([]);

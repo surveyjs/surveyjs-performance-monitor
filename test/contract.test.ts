@@ -58,11 +58,13 @@ describe("the creator contract 1", () => {
   const creatorJson = (): any => JSON.parse(fs.readFileSync(testdata("creator-manifest.json"), "utf8"));
   test("a real creator manifest is accepted", () => {
     const m = checkManifest(creatorJson(), "x", "creator");
-    expect(suitesOf(m)).toEqual(["core", "react"]);
+    expect(suitesOf(m)).toEqual(["core", "react", "vue3", "angular", "survey-creator-js"]);
     expect(isBrowser(m.suites.core)).toBe(false);
-    expect(isBrowser(m.suites.react)).toBe(true);
-    expect(m.library!.builds.map((b) => b.package)).toEqual(["survey-core", "survey-react-ui"]);
-    expect(m.builds!.map((b) => b.env)).toEqual(["PERF_CREATOR_CORE_DIR", "PERF_UI_DIR"]);
+    for (const suite of ["react", "vue3", "angular", "survey-creator-js"]) expect(isBrowser(m.suites[suite]), suite).toBe(true);
+    expect(m.library!.builds.map((b) => b.package)).toEqual(["survey-core", "survey-react-ui", "survey-vue3-ui", "survey-angular-ui", "survey-js-ui"]);
+    expect(m.library!.builds.map((b) => b.suites)).toEqual([undefined, ["react"], ["vue3"], ["angular"], ["survey-creator-js"]]);
+    expect(m.builds!.map((b) => b.env)).toEqual(["PERF_CREATOR_CORE_DIR", "PERF_UI_DIR", "PERF_UI_DIR", "PERF_UI_DIR", "PERF_UI_DIR"]);
+    expect(m.builds!.map((b) => b.suites)).toEqual([undefined, ["react"], ["vue3"], ["angular"], ["survey-creator-js"]]);
   });
   test("product and contract must match the project", () => {
     expect(() => checkManifest(creatorJson(), "x")).toThrow("x: product creator, the project expects survey-library");
@@ -75,7 +77,7 @@ describe("the creator contract 1", () => {
     bad((j) => { j.install = ["npm run -x"]; }, "x: unsupported command: npm run -x");
     bad((j) => { j.builds[0].env = "PERF_X"; }, "x: builds[0] is malformed");
     bad((j) => { j.builds[1].cwd = "../x"; }, "x: builds[1] is malformed");
-    bad((j) => { j.builds[1].suites = ["vue3"]; }, "x: builds[1] is malformed");
+    bad((j) => { j.builds[1].suites = ["vue4"]; }, "x: builds[1] is malformed");
     bad((j) => { j.library.layout = "nested"; }, "x: library is malformed");
     bad((j) => { j.library.repo = "../lib"; }, "x: library is malformed");
     bad((j) => { j.library.repo = ".."; }, "x: library is malformed");
@@ -88,6 +90,15 @@ describe("the creator contract 1", () => {
     bad((j) => { j.builds[1].env = "PERF_CREATOR_CORE_DIR"; }, "x: builds are malformed");
     bad((j) => { j.library.builds[1].env = "PERF_UI_DIR"; }, "x: builds are malformed");
     bad((j) => { j.library.builds[0].env = "PERF_LIB_UI_DIR"; }, "x: builds are malformed");
+  });
+  // A UI suite of its own: its library UI build and its creator UI build name it in `suites`, so each suite still gets
+  // one build per target variable (builds[2] and library.builds[2] are the vue3 suite's).
+  test("a target variable has one build per suite", () => {
+    const bad = (mutate: (j: any) => void): void => { const j = creatorJson(); mutate(j); expect(() => checkManifest(j, "x", "creator")).toThrow("x: builds are malformed"); };
+    bad((j) => { j.builds[2].suites = ["react", "vue3"]; });
+    bad((j) => { delete j.builds[2].suites; });
+    bad((j) => { j.library.builds[2].suites = ["vue3", "react"]; });
+    bad((j) => { delete j.library.builds[2].suites; });
   });
   test("parseCommand", () => {
     expect(parseCommand("npm install")).toEqual({ op: "install" });
