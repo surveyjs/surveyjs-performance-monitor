@@ -3,6 +3,6 @@
   "repo": "https://github.com/surveyjs/survey-creator",
   "branch": "master",
   "library": { "repo": "https://github.com/surveyjs/survey-library", "branch": "master" },
-  "tool": { "dirs": [".", "packages/survey-creator-core"], "optional": ["perf/react19"] },
+  "tool": { "dirs": [".", "packages/survey-creator-core"], "optional": ["perf/react19", "perf/vue3", "perf/angular"] },
   "discordEnv": "PERF_DISCORD_WEBHOOK"
 }
