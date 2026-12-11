@@ -144,14 +144,14 @@ function checkCreator(obj: any, from: string): void {
     throw new Error(from + ": library is malformed");
   }
   const names: Array<string> = [];
-  const envs: Array<string> = [];
+  const envs: Array<{ env: string, suites?: Array<string> }> = [];
   lib.builds.forEach((b: any, i: number) => {
     const what = "library.builds[" + i + "]";
     const ok = b && typeof b === "object" && TARGET_ENV.indexOf(b.env) >= 0 && typeof b.package === "string" && NAME_RE.test(b.package) && relPathOk(b.cwd) && relPathOk(b.dir) && strList(b.commands) && suiteNames(b.suites, known);
     if (!ok) throw new Error(from + ": " + what + " is malformed");
     commandList(b.commands, from, what + ".commands");
     names.push(b.package);
-    envs.push(b.env);
+    envs.push({ env: b.env, suites: b.suites });
   });
   commandList(obj.install, from, "install");
   if (!Array.isArray(obj.builds)) throw new Error(from + ": builds is malformed");
@@ -163,11 +163,14 @@ function checkCreator(obj: any, from: string): void {
     commandList(b.install, from, what + ".install");
     commandList(b.commands, from, what + ".commands");
     names.push(path.basename(b.cwd));
-    envs.push(b.env);
+    envs.push({ env: b.env, suites: b.suites });
   });
-  // A build name is a folder and a log name; a target variable has one build; the core library build must exist.
+  // A build name is a folder and a log name; a target variable has one build in each suite (a build without `suites`
+  // is in every suite: each UI suite has its own PERF_LIB_UI_DIR and PERF_UI_DIR); the core library build must exist.
   if (new Set(names).size !== names.length) throw new Error(from + ": builds are malformed");
-  if (new Set(envs).size !== envs.length || envs.indexOf("PERF_CORE_DIR") < 0) throw new Error(from + ": builds are malformed");
+  const perSuite = known.map((s: string) => envs.filter((e) => !e.suites || e.suites.indexOf(s) >= 0).map((e) => e.env));
+  if (perSuite.some((list: Array<string>) => new Set(list).size !== list.length)) throw new Error(from + ": builds are malformed");
+  if (!envs.some((e) => e.env === "PERF_CORE_DIR")) throw new Error(from + ": builds are malformed");
 }
 
 // Reads a manifest as the product's contract: the product first, then the contract and the schema, then the suites.
