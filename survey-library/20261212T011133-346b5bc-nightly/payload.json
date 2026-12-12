@@ -1,0 +1,71 @@
+{
+  "content": "📊 survey-library nightly\nrun: <https://github.com/surveyjs/surveyjs-performance-monitor/actions/runs/48911106080>",
+  "embeds": [
+    {
+      "title": "Builds",
+      "description": "**today** [346b5bc5b](https://github.com/surveyjs/survey-library/commit/346b5bc5be259a57436e9f264fd3cd31691f09ab) · 11.12.2026\n**yesterday** [eda3f9337](https://github.com/surveyjs/survey-library/commit/eda3f93378e2a9b32746693c560e2f4108b5b2cf) · 10.12.2026\n**week** [77af82893](https://github.com/surveyjs/survey-library/commit/77af82893420fc9b94e80851e52660be91847aab) · 04.12.2026\n**month** [146b23de8](https://github.com/surveyjs/survey-library/commit/146b23de877984df53557499b7d941c95bc27fcb) · 11.11.2026"
+    },
+    {
+      "title": "Commits since yesterday (8)",
+      "description": "[#12536](https://github.com/surveyjs/survey-library/pull/12536) fix(survey-core): place the RTL boolean thumb flush with the edge when labels differ in w…\n[#12545](https://github.com/surveyjs/survey-library/pull/12545) perf(survey-core): do not create a panel to hide a choice item without elements\n[#12543](https://github.com/surveyjs/survey-library/pull/12543) perf(survey-core): compare records by identity when a records walk is skipped whole\n[#12542](https://github.com/surveyjs/survey-library/pull/12542) perf(survey-core): build a nested Dynamic Matrix's rows on its panel's first render\n[#12541](https://github.com/surveyjs/survey-library/pull/12541) perf(survey-core): cheaper record walks on edits of a paged dynamic panel or matrix\n[#12540](https://github.com/surveyjs/survey-library/pull/12540) perf(survey-core): completing a paged dynamic panel builds a temporary panel only for rec…\n[#12539](https://github.com/surveyjs/survey-library/pull/12539) feat(text): theme the dataList arrow in the text input, fix of \\#8272\n[#12538](https://github.com/surveyjs/survey-library/pull/12538) perf(survey-core): dynamic panels and matrices skip the extra condition run after a build"
+    },
+    {
+      "title": "core · 18 faster vs yesterday",
+      "description": "`slotForm/answer/type` 310 ms · y 🟢 −34% · w 🟢 −35% · m 🟢 −49%\n`slotForm/load/data` 889 ms · y 🟢 −34% · w 🟢 −34% · m n/a\n`slotForm/load/merge` 246 ms · y 🟢 −31% · w 🟢 −31% · m 🟢 −58%\n`slotForm/load/model` 1697 ms · y 🟢 −29% · w 🟢 −29% · m 🟢 −34%\n`complexLogic/output/dispose` 48.8 ms · y 🟢 −28% · w 🟢 −27% · m 🟢 −24%\n`slotForm/load/data-again` 843 ms · y 🟢 −28% · w 🟢 −28% · m 🟢 −95%\n`slotForm/answer/screen` 118 ms · y 🟢 −25% · w 🟢 −27% · m 🟢 −53%\n`slotForm/answer/count-off` 660 ms · y 🟢 −25% · w 🟢 −24% · m 🟢 −84%\n… +10 in core.md",
+      "color": 6266484
+    },
+    {
+      "title": "react · 3 faster vs yesterday",
+      "description": "`complexLogic/answer/type` 432 ms · y 🟢 −14% · w 🟢 −13% · m 🟢 −24%\n`complexLogic/load/paint` 1302 ms · y 🟢 −13% · w 🟢 −11% · m 🟢 −16%\n`complexLogic/answer/first` 189 ms · y 🟢 −12% · w 🟢 −11% · m 🟢 −38%",
+      "color": 6266484
+    },
+    {
+      "title": "survey-js-ui · 1 faster vs yesterday",
+      "description": "`complexLogic/answer/type` 279 ms · y 🟢 −14% · w 🟢 −15% · m 🟢 −29%",
+      "color": 6266484
+    },
+    {
+      "title": "vue3 · 2 faster vs yesterday",
+      "description": "`complexLogic/answer/type` 270 ms · y 🟢 −12% · w 🔴 heap: blinkHeapGrowth -24.19 → -2.32 · m 🟢 −28%\n`complexLogic/load/paint` 2253 ms · y 🟢 −11% · w 🟢 −10% · m 🟢 −15%",
+      "color": 6266484
+    },
+    {
+      "title": "angular · 2 faster vs yesterday",
+      "description": "`complexLogic/answer/type` 293 ms · y 🟢 −13% · w 🟢 −14% · m 🟢 −31%\n`complexLogic/load/paint` 1822 ms · y 🟢 −10% · w −9% · m 🟢 −15%",
+      "color": 6266484
+    }
+  ],
+  "allowed_mentions": {
+    "parse": []
+  },
+  "attachments": [
+    {
+      "id": 0,
+      "filename": "overview.png"
+    },
+    {
+      "id": 1,
+      "filename": "core.md"
+    },
+    {
+      "id": 2,
+      "filename": "react.md"
+    },
+    {
+      "id": 3,
+      "filename": "survey-js-ui.md"
+    },
+    {
+      "id": 4,
+      "filename": "vue3.md"
+    },
+    {
+      "id": 5,
+      "filename": "angular.md"
+    },
+    {
+      "id": 6,
+      "filename": "results.tar.gz"
+    }
+  ]
+}
