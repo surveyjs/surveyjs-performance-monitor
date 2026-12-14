@@ -1,0 +1,42 @@
+{
+  "content": "📊 survey-library nightly\nrun: <https://github.com/surveyjs/surveyjs-performance-monitor/actions/runs/49190443274>",
+  "embeds": [
+    {
+      "title": "Builds",
+      "description": "**today** [346b5bc5b](https://github.com/surveyjs/survey-library/commit/346b5bc5be259a57436e9f264fd3cd31691f09ab) · 11.12.2026\n**yesterday** [346b5bc5b](https://github.com/surveyjs/survey-library/commit/346b5bc5be259a57436e9f264fd3cd31691f09ab) · 11.12.2026 · = today\n**week** [77af82893](https://github.com/surveyjs/survey-library/commit/77af82893420fc9b94e80851e52660be91847aab) · 04.12.2026\n**month** [5f275a7d8](https://github.com/surveyjs/survey-library/commit/5f275a7d8daa4ae5a499c5d5302964474fd78e62) · 13.11.2026"
+    }
+  ],
+  "allowed_mentions": {
+    "parse": []
+  },
+  "attachments": [
+    {
+      "id": 0,
+      "filename": "overview.png"
+    },
+    {
+      "id": 1,
+      "filename": "core.md"
+    },
+    {
+      "id": 2,
+      "filename": "react.md"
+    },
+    {
+      "id": 3,
+      "filename": "survey-js-ui.md"
+    },
+    {
+      "id": 4,
+      "filename": "vue3.md"
+    },
+    {
+      "id": 5,
+      "filename": "angular.md"
+    },
+    {
+      "id": 6,
+      "filename": "results.tar.gz"
+    }
+  ]
+}

@@ -1,0 +1,6156 @@
+{
+  "project": "survey-library",
+  "runId": "20261214T011527-346b5bc-nightly",
+  "kind": "nightly",
+  "start": "2026-12-14T01:15:27.165Z",
+  "repeats": 5,
+  "specs": [
+    {
+      "role": "today",
+      "sha": "346b5bc5be259a57436e9f264fd3cd31691f09ab",
+      "date": "2026-12-11T15:09:49+02:00"
+    },
+    {
+      "role": "yesterday",
+      "sha": "346b5bc5be259a57436e9f264fd3cd31691f09ab",
+      "date": "2026-12-11T15:09:49+02:00",
+      "sameAs": "today"
+    },
+    {
+      "role": "week",
+      "sha": "77af82893420fc9b94e80851e52660be91847aab",
+      "date": "2026-12-04T15:02:41+02:00"
+    },
+    {
+      "role": "month",
+      "sha": "5f275a7d8daa4ae5a499c5d5302964474fd78e62",
+      "date": "2026-11-13T17:36:08+03:00"
+    }
+  ],
+  "cells": [
+    {
+      "suite": "core",
+      "id": "calculations/answer/first",
+      "role": "today",
+      "median": 34.72
+    },
+    {
+      "suite": "core",
+      "id": "calculations/answer/first",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "calculations/answer/first",
+      "role": "week",
+      "median": 34.76,
+      "delta": 0.0034522439585731313,
+      "repeats": [
+        -0.022958442313281036,
+        0.008059873344847368,
+        -0.044713160854893186,
+        -0.04490022172948993,
+        0.004602991944764101
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "calculations/answer/first",
+      "role": "month",
+      "median": 70.44,
+      "delta": -0.5079500283929586,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.5167775732691491,
+        -0.5045428733674049,
+        -0.5134902411021814,
+        -0.5024140869071287,
+        -0.5156663417351344
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "calculations/answer/next3",
+      "role": "today",
+      "median": 86.70500000000001
+    },
+    {
+      "suite": "core",
+      "id": "calculations/answer/next3",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "calculations/answer/next3",
+      "role": "week",
+      "median": 88.1,
+      "delta": -0.02712826333711693,
+      "repeats": [
+        0.024122556305018916,
+        -0.037803056417327396,
+        -0.0624930377631725,
+        -0.07831944285877379,
+        -0.04394868934746243
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "calculations/answer/next3",
+      "role": "month",
+      "median": 203.08,
+      "delta": -0.5726807169588339,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.5665872514221811,
+        -0.5890987329667703,
+        -0.5737247023080316,
+        -0.5593632215830193,
+        -0.5980801750721177
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "calculations/load/model",
+      "role": "today",
+      "median": 217.17
+    },
+    {
+      "suite": "core",
+      "id": "calculations/load/model",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "calculations/load/model",
+      "role": "week",
+      "median": 212.17,
+      "delta": 0.025357025027101132,
+      "repeats": [
+        0.02041865246238661,
+        0.06742111825069541,
+        0.03404031215588632,
+        0.03865466603505441,
+        0.014846585285384295
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "calculations/load/model",
+      "role": "month",
+      "median": 282.99,
+      "delta": -0.23749955828827873,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.22852208950928188,
+        -0.22864044903904224,
+        -0.2511341656409355,
+        -0.24015775758856261,
+        -0.22697694157589465
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "complexLogic/answer/first",
+      "role": "today",
+      "median": 243.925
+    },
+    {
+      "suite": "core",
+      "id": "complexLogic/answer/first",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "complexLogic/answer/first",
+      "role": "week",
+      "median": 271.73,
+      "delta": -0.10528833768814638,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.09438636115259913,
+        -0.07009398285093793,
+        -0.10974404042623298,
+        -0.11988508710544721,
+        -0.1234681485297906
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "complexLogic/answer/first",
+      "role": "month",
+      "median": 386.05,
+      "delta": -0.3676466778914649,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.3619100735665153,
+        -0.3710164034175899,
+        -0.3676466778914649,
+        -0.3753508420208501,
+        -0.3931783641029474
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "complexLogic/answer/next3",
+      "role": "today",
+      "median": 385.28
+    },
+    {
+      "suite": "core",
+      "id": "complexLogic/answer/next3",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "complexLogic/answer/next3",
+      "role": "week",
+      "median": 454.23,
+      "delta": -0.14723818329920968,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.14107279006144335,
+        -0.13205076096283253,
+        -0.1773415079572137,
+        -0.12826893691333785,
+        -0.13457390015906567
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "complexLogic/answer/next3",
+      "role": "month",
+      "median": 545.72,
+      "delta": -0.31164333357765894,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.3164764339466388,
+        -0.3241476287003051,
+        -0.3117815053141494,
+        -0.332495699070226,
+        -0.23418157448947308
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "complexLogic/load/design",
+      "role": "today",
+      "median": 895.395
+    },
+    {
+      "suite": "core",
+      "id": "complexLogic/load/design",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "complexLogic/load/design",
+      "role": "week",
+      "median": 1251.83,
+      "delta": -0.28036554484235077,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.28413418525292355,
+        -0.27890935584522547,
+        -0.29152515025614123,
+        -0.28444046724939664,
+        -0.2796545856865549
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "complexLogic/load/design",
+      "role": "month",
+      "median": 1252.19,
+      "delta": -0.28589111875993256,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.30910014457078117,
+        -0.3070533532981323,
+        -0.2830857298623415,
+        -0.28181876544795037,
+        -0.28197292007572117
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "complexLogic/load/model",
+      "role": "today",
+      "median": 2030.25
+    },
+    {
+      "suite": "core",
+      "id": "complexLogic/load/model",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "complexLogic/load/model",
+      "role": "week",
+      "median": 2649.64,
+      "delta": -0.2284008393593091,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.24798908574418776,
+        -0.2156873276070419,
+        -0.20617928997910795,
+        -0.2256721595836947,
+        -0.24836610993375519
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "complexLogic/load/model",
+      "role": "month",
+      "median": 2737.62,
+      "delta": -0.2660887924547599,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.23860011533099268,
+        -0.29530310936928683,
+        -0.2561522370929824,
+        -0.2691139748099812,
+        -0.24306651136045299
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "complexLogic/output/data",
+      "role": "today",
+      "median": 0.34
+    },
+    {
+      "suite": "core",
+      "id": "complexLogic/output/data",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "complexLogic/output/data",
+      "role": "week",
+      "median": 0.34,
+      "delta": 0,
+      "repeats": [
+        0.030303030303030276,
+        0,
+        -0.05555555555555547,
+        0.06896551724137945,
+        -0.052631578947368474
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "complexLogic/output/data",
+      "role": "month",
+      "median": 0.35,
+      "delta": -0.02857142857142847,
+      "repeats": [
+        -0.08571428571428563,
+        0.0588235294117645,
+        0.030303030303030276,
+        -0.08333333333333326,
+        -0.02777777777777779
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "complexLogic/output/dispose",
+      "role": "today",
+      "median": 38.455
+    },
+    {
+      "suite": "core",
+      "id": "complexLogic/output/dispose",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "complexLogic/output/dispose",
+      "role": "week",
+      "median": 53.29,
+      "delta": -0.2931131544379808,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.2880222841225626,
+        -0.3294251134644478,
+        -0.3177431328878991,
+        -0.3007239651011694,
+        -0.2783153101878202
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "complexLogic/output/dispose",
+      "role": "month",
+      "median": 52.63,
+      "delta": -0.2424472734182026,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.2749382481474445,
+        -0.23885668598840704,
+        -0.23469194312796215,
+        -0.277767711541946,
+        -0.1524326581749843
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "complexLogic/output/toJSON",
+      "role": "today",
+      "median": 67.97
+    },
+    {
+      "suite": "core",
+      "id": "complexLogic/output/toJSON",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "complexLogic/output/toJSON",
+      "role": "week",
+      "median": 74.1,
+      "delta": -0.08461538461538454,
+      "repeats": [
+        -0.15800240673886878,
+        -0.026271893244370292,
+        -0.04380707762557068,
+        -0.12197817378090892,
+        -0.02971102971102968
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "complexLogic/output/toJSON",
+      "role": "month",
+      "median": 76.13,
+      "delta": -0.1067910153684487,
+      "rerun": "unconfirmed",
+      "repeats": [
+        -0.08958360698804668,
+        -0.11584969444805615,
+        -0.10533228263724714,
+        -0.022868163658906093,
+        -0.15867059769498792
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "expressions/answer/first",
+      "role": "today",
+      "median": 1075.2649999999999
+    },
+    {
+      "suite": "core",
+      "id": "expressions/answer/first",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "expressions/answer/first",
+      "role": "week",
+      "median": 1123.95,
+      "delta": -0.007384670136571847,
+      "repeats": [
+        -0.046346117481219196,
+        -0.054392683523939445,
+        0.020594077701298286,
+        0.042272138304070506,
+        0.06588836325743941
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "expressions/answer/first",
+      "role": "month",
+      "median": 1106.73,
+      "delta": -0.08391387239886872,
+      "repeats": [
+        -0.06562184116345349,
+        -0.09309021979509846,
+        -0.11102289150177536,
+        -0.048711909587190405,
+        -0.07579084329511265
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "expressions/answer/next3",
+      "role": "today",
+      "median": 1771.155
+    },
+    {
+      "suite": "core",
+      "id": "expressions/answer/next3",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "expressions/answer/next3",
+      "role": "week",
+      "median": 1826.97,
+      "delta": -0.00942544212548646,
+      "repeats": [
+        -0.022476325199418445,
+        -0.10051431836942026,
+        0.029185125367515274,
+        0.06243583091376781,
+        0.02896422195165904
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "expressions/answer/next3",
+      "role": "month",
+      "median": 1840.95,
+      "delta": -0.04150574431679299,
+      "repeats": [
+        -0.015953651798406798,
+        -0.04492021942988744,
+        -0.05091087329466548,
+        -0.04606107332654119,
+        -0.058590927891906786
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "expressions/load/model",
+      "role": "today",
+      "median": 5188.610000000001
+    },
+    {
+      "suite": "core",
+      "id": "expressions/load/model",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "expressions/load/model",
+      "role": "week",
+      "median": 5304.33,
+      "delta": 0.01150380915214555,
+      "repeats": [
+        -0.051872568502562055,
+        0.03999537492050642,
+        0.01514558401371957,
+        0.011599919279385196,
+        0.062050787272347474
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "expressions/load/model",
+      "role": "month",
+      "median": 5012.94,
+      "delta": -0.018260741201769792,
+      "repeats": [
+        -0.07774611527958097,
+        -0.033790740170881794,
+        0.054321042466757063,
+        -0.05840761819350149,
+        -0.015046890165120064
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "large/load/design",
+      "role": "today",
+      "median": 789.375
+    },
+    {
+      "suite": "core",
+      "id": "large/load/design",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "large/load/design",
+      "role": "week",
+      "median": 797.78,
+      "delta": -0.006731179021785438,
+      "repeats": [
+        0.0016934801016088574,
+        0.017645320070427184,
+        -0.010341080817794723,
+        -0.007270174734889223,
+        0.002511024772945847
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "large/load/design",
+      "role": "month",
+      "median": 757.32,
+      "delta": 0.03806845190936459,
+      "repeats": [
+        0.03298963634925256,
+        0.040442043994651344,
+        0.025080267382493693,
+        0.04929689784417457,
+        0.049282469751176006
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "large/load/model",
+      "role": "today",
+      "median": 689.97
+    },
+    {
+      "suite": "core",
+      "id": "large/load/model",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "large/load/model",
+      "role": "week",
+      "median": 687.79,
+      "delta": 0.012096715567251781,
+      "repeats": [
+        0.06467090245569151,
+        0.010400907715582441,
+        -0.02478351746790075,
+        0.007107796728665683,
+        0.028090800336735056
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "large/load/model",
+      "role": "month",
+      "median": 791.44,
+      "delta": -0.13088800161730518,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.13188616141856502,
+        -0.11631135223249545,
+        -0.14129230459307018,
+        -0.12855049024562826,
+        -0.12598014919872402
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "large/output/data",
+      "role": "today",
+      "median": 0.08
+    },
+    {
+      "suite": "core",
+      "id": "large/output/data",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "large/output/data",
+      "role": "week",
+      "median": 0.08,
+      "delta": 0,
+      "repeats": [
+        -0.11111111111111105,
+        0,
+        0,
+        0,
+        0.1428571428571428
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "large/output/data",
+      "role": "month",
+      "median": 0.07,
+      "delta": 0.1428571428571428,
+      "repeats": [
+        0.1428571428571428,
+        0,
+        0.1428571428571428,
+        0.1428571428571428,
+        0.1428571428571428
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "large/output/dispose",
+      "role": "today",
+      "median": 45.730000000000004
+    },
+    {
+      "suite": "core",
+      "id": "large/output/dispose",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "large/output/dispose",
+      "role": "week",
+      "median": 46.83,
+      "delta": 0.0352338244714927,
+      "repeats": [
+        0.010210460512606767,
+        0.06514236410698881,
+        0.03342186808322256,
+        0.04066582385166462,
+        -0.05778424443982544
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "large/output/dispose",
+      "role": "month",
+      "median": 46.83,
+      "delta": -0.04954089259021999,
+      "repeats": [
+        0.01975308641975304,
+        -0.10550643086816724,
+        -0.06005165733964701,
+        -0.018720748829953116,
+        -0.011774967291757532
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "large/output/toJSON",
+      "role": "today",
+      "median": 146.635
+    },
+    {
+      "suite": "core",
+      "id": "large/output/toJSON",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "large/output/toJSON",
+      "role": "week",
+      "median": 144.67,
+      "delta": 0.014308426073132097,
+      "repeats": [
+        0.030180806675938587,
+        0.0043044547690624935,
+        0.02812720848056527,
+        -0.022775705913691935,
+        0.04786899013226953
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "large/output/toJSON",
+      "role": "month",
+      "median": 164.55,
+      "delta": -0.10914615618353085,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.12094953316653445,
+        -0.11534487997569143,
+        -0.1166908387720571,
+        -0.08854293359279986,
+        -0.07226777628197267
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "manyPages/load/model",
+      "role": "today",
+      "median": 735.635
+    },
+    {
+      "suite": "core",
+      "id": "manyPages/load/model",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "manyPages/load/model",
+      "role": "week",
+      "median": 742.98,
+      "delta": -0.01075399068615579,
+      "repeats": [
+        -0.012652652652652696,
+        -0.01166743100704093,
+        -0.004393019829415645,
+        -0.016898648376575287,
+        -0.019890038809831756
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "manyPages/load/model",
+      "role": "month",
+      "median": 774.99,
+      "delta": -0.050400650330972074,
+      "repeats": [
+        -0.07499451605827168,
+        -0.04286680717092073,
+        -0.03880635744404792,
+        -0.047509017855996705,
+        -0.06361092298452542
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "manyPages/pages/last",
+      "role": "today",
+      "median": 11.815000000000001
+    },
+    {
+      "suite": "core",
+      "id": "manyPages/pages/last",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "manyPages/pages/last",
+      "role": "week",
+      "median": 11.8,
+      "delta": 0.0012711864406780293,
+      "repeats": [
+        0.18774703557312256,
+        0.008333333333333304,
+        -0.31244707874682487,
+        -0.1333333333333333,
+        0.10721062618595845
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "manyPages/pages/last",
+      "role": "month",
+      "median": 11.55,
+      "delta": 0.02164502164502169,
+      "repeats": [
+        0.3819444444444442,
+        0.021114864864864913,
+        0.13465346534653477,
+        0.037489102005231034,
+        0.03175965665236036
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "manyPages/pages/locale",
+      "role": "today",
+      "median": 21.41
+    },
+    {
+      "suite": "core",
+      "id": "manyPages/pages/locale",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "manyPages/pages/locale",
+      "role": "week",
+      "median": 21.625,
+      "delta": -0.008554913294797628,
+      "repeats": [
+        -0.02411347517730489,
+        0.17117537313432818,
+        -0.03439035283608749,
+        -0.007438400743840057,
+        -0.030109489051094895
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "manyPages/pages/locale",
+      "role": "month",
+      "median": 21.35,
+      "delta": 0.0016393442622948395,
+      "repeats": [
+        0.004582951420714965,
+        0.026490066225165476,
+        -0.024571163653222095,
+        0.0009456264775415946,
+        -0.027126436781609198
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "manyPages/pages/next10",
+      "role": "today",
+      "median": 52.67
+    },
+    {
+      "suite": "core",
+      "id": "manyPages/pages/next10",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "manyPages/pages/next10",
+      "role": "week",
+      "median": 52.28,
+      "delta": 0.005929609793420054,
+      "repeats": [
+        0.032082442154384605,
+        -0.00556301553807792,
+        0.0020896656534954428,
+        0.0017107013875690136,
+        -0.00477646159724876
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "manyPages/pages/next10",
+      "role": "month",
+      "median": 52.595,
+      "delta": 0.0021865196311436907,
+      "repeats": [
+        0.0016984336667293931,
+        -0.010158013544018019,
+        0.027761599689380745,
+        0.04202670856245083,
+        -0.021816147678538123
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "manyPages/pages/prev",
+      "role": "today",
+      "median": 27.865000000000002
+    },
+    {
+      "suite": "core",
+      "id": "manyPages/pages/prev",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "manyPages/pages/prev",
+      "role": "week",
+      "median": 27.605,
+      "delta": 0.009599710197427891,
+      "repeats": [
+        -0.04843304843304841,
+        0.041902604756512085,
+        0.02124594886568243,
+        0.04555393586005829,
+        0.019292604501607746
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "manyPages/pages/prev",
+      "role": "month",
+      "median": 28.105,
+      "delta": -0.00996264009962633,
+      "repeats": [
+        0.011029411764705843,
+        -0.044328097731239025,
+        0.015362629510539572,
+        0.005712245626561918,
+        -0.016399286987522355
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "manyPages/pages/preview",
+      "role": "today",
+      "median": 1148.885
+    },
+    {
+      "suite": "core",
+      "id": "manyPages/pages/preview",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "manyPages/pages/preview",
+      "role": "week",
+      "median": 1172.57,
+      "delta": -0.01642545860801492,
+      "repeats": [
+        -0.021650166121297887,
+        -0.019384770205616686,
+        -0.0389863881516993,
+        0.05791205292390411,
+        -0.018261766184628825
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "manyPages/pages/preview",
+      "role": "month",
+      "median": 1146.45,
+      "delta": -0.014619041388634457,
+      "repeats": [
+        -0.04486967156725363,
+        -0.016380160631252583,
+        -0.00160692001299223,
+        0.032468637230584685,
+        -0.020995246194775108
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "manyPages/pages/validate",
+      "role": "today",
+      "median": 60.39
+    },
+    {
+      "suite": "core",
+      "id": "manyPages/pages/validate",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "manyPages/pages/validate",
+      "role": "week",
+      "median": 58.685,
+      "delta": 0.005708443384169648,
+      "repeats": [
+        0.06108486724222195,
+        0.01017416795999293,
+        -0.06436473348977534,
+        0.02248981760226676,
+        0.005085042959845687
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "manyPages/pages/validate",
+      "role": "month",
+      "median": 57.864999999999995,
+      "delta": 0.05357297157176211,
+      "repeats": [
+        -0.029257182901191392,
+        0.07172713593044633,
+        0.1629044394281416,
+        -0.05355954757152359,
+        0.09957325746799439
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/load/data",
+      "role": "today",
+      "median": 504.15999999999997
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/load/data",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/load/data",
+      "role": "week",
+      "median": 582.62,
+      "delta": -0.13645257629329577,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.20808397454165484,
+        -0.11491098444866665,
+        -0.16019796389483998,
+        -0.1332576383154418,
+        -0.13177205308352857
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/load/data",
+      "role": "month",
+      "median": 1249.67,
+      "delta": -0.5956772587963223,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.5976302483358935,
+        -0.5942802092373347,
+        -0.5962614130130355,
+        -0.5904982804127009,
+        -0.5969875888661285
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/load/model",
+      "role": "today",
+      "median": 100.955
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/load/model",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/load/model",
+      "role": "week",
+      "median": 99.15,
+      "delta": 0.021432173474533522,
+      "repeats": [
+        0.022873841193067346,
+        0.006993006993006867,
+        0.002953918865695071,
+        0.029554655870445368,
+        0.0012021638950110436
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/load/model",
+      "role": "month",
+      "median": 148.375,
+      "delta": -0.3202695871946083,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.32876249662253443,
+        -0.3140320928644589,
+        -0.30844420309530274,
+        -0.3229817839618203,
+        -0.3285714285714285
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/output/data",
+      "role": "today",
+      "median": 0.15
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/output/data",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/output/data",
+      "role": "week",
+      "median": 0.15,
+      "delta": 0,
+      "repeats": [
+        -0.06666666666666654,
+        0.0714285714285714,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/output/data",
+      "role": "month",
+      "median": 0.15,
+      "delta": 0,
+      "repeats": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/output/dispose",
+      "role": "today",
+      "median": 10.364999999999998
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/output/dispose",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/output/dispose",
+      "role": "week",
+      "median": 9.81,
+      "delta": 0.09785932721712531,
+      "repeats": [
+        -0.13544668587896258,
+        -0.17779868297271872,
+        0.26741573033707855,
+        -0.05216535433070857,
+        0.39686369119421006
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/output/dispose",
+      "role": "month",
+      "median": 7.6,
+      "delta": 0.3171052631578948,
+      "repeats": [
+        0.21584385763490221,
+        0.7769784172661873,
+        0.018614270941054833,
+        -0.2171052631578947,
+        -0.06462882096069855
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/output/toJSON",
+      "role": "today",
+      "median": 19.32
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/output/toJSON",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/output/toJSON",
+      "role": "week",
+      "median": 18.75,
+      "delta": 0.0391999999999999,
+      "repeats": [
+        -0.03853955375253537,
+        0.03240982749607957,
+        0.07078142695356737,
+        0.09723756906077341,
+        0.028769312733084584
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/output/toJSON",
+      "role": "month",
+      "median": 20.075,
+      "delta": -0.0396014943960149,
+      "repeats": [
+        -0.007209062821833201,
+        -0.03117268678871854,
+        -0.11318051575931232,
+        0.06807131280388967,
+        -0.07907662082514733
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/add-row@orders",
+      "role": "today",
+      "median": 210.72000000000003
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/add-row@orders",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/add-row@orders",
+      "role": "week",
+      "median": 255.98,
+      "delta": -0.17423236190327362,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.17414431082331172,
+        -0.2080615804641287,
+        -0.1457680872150645,
+        -0.19980422866092407,
+        -0.18180396449935488
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/add-row@orders",
+      "role": "month",
+      "median": 263.77,
+      "delta": -0.2016529552261439,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.18821597678325952,
+        -0.20500133216610217,
+        -0.2016529552261439,
+        -0.1896251419916698,
+        -0.2174765333433859
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/edit-cell@orders",
+      "role": "today",
+      "median": 273.795
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/edit-cell@orders",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/edit-cell@orders",
+      "role": "week",
+      "median": 308.22,
+      "delta": -0.12234767373953681,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.11104601965761896,
+        -0.14281106882538874,
+        -0.10941300203773074,
+        -0.15290912507045773,
+        -0.10539711544736652
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/edit-cell@orders",
+      "role": "month",
+      "median": 324.43,
+      "delta": -0.14748944302314837,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.14568928593281527,
+        -0.14588139926420163,
+        -0.14436565199888518,
+        -0.14741781157998035,
+        -0.14558042783073055
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/filter-change@orders",
+      "role": "today",
+      "median": 538.22
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/filter-change@orders",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/filter-change@orders",
+      "role": "week",
+      "median": 605.58,
+      "delta": -0.11215694045378,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.1060560859188544,
+        -0.12370303379100556,
+        -0.11078886310904879,
+        -0.11826055337013641,
+        -0.11191222570532922
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/filter-change@orders",
+      "role": "month",
+      "median": 620.06,
+      "delta": -0.1236493242589426,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.11252127400923906,
+        -0.11608184731695292,
+        -0.12985060147458294,
+        -0.1277009021735641,
+        -0.10839155223640895
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/filter-clear@orders",
+      "role": "today",
+      "median": 309.98
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/filter-clear@orders",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/filter-clear@orders",
+      "role": "week",
+      "median": 370.03,
+      "delta": -0.15150122963002988,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.11844985541712827,
+        -0.14336838627979953,
+        -0.15814756841366662,
+        -0.13061146566301218,
+        -0.15976585575425595
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/filter-clear@orders",
+      "role": "month",
+      "median": 359.19,
+      "delta": -0.15771597204821952,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.11644140386005897,
+        -0.15646449082504543,
+        -0.16388865622469773,
+        -0.17378640776699028,
+        -0.15530750831660844
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/filter-set@orders",
+      "role": "today",
+      "median": 350.245
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/filter-set@orders",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/filter-set@orders",
+      "role": "week",
+      "median": 392.2,
+      "delta": -0.10387557368689448,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.11228723003042274,
+        -0.11106828052321838,
+        -0.08368584679679947,
+        -0.10214765443448504,
+        -0.0971126579015209
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/filter-set@orders",
+      "role": "month",
+      "median": 400.75,
+      "delta": -0.12935745477230187,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.11160849772382397,
+        -0.1305232485116431,
+        -0.13442963990291734,
+        -0.13191351727912815,
+        -0.13117903930131003
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/first-visit@orders",
+      "role": "today",
+      "median": 351.295
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/first-visit@orders",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/first-visit@orders",
+      "role": "week",
+      "median": 400.53,
+      "delta": -0.11547199960052934,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.09032370778945265,
+        -0.10317239986876303,
+        -0.12429251751564552,
+        -0.11341022721647442,
+        -0.1221456053565182
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/first-visit@orders",
+      "role": "month",
+      "median": 403.49,
+      "delta": -0.13204788222756458,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.1297429923913852,
+        -0.13850189304892235,
+        -0.1135477095419084,
+        -0.14254223014811518,
+        -0.13241341723232436
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/last@orders",
+      "role": "today",
+      "median": 122.44
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/last@orders",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/last@orders",
+      "role": "week",
+      "median": 161.94,
+      "delta": -0.2485488452513277,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.23989268779635642,
+        -0.2592230637674078,
+        -0.12727045752449917,
+        -0.28982431317061674,
+        -0.2565169501896952
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/last@orders",
+      "role": "month",
+      "median": 163.55,
+      "delta": -0.24576582084989307,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.249467080821,
+        -0.25515843773028735,
+        -0.24694568767388414,
+        -0.23571117606816339,
+        -0.25215900042873773
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/next@orders",
+      "role": "today",
+      "median": 150.015
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/next@orders",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/next@orders",
+      "role": "week",
+      "median": 189.93,
+      "delta": -0.20386458168799027,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.16427789649241675,
+        -0.21530877010897764,
+        -0.22182487509860638,
+        -0.2033549612280423,
+        -0.19381177481736134
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/next@orders",
+      "role": "month",
+      "median": 189.7,
+      "delta": -0.22066420664206632,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.24517659462308905,
+        -0.2528450237947445,
+        -0.16977864371921847,
+        -0.19988254764828361,
+        -0.23993897627439642
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/prev@orders",
+      "role": "today",
+      "median": 135.085
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/prev@orders",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/prev@orders",
+      "role": "week",
+      "median": 173.44,
+      "delta": -0.20698800738007384,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.21278675329155416,
+        -0.22246670526925294,
+        -0.15601673829450358,
+        -0.16740062239445708,
+        -0.21298222671342792
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/prev@orders",
+      "role": "month",
+      "median": 175.27,
+      "delta": -0.23934501055514357,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.23182394285055885,
+        -0.26755530346001144,
+        -0.24888715780102377,
+        -0.24311062931477156,
+        -0.22980014888621658
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/remove-row@orders",
+      "role": "today",
+      "median": 760.75
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/remove-row@orders",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/remove-row@orders",
+      "role": "week",
+      "median": 870.74,
+      "delta": -0.12502009784780765,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.13987557466663614,
+        -0.12265430963112867,
+        -0.11950011518083392,
+        -0.1351047266197679,
+        -0.13039312964040095
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/remove-row@orders",
+      "role": "month",
+      "median": 1609.26,
+      "delta": -0.5288020580888111,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.5166561051676792,
+        -0.5301081764453108,
+        -0.5304676194202737,
+        -0.5215395104742008,
+        -0.5325739781017362
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/sort-1@orders",
+      "role": "today",
+      "median": 200.635
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/sort-1@orders",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/sort-1@orders",
+      "role": "week",
+      "median": 261.23,
+      "delta": -0.23374038203881642,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.21896578180144244,
+        -0.2497330282227307,
+        -0.24369329709451448,
+        -0.23704070742491246,
+        -0.24145373260877956
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/sort-1@orders",
+      "role": "month",
+      "median": 260.16,
+      "delta": -0.22736008610086111,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.24092865928659302,
+        -0.24366234654707164,
+        -0.21680905102747638,
+        -0.21574287163084604,
+        -0.22568257747398346
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/sort-3@orders",
+      "role": "today",
+      "median": 166.755
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/sort-3@orders",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/sort-3@orders",
+      "role": "week",
+      "median": 212.85,
+      "delta": -0.2219403335682405,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.20795566618137418,
+        -0.27335624693121463,
+        -0.20843898005071038,
+        -0.24033472020943392,
+        -0.18418740849194737
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/sort-3@orders",
+      "role": "month",
+      "median": 209.72,
+      "delta": -0.19588022124737747,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.2151784441381932,
+        -0.18649101796407186,
+        -0.18613814384049376,
+        -0.18767293197214008,
+        -0.2138046333890613
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/sort-reverse@orders",
+      "role": "today",
+      "median": 195.485
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/sort-reverse@orders",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/sort-reverse@orders",
+      "role": "week",
+      "median": 257.72,
+      "delta": -0.2436365047338197,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.22718616092683697,
+        -0.22937516905599142,
+        -0.23972441869568628,
+        -0.2108870488490947,
+        -0.23769982927207822
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-10k/records/sort-reverse@orders",
+      "role": "month",
+      "median": 256.2,
+      "delta": -0.22728337236533958,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.2395204795204795,
+        -0.23315183080808077,
+        -0.27203006947871966,
+        -0.21117489475698437,
+        -0.20243610223642172
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-1k/load/data",
+      "role": "today",
+      "median": 147.865
+    },
+    {
+      "suite": "core",
+      "id": "records-1k/load/data",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "records-1k/load/data",
+      "role": "week",
+      "median": 171.59,
+      "delta": -0.1304854595256134,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.12280493592785946,
+        -0.21811130908709786,
+        -0.13438711952050775,
+        -0.09277917716204864,
+        -0.13281879967745658
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-1k/load/data",
+      "role": "month",
+      "median": 198.365,
+      "delta": -0.2702845764121695,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.26454789615040286,
+        -0.276575541006547,
+        -0.26019387598092014,
+        -0.2695410993444277,
+        -0.27178423236514526
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-1k/load/model",
+      "role": "today",
+      "median": 63.614999999999995
+    },
+    {
+      "suite": "core",
+      "id": "records-1k/load/model",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "records-1k/load/model",
+      "role": "week",
+      "median": 63.14,
+      "delta": 0.011799176433322955,
+      "repeats": [
+        0.06160757259746519,
+        0.011127237542331914,
+        0.04233553666981438,
+        0.03786601257090294,
+        -0.023711012094207562
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-1k/load/model",
+      "role": "month",
+      "median": 96.345,
+      "delta": -0.3403394052623384,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.36170212765957455,
+        -0.37026029924164783,
+        -0.33685210598543236,
+        -0.29324169530355093,
+        -0.30125567162604194
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-1k/records/filter-set@orders",
+      "role": "today",
+      "median": 376.46500000000003
+    },
+    {
+      "suite": "core",
+      "id": "records-1k/records/filter-set@orders",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "records-1k/records/filter-set@orders",
+      "role": "week",
+      "median": 385.86,
+      "delta": -0.01733789457316126,
+      "repeats": [
+        0.0005444504938945105,
+        -0.03490854834975432,
+        -0.013094684642801835,
+        -0.004322804093643273,
+        -0.028455916653708613
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-1k/records/filter-set@orders",
+      "role": "month",
+      "median": 410.18,
+      "delta": -0.08386561997171982,
+      "repeats": [
+        -0.08563068291739206,
+        -0.08686601523277737,
+        -0.0911051866214252,
+        -0.07172460870837194,
+        -0.0693761581222977
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-1k/records/next@orders",
+      "role": "today",
+      "median": 68.95
+    },
+    {
+      "suite": "core",
+      "id": "records-1k/records/next@orders",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "records-1k/records/next@orders",
+      "role": "week",
+      "median": 75.84,
+      "delta": -0.09084915611814348,
+      "repeats": [
+        -0.12835343342357874,
+        -0.09078699973139925,
+        -0.0758287653354216,
+        -0.03576751117734722,
+        -0.07825370675453047
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-1k/records/next@orders",
+      "role": "month",
+      "median": 72.215,
+      "delta": -0.04507373814304505,
+      "repeats": [
+        -0.036886963811652795,
+        -0.05453563714902798,
+        -0.022928176795580235,
+        -0.07341104635026374,
+        -0.06779661016949157
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-1k/records/next@ordersPanel",
+      "role": "today",
+      "median": 22.89
+    },
+    {
+      "suite": "core",
+      "id": "records-1k/records/next@ordersPanel",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "records-1k/records/next@ordersPanel",
+      "role": "week",
+      "median": 22.965,
+      "delta": 0.004572175048987548,
+      "repeats": [
+        -0.044580419580419584,
+        0.0691489361702129,
+        0.1507384882710685,
+        -0.03815175922000846,
+        -0.015445719329214569
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-1k/records/next@ordersPanel",
+      "role": "month",
+      "median": 22.18,
+      "delta": 0.0286293958521191,
+      "repeats": [
+        0.026848591549295753,
+        0.015034168564920458,
+        0.0244122965641953,
+        0.049410698096101546,
+        0.0017945266935845972
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-1k/records/sort-1@orders",
+      "role": "today",
+      "median": 52.59
+    },
+    {
+      "suite": "core",
+      "id": "records-1k/records/sort-1@orders",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "records-1k/records/sort-1@orders",
+      "role": "week",
+      "median": 60.230000000000004,
+      "delta": -0.11148929105097127,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.1193005393038078,
+        -0.17338331771321458,
+        -0.12289845326160043,
+        -0.09087837837837842,
+        -0.09080402839689616
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-1k/records/sort-1@orders",
+      "role": "month",
+      "median": 58.504999999999995,
+      "delta": -0.11298179642765571,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.1212887989203778,
+        -0.12491361437456816,
+        -0.09148154626552396,
+        -0.09435915128514749,
+        -0.12357094821788828
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-1k/records/sort-1@ordersPanel",
+      "role": "today",
+      "median": 23.475
+    },
+    {
+      "suite": "core",
+      "id": "records-1k/records/sort-1@ordersPanel",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "records-1k/records/sort-1@ordersPanel",
+      "role": "week",
+      "median": 23.365000000000002,
+      "delta": 0.002995934089450092,
+      "repeats": [
+        -0.0075821398483572056,
+        0.010430247718383301,
+        0.006462731581214909,
+        0.020215053763440904,
+        -0.011479591836734637
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-1k/records/sort-1@ordersPanel",
+      "role": "month",
+      "median": 22.92,
+      "delta": 0.025523560209424145,
+      "repeats": [
+        0.01774123755949808,
+        0.00950323974082079,
+        0.06828193832599116,
+        0.05996393146979262,
+        0.0013015184381777178
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-plain/records/next@panelsPaged",
+      "role": "today",
+      "median": 20.165
+    },
+    {
+      "suite": "core",
+      "id": "records-plain/records/next@panelsPaged",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "records-plain/records/next@panelsPaged",
+      "role": "week",
+      "median": 19.865000000000002,
+      "delta": 0.011829851497608734,
+      "repeats": [
+        0.03318019397651861,
+        0.04033864541832677,
+        0.0010065425264216277,
+        -0.019098922624877557,
+        0.03618756371049936
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-plain/records/next@panelsPaged",
+      "role": "month",
+      "median": 18.925,
+      "delta": 0.07952443857331559,
+      "repeats": [
+        0.09143155694879823,
+        0.13083048919226403,
+        0.06600831600831625,
+        0.0648936170212766,
+        0.06472148541114042
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-plain/records/sort-1@orders30",
+      "role": "today",
+      "median": 36.254999999999995
+    },
+    {
+      "suite": "core",
+      "id": "records-plain/records/sort-1@orders30",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "records-plain/records/sort-1@orders30",
+      "role": "week",
+      "median": 36.8,
+      "delta": 0.026222826086956585,
+      "repeats": [
+        0.0016220600162204502,
+        0.06058114035087714,
+        -0.047567567567567526,
+        -0.04296257248286761,
+        0.03237311385459529
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-plain/records/sort-1@orders30",
+      "role": "month",
+      "median": 37.17,
+      "delta": -0.02784503631961255,
+      "repeats": [
+        -0.020685900925421996,
+        -0.06022483940042822,
+        0.019858541893362558,
+        -0.06864029342415523,
+        0.0029980921231942403
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-plain/records/sort-1@ordersPaged",
+      "role": "today",
+      "median": 21.775
+    },
+    {
+      "suite": "core",
+      "id": "records-plain/records/sort-1@ordersPaged",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "records-plain/records/sort-1@ordersPaged",
+      "role": "week",
+      "median": 21.595,
+      "delta": 0.004630701551284977,
+      "repeats": [
+        -0.0064102564102563875,
+        0.020862308762169546,
+        -0.1221095334685598,
+        0.018823529411764683,
+        0.03330115830115843
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-plain/records/sort-1@ordersPaged",
+      "role": "month",
+      "median": 21.75,
+      "delta": 0.013103448275862073,
+      "repeats": [
+        -0.008853681267474434,
+        0.019132057862809138,
+        -0.02347629796839723,
+        0.0966525223950967,
+        0.04216867469879526
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-plain/records/sort-1@panels30",
+      "role": "today",
+      "median": 35
+    },
+    {
+      "suite": "core",
+      "id": "records-plain/records/sort-1@panels30",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "records-plain/records/sort-1@panels30",
+      "role": "week",
+      "median": 34.31,
+      "delta": 0.009472457009618296,
+      "repeats": [
+        0.022451994091580385,
+        0.2083210386544705,
+        -0.0014547570555716316,
+        -0.0038033937975424648,
+        -0.018613974799541744
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-plain/records/sort-1@panels30",
+      "role": "month",
+      "median": 35.295,
+      "delta": 0.0012749681257968604,
+      "repeats": [
+        -0.04432059447983017,
+        0.008055235903337232,
+        0.008020624462904635,
+        0.004302925989672968,
+        -0.02307478454267442
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-plain/records/sort-1@panelsPaged",
+      "role": "today",
+      "median": 38.515
+    },
+    {
+      "suite": "core",
+      "id": "records-plain/records/sort-1@panelsPaged",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "records-plain/records/sort-1@panelsPaged",
+      "role": "week",
+      "median": 38.03,
+      "delta": 0.005127530896660293,
+      "repeats": [
+        0.0018267223382046893,
+        0.008370389746272577,
+        0.013607257203842149,
+        0.015400955921402115,
+        -0.029733959311424085
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-plain/records/sort-1@panelsPaged",
+      "role": "month",
+      "median": 37.265,
+      "delta": 0.06104924191600691,
+      "repeats": [
+        0.04702110606465393,
+        0.08790016277807933,
+        0.06212857914640724,
+        0.04198777571086887,
+        0.047327838340866846
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-walk/answer/panels",
+      "role": "today",
+      "median": 24.675
+    },
+    {
+      "suite": "core",
+      "id": "records-walk/answer/panels",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "records-walk/answer/panels",
+      "role": "week",
+      "median": 25.105,
+      "delta": -0.016928898625771738,
+      "repeats": [
+        0.02937576499387995,
+        -0.025498007968127512,
+        -0.0063719633612107085,
+        -0.029191321499013934,
+        -0.05067300079176573
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-walk/answer/panels",
+      "role": "month",
+      "median": 72.485,
+      "delta": -0.660205559770987,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.6610450649709705,
+        -0.6572269732230478,
+        -0.6652988647243879,
+        -0.6625833673608276,
+        -0.6574427480916031
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-walk/answer/rows",
+      "role": "today",
+      "median": 17.755000000000003
+    },
+    {
+      "suite": "core",
+      "id": "records-walk/answer/rows",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "records-walk/answer/rows",
+      "role": "week",
+      "median": 17.615000000000002,
+      "delta": 0.02696565427192721,
+      "repeats": [
+        0.03970504821327281,
+        0.02717692734331667,
+        0.033218785796105266,
+        0.05297619047619051,
+        -0.014334862385321112
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "records-walk/answer/rows",
+      "role": "month",
+      "median": 66.035,
+      "delta": -0.7323389111834633,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.7167546807489198,
+        -0.7416310278719953,
+        -0.7457500745600955,
+        -0.7239764314851186,
+        -0.7179088221565271
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/answer/cell",
+      "role": "today",
+      "median": 902.825
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/answer/cell",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/answer/cell",
+      "role": "week",
+      "median": 1132.86,
+      "delta": -0.2025493000017654,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.19244443650396637,
+        -0.2039719791078487,
+        -0.23340583838279216,
+        -0.20484167960428934,
+        -0.19508129118299955
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/answer/cell",
+      "role": "month",
+      "mark": "n/a",
+      "reason": "timeout 300 s"
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/answer/count-off",
+      "role": "today",
+      "median": 676.6800000000001
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/answer/count-off",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/answer/count-off",
+      "role": "week",
+      "median": 887.3,
+      "delta": -0.24555392764566664,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.2661506029558437,
+        -0.24555392764566664,
+        -0.24662214629600876,
+        -0.24473678272446242,
+        -0.24113380649317473
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/answer/count-off",
+      "role": "month",
+      "median": 4286.8,
+      "delta": -0.8404147615937296,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.8379645596994751,
+        -0.8411876632763141,
+        -0.8372493265489375,
+        -0.8451226990315974,
+        -0.8407156853597089
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/answer/count-on",
+      "role": "today",
+      "median": 618.755
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/answer/count-on",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/answer/count-on",
+      "role": "week",
+      "median": 811.23,
+      "delta": -0.23712140823194405,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.24690403457847965,
+        -0.22147298362378498,
+        -0.24850385407191078,
+        -0.2631483452680473,
+        -0.21636794972115614
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/answer/count-on",
+      "role": "month",
+      "median": 1932.61,
+      "delta": -0.6800596085087006,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.6791819852941177,
+        -0.6815065494310777,
+        -0.6760769246831346,
+        -0.6835873000896353,
+        -0.6825674674897588
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/answer/count-up",
+      "role": "today",
+      "median": 578.5550000000001
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/answer/count-up",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/answer/count-up",
+      "role": "week",
+      "median": 756.97,
+      "delta": -0.23641623842424409,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.24749640492816327,
+        -0.23372128353831734,
+        -0.23168155757599618,
+        -0.2541082376620454,
+        -0.24327009572911207
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/answer/count-up",
+      "role": "month",
+      "median": 4626.37,
+      "delta": -0.8745020393958979,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.875275787508202,
+        -0.8734574447363751,
+        -0.8737069507222008,
+        -0.8750743655555744,
+        -0.8777874982481919
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/answer/row-cell",
+      "role": "today",
+      "median": 668.125
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/answer/row-cell",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/answer/row-cell",
+      "role": "week",
+      "median": 868.98,
+      "delta": -0.22438951414301822,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.21448287612881245,
+        -0.21907840615477314,
+        -0.24465661641541037,
+        -0.2080521046348065,
+        -0.230388856645386
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/answer/row-cell",
+      "role": "month",
+      "median": 3823.15,
+      "delta": -0.8298340373775551,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.8259619875687134,
+        -0.8414870593660425,
+        -0.8356401202812149,
+        -0.8329048328347373,
+        -0.8266833615281126
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/answer/screen",
+      "role": "today",
+      "median": 171.63
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/answer/screen",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/answer/screen",
+      "role": "week",
+      "median": 223.15,
+      "delta": -0.240958996190903,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.2730923694779116,
+        -0.24756785571498385,
+        -0.243531202435312,
+        -0.2272706824418551,
+        -0.17043726235741452
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/answer/screen",
+      "role": "month",
+      "median": 357.71,
+      "delta": -0.5035922954348495,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.5011154657823335,
+        -0.49062305823871666,
+        -0.49380783316094046,
+        -0.5137507789850164,
+        -0.5314446342942181
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/answer/shared-name",
+      "role": "today",
+      "median": 950.6
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/answer/shared-name",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/answer/shared-name",
+      "role": "week",
+      "median": 1218.51,
+      "delta": -0.22219760198931482,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.20876692743239178,
+        -0.22615603393321237,
+        -0.22201960525447229,
+        -0.21370160832077478,
+        -0.21557332273923624
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/answer/shared-name",
+      "role": "month",
+      "mark": "n/a",
+      "reason": "timeout 300 s"
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/answer/slot-question",
+      "role": "today",
+      "median": 354.775
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/answer/slot-question",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/answer/slot-question",
+      "role": "week",
+      "median": 462.77,
+      "delta": -0.233658188733064,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.24035030103995614,
+        -0.2236500519210799,
+        -0.23211305459826181,
+        -0.2539223695511007,
+        -0.22368222648256253
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/answer/slot-question",
+      "role": "month",
+      "median": 779.41,
+      "delta": -0.5439499108299868,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.5369067747389615,
+        -0.5324965921658393,
+        -0.5586750277386459,
+        -0.5509363100516405,
+        -0.5537650273925148
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/answer/type",
+      "role": "today",
+      "median": 371.75
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/answer/type",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/answer/type",
+      "role": "week",
+      "median": 529.37,
+      "delta": -0.3140714434138693,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.33978451715881886,
+        -0.29369099700667733,
+        -0.3359858026104876,
+        -0.2991991597741893,
+        -0.31784887114692983
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/answer/type",
+      "role": "month",
+      "median": 662.39,
+      "delta": -0.42385905584323436,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.41856781700222356,
+        -0.4406574182063716,
+        -0.47847337456629957,
+        -0.4509868799631719,
+        -0.37472793599215226
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/load/data",
+      "role": "today",
+      "median": 882.645
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/load/data",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/load/data",
+      "role": "week",
+      "median": 1322.69,
+      "delta": -0.3344245439218563,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.338796253138673,
+        -0.32687655027666473,
+        -0.3424104738570768,
+        -0.32578822174749633,
+        -0.343827616794796
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/load/data",
+      "role": "month",
+      "mark": "n/a",
+      "reason": "Error: check failed: the loaded answers are there, lost: q11, q12, q13, q14, q15"
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/load/data-again",
+      "role": "today",
+      "median": 1240.98
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/load/data-again",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/load/data-again",
+      "role": "week",
+      "median": 1667.52,
+      "delta": -0.2502398771828823,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.2567748085987842,
+        -0.23995965135874653,
+        -0.18096909058890287,
+        -0.2540852979864413,
+        -0.26340060376999697
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/load/data-again",
+      "role": "month",
+      "mark": "n/a",
+      "reason": "timeout 300 s"
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/load/merge",
+      "role": "today",
+      "median": 260.20500000000004
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/load/merge",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/load/merge",
+      "role": "week",
+      "median": 367.33,
+      "delta": -0.28873220265156674,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.2812793459647571,
+        -0.305033467202142,
+        -0.2773626009982626,
+        -0.29021207177814035,
+        -0.28585039198606266
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/load/merge",
+      "role": "month",
+      "median": 619.24,
+      "delta": -0.5856695303920936,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.5907275089314712,
+        -0.5785155997674569,
+        -0.5822852339228557,
+        -0.5929345130477912,
+        -0.6065620542082739
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/load/model",
+      "role": "today",
+      "median": 2533.165
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/load/model",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/load/model",
+      "role": "week",
+      "median": 3501.03,
+      "delta": -0.27242839964239096,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.2693332649297866,
+        -0.26816409672961505,
+        -0.2587151277475108,
+        -0.28871511075083933,
+        -0.2641712457497023
+      ]
+    },
+    {
+      "suite": "core",
+      "id": "slotForm/load/model",
+      "role": "month",
+      "median": 3724.93,
+      "delta": -0.3229832506919592,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.32313895831599515,
+        -0.29888759597129344,
+        -0.3435044392284927,
+        -0.31975709975367783,
+        -0.3206702498648907
+      ]
+    },
+    {
+      "suite": "react",
+      "id": "calculations/load/paint",
+      "role": "today",
+      "median": 668.6500000000001
+    },
+    {
+      "suite": "react",
+      "id": "calculations/load/paint",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "react",
+      "id": "calculations/load/paint",
+      "role": "week",
+      "median": 671.5,
+      "delta": 0.0014892032762472418,
+      "repeats": [
+        -0.009344408187481612,
+        -0.002251238180999593,
+        0.002548725637181448,
+        0.010287759057700852,
+        -0.003387833259684725
+      ]
+    },
+    {
+      "suite": "react",
+      "id": "calculations/load/paint",
+      "role": "month",
+      "median": 751.1,
+      "delta": -0.11196911196911197,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.09053388363733195,
+        -0.1165627900808911,
+        -0.11311976605077745,
+        -0.11324556689951637,
+        -0.1067649028801072
+      ]
+    },
+    {
+      "suite": "react",
+      "id": "complexLogic/answer/first",
+      "role": "today",
+      "median": 244.75
+    },
+    {
+      "suite": "react",
+      "id": "complexLogic/answer/first",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "react",
+      "id": "complexLogic/answer/first",
+      "role": "week",
+      "median": 271.8,
+      "delta": -0.0956585724797645,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.0742942050520059,
+        -0.08370044052863435,
+        -0.10190369540873456,
+        -0.14440939362075011,
+        -0.10380116959064334
+      ]
+    },
+    {
+      "suite": "react",
+      "id": "complexLogic/answer/first",
+      "role": "month",
+      "median": 396.7,
+      "delta": -0.38542979581547765,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.3852396652295207,
+        -0.393496344844971,
+        -0.35297184567257567,
+        -0.38484472049689444,
+        -0.3847700427243025
+      ]
+    },
+    {
+      "suite": "react",
+      "id": "complexLogic/answer/type",
+      "role": "today",
+      "median": 300.75
+    },
+    {
+      "suite": "react",
+      "id": "complexLogic/answer/type",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "react",
+      "id": "complexLogic/answer/type",
+      "role": "week",
+      "median": 345.1,
+      "delta": -0.1312662996232976,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.13035714285714284,
+        -0.10722679200940066,
+        -0.13151796060254917,
+        -0.13358446827006676,
+        -0.13998323554065373
+      ]
+    },
+    {
+      "suite": "react",
+      "id": "complexLogic/answer/type",
+      "role": "month",
+      "median": 415.5,
+      "delta": -0.27533092659446445,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.2839971718123969,
+        -0.29658421672555946,
+        -0.266109785202864,
+        -0.2931407942238268,
+        -0.2762388818297331
+      ]
+    },
+    {
+      "suite": "react",
+      "id": "complexLogic/load/paint",
+      "role": "today",
+      "median": 2403.7
+    },
+    {
+      "suite": "react",
+      "id": "complexLogic/load/paint",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "react",
+      "id": "complexLogic/load/paint",
+      "role": "week",
+      "median": 2637.6,
+      "delta": -0.08769335759781605,
+      "repeats": [
+        -0.08735168846972918,
+        -0.08459993177424863,
+        -0.09112909324661578,
+        -0.08601377431317636,
+        -0.08699119076549211
+      ]
+    },
+    {
+      "suite": "react",
+      "id": "complexLogic/load/paint",
+      "role": "month",
+      "median": 2836.3,
+      "delta": -0.1547791136339597,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.15162506222885985,
+        -0.1593132080782491,
+        -0.1444665576800057,
+        -0.15172853048370538,
+        -0.1572594834259976
+      ]
+    },
+    {
+      "suite": "react",
+      "id": "expressions/load/paint",
+      "role": "today",
+      "median": 5930.8
+    },
+    {
+      "suite": "react",
+      "id": "expressions/load/paint",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "react",
+      "id": "expressions/load/paint",
+      "role": "week",
+      "median": 5911.2,
+      "delta": 0.005717959128434202,
+      "repeats": [
+        -0.0047921143285923895,
+        0.003511022585328094,
+        0.0006073899105787373,
+        0.014898396986537277,
+        0.015659349950958967
+      ]
+    },
+    {
+      "suite": "react",
+      "id": "expressions/load/paint",
+      "role": "month",
+      "median": 6081.2,
+      "delta": -0.03356245477866204,
+      "repeats": [
+        -0.030713742742078942,
+        -0.010726279384491999,
+        -0.04931867703014736,
+        -0.030697121732241928,
+        -0.037128753464420905
+      ]
+    },
+    {
+      "suite": "react",
+      "id": "large/load/paint",
+      "role": "today",
+      "median": 1032.85
+    },
+    {
+      "suite": "react",
+      "id": "large/load/paint",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "react",
+      "id": "large/load/paint",
+      "role": "week",
+      "median": 1042.1,
+      "delta": -0.009020247577007812,
+      "repeats": [
+        -0.0024949620957680496,
+        -0.020657276995305174,
+        0.004751284786192356,
+        -0.008365384615384608,
+        -0.013358962037482103
+      ]
+    },
+    {
+      "suite": "react",
+      "id": "large/load/paint",
+      "role": "month",
+      "median": 1158.5,
+      "delta": -0.1083297367285283,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.1052223371251294,
+        -0.11864984657347433,
+        -0.09839497557571542,
+        -0.11620450606585786,
+        -0.1133833807921305
+      ]
+    },
+    {
+      "suite": "react",
+      "id": "manyPages/load/paint",
+      "role": "today",
+      "median": 635.8
+    },
+    {
+      "suite": "react",
+      "id": "manyPages/load/paint",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "react",
+      "id": "manyPages/load/paint",
+      "role": "week",
+      "median": 639.9,
+      "delta": -0.006719799968745055,
+      "repeats": [
+        -0.0026645768025078675,
+        -0.004241281809613695,
+        0.00046758104738153783,
+        0.0026662484316184454,
+        -0.01884735202492216
+      ]
+    },
+    {
+      "suite": "react",
+      "id": "manyPages/load/paint",
+      "role": "month",
+      "median": 647,
+      "delta": -0.01653786707882543,
+      "repeats": [
+        0.007350641226149479,
+        -0.01220265678096999,
+        -0.02859764489983163,
+        -0.03124521366212285,
+        -0.013292117465224185
+      ]
+    },
+    {
+      "suite": "react",
+      "id": "manyPages/pages/locale",
+      "role": "today",
+      "median": 74.65
+    },
+    {
+      "suite": "react",
+      "id": "manyPages/pages/locale",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "react",
+      "id": "manyPages/pages/locale",
+      "role": "week",
+      "median": 74.2,
+      "delta": 0.008086253369272267,
+      "repeats": [
+        -0.009126466753585416,
+        0.06853146853146863,
+        -0.002808988764045006,
+        -0.02297297297297296,
+        -0.06997455470737912
+      ]
+    },
+    {
+      "suite": "react",
+      "id": "manyPages/pages/locale",
+      "role": "month",
+      "median": 73.8,
+      "delta": -0.0027100271002710175,
+      "repeats": [
+        0.0257452574525745,
+        0.00969529085872578,
+        -0.006811989100817484,
+        -0.04485488126649062,
+        -0.005340453938584844
+      ]
+    },
+    {
+      "suite": "react",
+      "id": "manyPages/pages/next10",
+      "role": "today",
+      "median": 256.4
+    },
+    {
+      "suite": "react",
+      "id": "manyPages/pages/next10",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "react",
+      "id": "manyPages/pages/next10",
+      "role": "week",
+      "median": 267.4,
+      "delta": -0.03290949887808514,
+      "repeats": [
+        -0.07814814814814808,
+        -0.037537537537537524,
+        -0.06712789827973076,
+        -0.03397181062522581,
+        -0.01747720364741634
+      ]
+    },
+    {
+      "suite": "react",
+      "id": "manyPages/pages/next10",
+      "role": "month",
+      "median": 266.1,
+      "delta": -0.04021044720030076,
+      "repeats": [
+        -0.057006252298639204,
+        -0.06219466366027815,
+        -0.0478131949592292,
+        0.01901863826550021,
+        -0.05186323472915866
+      ]
+    },
+    {
+      "suite": "react",
+      "id": "manyPages/pages/preview",
+      "role": "today",
+      "median": 6844.35
+    },
+    {
+      "suite": "react",
+      "id": "manyPages/pages/preview",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "react",
+      "id": "manyPages/pages/preview",
+      "role": "week",
+      "median": 6830.4,
+      "delta": 0.0027816818927148823,
+      "repeats": [
+        -0.0027963223237291723,
+        0.012640799168021521,
+        0.010123323141741025,
+        -0.015177377599499331,
+        -0.013608634443923018
+      ]
+    },
+    {
+      "suite": "react",
+      "id": "manyPages/pages/preview",
+      "role": "month",
+      "median": 8889.6,
+      "delta": -0.23089902807775387,
+      "verdict": "down",
+      "counterKind": "heap",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.23342103789956892,
+        -0.22906274312388442,
+        -0.2495677741193053,
+        -0.22579332790886897,
+        -0.22132826379694703
+      ]
+    },
+    {
+      "suite": "react",
+      "id": "records-10k/load/paint",
+      "role": "today",
+      "median": 1388.4499999999998
+    },
+    {
+      "suite": "react",
+      "id": "records-10k/load/paint",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "react",
+      "id": "records-10k/load/paint",
+      "role": "week",
+      "median": 1535.5,
+      "delta": -0.06649299902311945,
+      "repeats": [
+        -0.053598176489742744,
+        -0.10596111754860316,
+        -0.016502087613493366,
+        -0.05706719629261836,
+        -0.07301299877126033
+      ]
+    },
+    {
+      "suite": "react",
+      "id": "records-10k/load/paint",
+      "role": "month",
+      "median": 2065.7,
+      "delta": -0.3442900711623178,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.33985893191305594,
+        -0.3543280237712505,
+        -0.359056907489821,
+        -0.3269145091827137,
+        -0.34366074454180173
+      ]
+    },
+    {
+      "suite": "react",
+      "id": "records-10k/records/add-row@orders",
+      "role": "today",
+      "median": 353
+    },
+    {
+      "suite": "react",
+      "id": "records-10k/records/add-row@orders",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "react",
+      "id": "records-10k/records/add-row@orders",
+      "role": "week",
+      "median": 417.9,
+      "delta": -0.14979660205790857,
+      "verdict": "up",
+      "counterKind": "heap",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.18460441910192438,
+        -0.18533178114086157,
+        -0.0832095096582467,
+        -0.17811704834605602,
+        -0.12753838533927686
+      ]
+    },
+    {
+      "suite": "react",
+      "id": "records-10k/records/add-row@orders",
+      "role": "month",
+      "median": 418.3,
+      "delta": -0.16160650251016018,
+      "verdict": "up",
+      "counterKind": "heap",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.17993745489535728,
+        -0.17547214917523313,
+        -0.1449095863264801,
+        -0.16627852817885413,
+        -0.16943674976915968
+      ]
+    },
+    {
+      "suite": "react",
+      "id": "records-10k/records/edit-cell@orders",
+      "role": "today",
+      "median": 435
+    },
+    {
+      "suite": "react",
+      "id": "records-10k/records/edit-cell@orders",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "react",
+      "id": "records-10k/records/edit-cell@orders",
+      "role": "week",
+      "median": 506.4,
+      "delta": -0.13862559241706163,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.13033175355450233,
+        -0.14333530222484736,
+        -0.14909162717219593,
+        -0.1433607520564043,
+        -0.12864562524970047
+      ]
+    },
+    {
+      "suite": "react",
+      "id": "records-10k/records/edit-cell@orders",
+      "role": "month",
+      "median": 525.4,
+      "delta": -0.17415302626570228,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.17224971450323567,
+        -0.1982631189948264,
+        -0.14830841856805665,
+        -0.15902439024390247,
+        -0.1727341676147136
+      ]
+    },
+    {
+      "suite": "react",
+      "id": "records-10k/records/filter-set@orders",
+      "role": "today",
+      "median": 752.1
+    },
+    {
+      "suite": "react",
+      "id": "records-10k/records/filter-set@orders",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "react",
+      "id": "records-10k/records/filter-set@orders",
+      "role": "week",
+      "median": 804.3,
+      "delta": -0.07335571304239707,
+      "repeats": [
+        -0.09185185185185185,
+        -0.060447761194029836,
+        -0.06435394670688799,
+        -0.0836057329645461,
+        -0.08406695598264102
+      ]
+    },
+    {
+      "suite": "react",
+      "id": "records-10k/records/filter-set@orders",
+      "role": "month",
+      "median": 815.9,
+      "delta": -0.061527147934795856,
+      "repeats": [
+        -0.09942731814304862,
+        -0.05167768797452854,
+        -0.06831841040107933,
+        -0.07539436094895047,
+        -0.02291385859576034
+      ]
+    },
+    {
+      "suite": "react",
+      "id": "records-10k/records/last@orders",
+      "role": "today",
+      "median": 278.95
+    },
+    {
+      "suite": "react",
+      "id": "records-10k/records/last@orders",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "react",
+      "id": "records-10k/records/last@orders",
+      "role": "week",
+      "median": 336.6,
+      "delta": -0.17052881758764116,
+      "verdict": "up",
+      "counterKind": "heap",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.1691483025610483,
+        -0.17118189937481398,
+        -0.194672131147541,
+        -0.1707751707751708,
+        -0.15032679738562094
+      ]
+    },
+    {
+      "suite": "react",
+      "id": "records-10k/records/last@orders",
+      "role": "month",
+      "median": 327.3,
+      "delta": -0.1494042163153072,
+      "verdict": "up",
+      "counterKind": "heap",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.14702345159350583,
+        -0.16198044009779955,
+        -0.15294840294840295,
+        -0.13775198533903477,
+        -0.14792176039119798
+      ]
+    },
+    {
+      "suite": "react",
+      "id": "records-10k/records/next@orders",
+      "role": "today",
+      "median": 361.7
+    },
+    {
+      "suite": "react",
+      "id": "records-10k/records/next@orders",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "react",
+      "id": "records-10k/records/next@orders",
+      "role": "week",
+      "median": 443.5,
+      "delta": -0.18105975197294255,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.17542277339346113,
+        -0.2018328118015198,
+        -0.17790855590765053,
+        -0.16850574712643684,
+        -0.18612975391498876
+      ]
+    },
+    {
+      "suite": "react",
+      "id": "records-10k/records/next@orders",
+      "role": "month",
+      "median": 433.2,
+      "delta": -0.1682825484764543,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.1682825484764543,
+        -0.1914506593906321,
+        -0.16526291827908035,
+        -0.1318577819637391,
+        -0.1711711711711711
+      ]
+    },
+    {
+      "suite": "react",
+      "id": "records-10k/records/sort-header@orders",
+      "role": "today",
+      "median": 199.25
+    },
+    {
+      "suite": "react",
+      "id": "records-10k/records/sort-header@orders",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "react",
+      "id": "records-10k/records/sort-header@orders",
+      "role": "week",
+      "median": 242.8,
+      "delta": -0.16721581548599684,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.09555189456342672,
+        -0.17138103161397678,
+        -0.16687268232385666,
+        -0.19034090909090906,
+        -0.17939244663382592
+      ]
+    },
+    {
+      "suite": "react",
+      "id": "records-10k/records/sort-header@orders",
+      "role": "month",
+      "median": 242.7,
+      "delta": -0.18912237330037074,
+      "verdict": "up",
+      "counterKind": "heap",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.16750208855472015,
+        -0.20090946672178578,
+        -0.2042707493956486,
+        -0.19200978393803514,
+        -0.1945923801720606
+      ]
+    },
+    {
+      "suite": "react",
+      "id": "records-1k/load/paint",
+      "role": "today",
+      "median": 1185.15
+    },
+    {
+      "suite": "react",
+      "id": "records-1k/load/paint",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "react",
+      "id": "records-1k/load/paint",
+      "role": "week",
+      "median": 1212.2,
+      "delta": -0.02722323049001818,
+      "repeats": [
+        -0.02419222568476298,
+        -0.057972186287192806,
+        -0.03305716652858337,
+        -0.014314247669773517,
+        -0.02375845570037949
+      ]
+    },
+    {
+      "suite": "react",
+      "id": "records-1k/load/paint",
+      "role": "month",
+      "median": 1320.1,
+      "delta": -0.0988561472615711,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.09479032380374608,
+        -0.09027088897367419,
+        -0.11060674837343021,
+        -0.10889374199864454,
+        -0.10406394740773939
+      ]
+    },
+    {
+      "suite": "react",
+      "id": "records-1k/records/next@ordersPanel",
+      "role": "today",
+      "median": 92.15
+    },
+    {
+      "suite": "react",
+      "id": "records-1k/records/next@ordersPanel",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "react",
+      "id": "records-1k/records/next@ordersPanel",
+      "role": "week",
+      "median": 94.9,
+      "delta": -0.03477344573234997,
+      "repeats": [
+        -0.06276595744680857,
+        -0.03477344573234997,
+        -0.016632016632016744,
+        -0.03521878335112061,
+        -0.018769551616267033
+      ]
+    },
+    {
+      "suite": "react",
+      "id": "records-1k/records/next@ordersPanel",
+      "role": "month",
+      "median": 84.6,
+      "delta": 0.09574468085106402,
+      "repeats": [
+        0.08421052631578951,
+        0.10357142857142865,
+        0.09176470588235297,
+        0.07328605200945626,
+        0.09580838323353302
+      ]
+    },
+    {
+      "suite": "react",
+      "id": "records-plain/records/next@panelsPaged",
+      "role": "today",
+      "median": 47.2
+    },
+    {
+      "suite": "react",
+      "id": "records-plain/records/next@panelsPaged",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "react",
+      "id": "records-plain/records/next@panelsPaged",
+      "role": "week",
+      "median": 48.1,
+      "delta": -0.008316008316008316,
+      "repeats": [
+        -0.12,
+        0.04625550660792954,
+        -0.056565656565656486,
+        0.03463203463203457,
+        0.05518763796909498
+      ]
+    },
+    {
+      "suite": "react",
+      "id": "records-plain/records/next@panelsPaged",
+      "role": "month",
+      "median": 46.6,
+      "delta": -0.012875536480686733,
+      "repeats": [
+        0.034562211981566726,
+        0.03370786516853941,
+        -0.025586353944562767,
+        0.016597510373443924,
+        -0.029598308668076112
+      ]
+    },
+    {
+      "suite": "react",
+      "id": "records-plain/records/sort-1@panels30",
+      "role": "today",
+      "median": 102.85
+    },
+    {
+      "suite": "react",
+      "id": "records-plain/records/sort-1@panels30",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "react",
+      "id": "records-plain/records/sort-1@panels30",
+      "role": "week",
+      "median": 102.15,
+      "delta": 0.002936857562408024,
+      "repeats": [
+        0.026748971193415683,
+        0.03277108433734943,
+        0.007028112449799284,
+        -0.00917431192660556,
+        -0.006274131274131234
+      ]
+    },
+    {
+      "suite": "react",
+      "id": "records-plain/records/sort-1@panels30",
+      "role": "month",
+      "median": 103.45,
+      "delta": 0.004349927501208439,
+      "repeats": [
+        0.03169185763042415,
+        -0.02400384061449834,
+        -0.005332040717401898,
+        0.01835317460317465,
+        -0.008030231459612569
+      ]
+    },
+    {
+      "suite": "react",
+      "id": "records-plain/records/sort-1@panelsPaged",
+      "role": "today",
+      "median": 47.8
+    },
+    {
+      "suite": "react",
+      "id": "records-plain/records/sort-1@panelsPaged",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "react",
+      "id": "records-plain/records/sort-1@panelsPaged",
+      "role": "week",
+      "median": 48.4,
+      "delta": -0.02892561983471076,
+      "repeats": [
+        -0.02892561983471076,
+        0.0064239828693790635,
+        -0.008421052631578885,
+        0.02547770700636942,
+        -0.08284023668639062
+      ]
+    },
+    {
+      "suite": "react",
+      "id": "records-plain/records/sort-1@panelsPaged",
+      "role": "month",
+      "median": 47.3,
+      "delta": 0.01902748414376343,
+      "repeats": [
+        0.03854389721627394,
+        0.04103671706263512,
+        0.02754237288135597,
+        -0.16637168141592917,
+        0.021505376344086002
+      ]
+    },
+    {
+      "suite": "react",
+      "id": "records-plain/records/sort-header@orders30",
+      "role": "today",
+      "median": 162.1
+    },
+    {
+      "suite": "react",
+      "id": "records-plain/records/sort-header@orders30",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "react",
+      "id": "records-plain/records/sort-header@orders30",
+      "role": "week",
+      "median": 165,
+      "delta": -0.015757575757575748,
+      "repeats": [
+        0.031434796140678456,
+        -0.00907441016333943,
+        -0.019768856447688554,
+        -0.002153846153846173,
+        -0.021097046413502074
+      ]
+    },
+    {
+      "suite": "react",
+      "id": "records-plain/records/sort-header@orders30",
+      "role": "month",
+      "median": 164.55,
+      "delta": -0.01488909146156192,
+      "repeats": [
+        -0.03254437869822491,
+        -0.027422303473491727,
+        0.01382488479262678,
+        -0.036755771567436146,
+        -0.01900091939932569
+      ]
+    },
+    {
+      "suite": "react",
+      "id": "records-plain/records/sort-header@ordersPaged",
+      "role": "today",
+      "median": 48.3
+    },
+    {
+      "suite": "react",
+      "id": "records-plain/records/sort-header@ordersPaged",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "react",
+      "id": "records-plain/records/sort-header@ordersPaged",
+      "role": "week",
+      "median": 46.9,
+      "delta": 0.021321961620469176,
+      "repeats": [
+        0.02586206896551735,
+        0.023655913978494647,
+        -0.06054279749478075,
+        0.07327586206896552,
+        0.01635991820040905
+      ]
+    },
+    {
+      "suite": "react",
+      "id": "records-plain/records/sort-header@ordersPaged",
+      "role": "month",
+      "median": 48.2,
+      "delta": 0.010373443983402453,
+      "repeats": [
+        0.017057569296375252,
+        0.01836734693877551,
+        0.00411522633744843,
+        -0.006172839506172978,
+        -0.014893617021276673
+      ]
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "calculations/load/paint",
+      "role": "today",
+      "median": 671.1500000000001
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "calculations/load/paint",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "calculations/load/paint",
+      "role": "week",
+      "median": 664.3,
+      "delta": 0.01475237091675452,
+      "repeats": [
+        0.03989161523408091,
+        0.012112036336108911,
+        0.015124016938898865,
+        0.006421744324970113,
+        0.010698365527488818
+      ]
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "calculations/load/paint",
+      "role": "month",
+      "median": 760.4,
+      "delta": -0.12585481325618086,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.1252964426877471,
+        -0.12908755274261596,
+        -0.13736263736263732,
+        -0.11704366123093113,
+        -0.11482063367373652
+      ]
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "complexLogic/answer/first",
+      "role": "today",
+      "median": 137.25
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "complexLogic/answer/first",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "complexLogic/answer/first",
+      "role": "week",
+      "median": 153.5,
+      "delta": -0.10553745928338754,
+      "rerun": "unconfirmed",
+      "repeats": [
+        -0.06111833550065027,
+        -0.07922077922077919,
+        -0.12888888888888894,
+        -0.12352941176470589,
+        -0.09543010752688186
+      ]
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "complexLogic/answer/first",
+      "role": "month",
+      "median": 229.5,
+      "delta": -0.40566448801742916,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.39825708061002185,
+        -0.39076528430953406,
+        -0.36962616822429906,
+        -0.3960573476702508,
+        -0.4128282393456737
+      ]
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "complexLogic/answer/type",
+      "role": "today",
+      "median": 437.9
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "complexLogic/answer/type",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "complexLogic/answer/type",
+      "role": "week",
+      "median": 499.1,
+      "delta": -0.1250250450811461,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.12555066079295152,
+        -0.15662650602409645,
+        -0.12862903225806455,
+        -0.12308622078968567,
+        -0.05811582381729197
+      ]
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "complexLogic/answer/type",
+      "role": "month",
+      "median": 584.8,
+      "delta": -0.24914500683994523,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.2688438066963549,
+        -0.2676152923024172,
+        -0.20840093744366328,
+        -0.23668535388927814,
+        -0.2731361356166754
+      ]
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "complexLogic/load/paint",
+      "role": "today",
+      "median": 1850.35
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "complexLogic/load/paint",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "complexLogic/load/paint",
+      "role": "week",
+      "median": 2029.2,
+      "delta": -0.08382613837965702,
+      "repeats": [
+        -0.07319206842923787,
+        -0.07871385842472589,
+        -0.0943024572807406,
+        -0.07430386658063237,
+        -0.0927184944329491
+      ]
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "complexLogic/load/paint",
+      "role": "month",
+      "median": 2188.5,
+      "delta": -0.16033813114005036,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.1441087889020718,
+        -0.189885836603639,
+        -0.1313707451701932,
+        -0.1615009656948404,
+        -0.16073732718894007
+      ]
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "expressions/load/paint",
+      "role": "today",
+      "median": 3726.45
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "expressions/load/paint",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "expressions/load/paint",
+      "role": "week",
+      "median": 3733.3,
+      "delta": -0.006026839525352878,
+      "repeats": [
+        -0.0072438587581192815,
+        0.0012978936268013275,
+        0.009746220302375708,
+        -0.012746172140127854,
+        -0.017649088351601727
+      ]
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "expressions/load/paint",
+      "role": "month",
+      "median": 3840.9,
+      "delta": -0.02645213361451737,
+      "repeats": [
+        -0.03490865869098991,
+        -0.0250576036866359,
+        -0.021517494430611905,
+        -0.015855428043793696,
+        -0.031351906534856866
+      ]
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "large/load/paint",
+      "role": "today",
+      "median": 529.65
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "large/load/paint",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "large/load/paint",
+      "role": "week",
+      "median": 521.5,
+      "delta": 0.019175455417066223,
+      "repeats": [
+        0.022256331542593877,
+        0.01586391437308854,
+        0.016827852998065884,
+        0.03004043905257081,
+        0.0005681818181817455
+      ]
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "large/load/paint",
+      "role": "month",
+      "median": 584.4,
+      "delta": -0.0958247775496236,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.10980326214898284,
+        -0.10662824207492794,
+        -0.08498971898560659,
+        -0.09554030874785602,
+        -0.09325804243668723
+      ]
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "manyPages/load/paint",
+      "role": "today",
+      "median": 457.75
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "manyPages/load/paint",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "manyPages/load/paint",
+      "role": "week",
+      "median": 452.2,
+      "delta": 0.003980539584254705,
+      "repeats": [
+        -0.00022296544035682597,
+        -0.02583586626139822,
+        0.010407440212577557,
+        0.024682971014492683,
+        -0.006086956521739184
+      ]
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "manyPages/load/paint",
+      "role": "month",
+      "median": 460.1,
+      "delta": 0,
+      "repeats": [
+        0.0015273838097316084,
+        -0.004140335585094745,
+        0.032576949000224564,
+        0.003005581794761625,
+        -0.006817213463996552
+      ]
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "manyPages/pages/locale",
+      "role": "today",
+      "median": 53.05
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "manyPages/pages/locale",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "manyPages/pages/locale",
+      "role": "week",
+      "median": 52.6,
+      "delta": 0.011406844106463865,
+      "repeats": [
+        0.013307984790874361,
+        -0.003759398496240629,
+        -0.011428571428571455,
+        0.045186640471512884,
+        -0.032786885245901565
+      ]
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "manyPages/pages/locale",
+      "role": "month",
+      "median": 53.4,
+      "delta": -0.009363295880149836,
+      "repeats": [
+        -0.015267175572518998,
+        0.023121387283236983,
+        -0.060037523452157515,
+        -0.022058823529411686,
+        -0.02941176470588236
+      ]
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "manyPages/pages/next10",
+      "role": "today",
+      "median": 287.7
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "manyPages/pages/next10",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "manyPages/pages/next10",
+      "role": "week",
+      "median": 289.2,
+      "delta": -0.0027662517289073207,
+      "repeats": [
+        0.03289706402546866,
+        -0.0568517909957279,
+        -0.021784232365145262,
+        0.0253253605346464,
+        -0.034805890227577074
+      ]
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "manyPages/pages/next10",
+      "role": "month",
+      "median": 288.6,
+      "delta": -0.0045045045045045695,
+      "repeats": [
+        -0.034067446662078615,
+        -0.01098901098901095,
+        0.007636237417563363,
+        -0.010861948142957156,
+        -0.004158004158004269
+      ]
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-10k/load/paint",
+      "role": "today",
+      "median": 1113.65
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-10k/load/paint",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-10k/load/paint",
+      "role": "week",
+      "median": 1226.5,
+      "delta": -0.08666938442723193,
+      "repeats": [
+        -0.07851138496694687,
+        -0.0851639344262296,
+        -0.08689991863303492,
+        -0.09227398149651034,
+        -0.09447285122960791
+      ]
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-10k/load/paint",
+      "role": "month",
+      "median": 1777.7,
+      "delta": -0.37886032513922485,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.3806278628086248,
+        -0.37450155073105884,
+        -0.37284131180739155,
+        -0.37381947226833034,
+        -0.3734537713595305
+      ]
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-10k/records/add-row@orders",
+      "role": "today",
+      "median": 355.9
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-10k/records/add-row@orders",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-10k/records/add-row@orders",
+      "role": "week",
+      "median": 413.2,
+      "delta": -0.14157792836398841,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.17001870907390093,
+        -0.12222769837358305,
+        -0.16129032258064513,
+        -0.14316807738814996,
+        -0.1479044834307992
+      ]
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-10k/records/add-row@orders",
+      "role": "month",
+      "median": 434.3,
+      "delta": -0.17683628827999076,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.13802272177906683,
+        -0.14949542360948143,
+        -0.20590848511772541,
+        -0.1821750173170169,
+        -0.17261219792865368
+      ]
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-10k/records/edit-cell@orders",
+      "role": "today",
+      "median": 280.5
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-10k/records/edit-cell@orders",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-10k/records/edit-cell@orders",
+      "role": "week",
+      "median": 318.8,
+      "delta": -0.11982434127979924,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.11733249449512417,
+        -0.12425478506432375,
+        -0.14975550122249393,
+        -0.09990485252140813,
+        -0.1551463929972835
+      ]
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-10k/records/edit-cell@orders",
+      "role": "month",
+      "median": 334.4,
+      "delta": -0.16148325358851678,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.15478312537136074,
+        -0.1593540524070689,
+        -0.1343146274149034,
+        -0.16833431430253087,
+        -0.13931888544891646
+      ]
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-10k/records/filter-set@orders",
+      "role": "today",
+      "median": 567.55
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-10k/records/filter-set@orders",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-10k/records/filter-set@orders",
+      "role": "week",
+      "median": 609.6,
+      "delta": -0.07037401574803148,
+      "repeats": [
+        -0.06113320079522855,
+        -0.0658997534921939,
+        -0.06742125984251968,
+        -0.08428618098660567,
+        -0.07997377908882342
+      ]
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-10k/records/filter-set@orders",
+      "role": "month",
+      "median": 619.6,
+      "delta": -0.08166559070367985,
+      "repeats": [
+        -0.08488278092158452,
+        -0.0856500080347099,
+        -0.06313910079532536,
+        -0.09703894431927895,
+        -0.07278889606197547
+      ]
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-10k/records/last@orders",
+      "role": "today",
+      "median": 205.35
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-10k/records/last@orders",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-10k/records/last@orders",
+      "role": "week",
+      "median": 250.3,
+      "delta": -0.18018377946464248,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.18827780008028905,
+        -0.1657212317666127,
+        -0.19250906161900927,
+        -0.18663503361012268,
+        -0.17139432680783062
+      ]
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-10k/records/last@orders",
+      "role": "month",
+      "median": 243.5,
+      "delta": -0.15605749486652976,
+      "verdict": "up",
+      "counterKind": "heap",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.16673648931713436,
+        -0.1529652351738241,
+        -0.10415791684166309,
+        -0.1581108829568788,
+        -0.15778688524590168
+      ]
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-10k/records/next@orders",
+      "role": "today",
+      "median": 359.15
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-10k/records/next@orders",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-10k/records/next@orders",
+      "role": "week",
+      "median": 450.7,
+      "delta": -0.2021300199689371,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.2358635863586358,
+        -0.1900882552613714,
+        -0.19915536785952426,
+        -0.2309896407317611,
+        -0.16354306113342265
+      ]
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-10k/records/next@orders",
+      "role": "month",
+      "median": 423.2,
+      "delta": -0.15997164461247637,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.17027417027417024,
+        -0.1557954012200844,
+        -0.1654170571696345,
+        -0.18181818181818177,
+        -0.1554621848739497
+      ]
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-10k/records/sort-header@orders",
+      "role": "today",
+      "median": 284.9
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-10k/records/sort-header@orders",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-10k/records/sort-header@orders",
+      "role": "week",
+      "median": 348.7,
+      "delta": -0.18382563808431307,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.195540308747856,
+        -0.1634332745443856,
+        -0.1929824561403508,
+        -0.18455423055082343,
+        -0.17507246376811592
+      ]
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-10k/records/sort-header@orders",
+      "role": "month",
+      "median": 348.3,
+      "delta": -0.18059144415733575,
+      "verdict": "down",
+      "counterKind": "leak",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.1894005212858385,
+        -0.18230944254835046,
+        -0.20346078704995818,
+        -0.16968130921619295,
+        -0.19005175388154116
+      ]
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-1k/load/paint",
+      "role": "today",
+      "median": 933.2
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-1k/load/paint",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-1k/load/paint",
+      "role": "week",
+      "median": 963.5,
+      "delta": -0.022729631551634655,
+      "repeats": [
+        -0.032972590270051616,
+        -0.03635074929121096,
+        -0.016801428121390294,
+        -0.03661589818485289,
+        -0.01135646687697156
+      ]
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-1k/load/paint",
+      "role": "month",
+      "median": 1034.2,
+      "delta": -0.0998839682846645,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.09987431112829925,
+        -0.10335817284428528,
+        -0.08684286959047349,
+        -0.10375084369877541,
+        -0.09883833494675709
+      ]
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-1k/records/next@ordersPanel",
+      "role": "today",
+      "median": 90.25
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-1k/records/next@ordersPanel",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-1k/records/next@ordersPanel",
+      "role": "week",
+      "median": 90,
+      "delta": 0,
+      "repeats": [
+        -0.03433476394849788,
+        0.011111111111111072,
+        0.008743169398907069,
+        -0.01573033707865179,
+        -0.01016949152542379
+      ]
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-1k/records/next@ordersPanel",
+      "role": "month",
+      "median": 85,
+      "delta": 0.06470588235294117,
+      "repeats": [
+        0.04383886255924163,
+        0.04678362573099415,
+        0.06470588235294117,
+        0.08951707891637217,
+        0.051664753157290466
+      ]
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-plain/records/next@panelsPaged",
+      "role": "today",
+      "median": 59.6
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-plain/records/next@panelsPaged",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-plain/records/next@panelsPaged",
+      "role": "week",
+      "median": 57.9,
+      "delta": 0.0362694300518136,
+      "repeats": [
+        0.037606837606837695,
+        0.04835924006908465,
+        -0.02108963093145866,
+        0.03198653198653201,
+        0.08695652173913038
+      ]
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-plain/records/next@panelsPaged",
+      "role": "month",
+      "median": 53.7,
+      "delta": 0.10800744878957169,
+      "repeats": [
+        0.08695652173913038,
+        0.10594795539033464,
+        0.0786516853932584,
+        0.0996441281138789,
+        0.13780260707635006
+      ]
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-plain/records/sort-1@panels30",
+      "role": "today",
+      "median": 108.45
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-plain/records/sort-1@panels30",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-plain/records/sort-1@panels30",
+      "role": "week",
+      "median": 111.05000000000001,
+      "delta": -0.014858171994597047,
+      "repeats": [
+        -0.05908485117725448,
+        -0.001799370220422869,
+        -0.0625273283777874,
+        -0.013248058474189195,
+        0.007269422989550245
+      ]
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-plain/records/sort-1@panels30",
+      "role": "month",
+      "median": 108.05,
+      "delta": 0.0023137436372051567,
+      "repeats": [
+        0.03022101939557964,
+        -0.005502063273727598,
+        -0.010110294117646967,
+        0.029654837141468215,
+        -0.017865322950068707
+      ]
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-plain/records/sort-1@panelsPaged",
+      "role": "today",
+      "median": 52.05
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-plain/records/sort-1@panelsPaged",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-plain/records/sort-1@panelsPaged",
+      "role": "week",
+      "median": 50.2,
+      "delta": 0.019920318725099584,
+      "repeats": [
+        0.05384615384615388,
+        0.028112449799196915,
+        0.0019762845849802257,
+        0.028056112224448926,
+        0.012072434607645732
+      ]
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-plain/records/sort-1@panelsPaged",
+      "role": "month",
+      "median": 51.8,
+      "delta": 0.03861003861003853,
+      "repeats": [
+        0.04693877551020398,
+        0.007874015748031704,
+        0.019607843137254832,
+        0.04190476190476189,
+        0.014625228519195455
+      ]
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-plain/records/sort-header@orders30",
+      "role": "today",
+      "median": 166.45
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-plain/records/sort-header@orders30",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-plain/records/sort-header@orders30",
+      "role": "week",
+      "median": 167.6,
+      "delta": -0.004773269689737347,
+      "repeats": [
+        -0.004211793020457266,
+        -0.01650943396226401,
+        -0.012382075471698117,
+        0.01687763713080148,
+        0.006038647342995196
+      ]
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-plain/records/sort-header@orders30",
+      "role": "month",
+      "median": 167.1,
+      "delta": -0.004189108318372159,
+      "repeats": [
+        0.002393776181927043,
+        -0.013847080072245554,
+        -0.04587155963302747,
+        -0.008383233532934131,
+        0.0036166365280287938
+      ]
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-plain/records/sort-header@ordersPaged",
+      "role": "today",
+      "median": 43.65
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-plain/records/sort-header@ordersPaged",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-plain/records/sort-header@ordersPaged",
+      "role": "week",
+      "median": 44.4,
+      "delta": -0.011261261261261257,
+      "repeats": [
+        0.04415011037527594,
+        -0.0377777777777778,
+        -0.040632054176072185,
+        0.013544018058690765,
+        -0.008869179600886845
+      ]
+    },
+    {
+      "suite": "survey-js-ui",
+      "id": "records-plain/records/sort-header@ordersPaged",
+      "role": "month",
+      "median": 43.5,
+      "delta": -0.006896551724137834,
+      "repeats": [
+        -0.009153318077803285,
+        -0.026490066225165476,
+        0.025641025641025772,
+        -0.02934537246049651,
+        0.004672897196261738
+      ]
+    },
+    {
+      "suite": "vue3",
+      "id": "calculations/load/paint",
+      "role": "today",
+      "median": 392.6
+    },
+    {
+      "suite": "vue3",
+      "id": "calculations/load/paint",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "vue3",
+      "id": "calculations/load/paint",
+      "role": "week",
+      "median": 389.9,
+      "delta": 0.0028212362144139913,
+      "repeats": [
+        0.009371833839918908,
+        -0.0027883396704689867,
+        -0.009489612721210516,
+        0.01594354417145838,
+        0.0033626487325399967
+      ]
+    },
+    {
+      "suite": "vue3",
+      "id": "calculations/load/paint",
+      "role": "month",
+      "median": 440.7,
+      "delta": -0.10687542545949613,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.11310757889887124,
+        -0.09388596290359519,
+        -0.11303960836671112,
+        -0.11564023039432869,
+        -0.10535917901938419
+      ]
+    },
+    {
+      "suite": "vue3",
+      "id": "complexLogic/answer/type",
+      "role": "today",
+      "median": 293.85
+    },
+    {
+      "suite": "vue3",
+      "id": "complexLogic/answer/type",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "vue3",
+      "id": "complexLogic/answer/type",
+      "role": "week",
+      "median": 337.7,
+      "delta": -0.11045306485045903,
+      "verdict": "up",
+      "counterKind": "heap",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.09463532248342388,
+        -0.1228384019081693,
+        -0.1523505513639002,
+        -0.12289013917678415,
+        -0.12741424041510518
+      ]
+    },
+    {
+      "suite": "vue3",
+      "id": "complexLogic/answer/type",
+      "role": "month",
+      "median": 400.3,
+      "delta": -0.28328753434923815,
+      "verdict": "up",
+      "counterKind": "heap",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.26080439670247324,
+        -0.28083396131625216,
+        -0.2664835164835164,
+        -0.27526492633755495,
+        -0.31163708086785014
+      ]
+    },
+    {
+      "suite": "vue3",
+      "id": "complexLogic/load/paint",
+      "role": "today",
+      "median": 1687.75
+    },
+    {
+      "suite": "vue3",
+      "id": "complexLogic/load/paint",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "vue3",
+      "id": "complexLogic/load/paint",
+      "role": "week",
+      "median": 1887.1,
+      "delta": -0.10598272481585502,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.07573632538569419,
+        -0.10882946257694093,
+        -0.08438177874186548,
+        -0.13417412961687236,
+        -0.0716892157413126
+      ]
+    },
+    {
+      "suite": "vue3",
+      "id": "complexLogic/load/paint",
+      "role": "month",
+      "median": 1995.2,
+      "delta": -0.15011026463512434,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.17766472143249046,
+        -0.12576716999512905,
+        -0.13112012164216935,
+        -0.1412204234122042,
+        -0.18541932194748922
+      ]
+    },
+    {
+      "suite": "vue3",
+      "id": "expressions/load/paint",
+      "role": "today",
+      "median": 3575.2
+    },
+    {
+      "suite": "vue3",
+      "id": "expressions/load/paint",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "vue3",
+      "id": "expressions/load/paint",
+      "role": "week",
+      "median": 3578.3,
+      "delta": 0.001481150266886333,
+      "repeats": [
+        0.0493163654590516,
+        -0.006054406723432382,
+        0.00016767738870404614,
+        0.001819097727527197,
+        0.004371368943538734
+      ]
+    },
+    {
+      "suite": "vue3",
+      "id": "expressions/load/paint",
+      "role": "month",
+      "median": 3676.6,
+      "delta": -0.02869498993635422,
+      "repeats": [
+        -0.027833164895796347,
+        -0.02445355191256826,
+        -0.030984616219442707,
+        -0.03408606731998298,
+        -0.029431000654022266
+      ]
+    },
+    {
+      "suite": "vue3",
+      "id": "large/load/paint",
+      "role": "today",
+      "median": 1021.75
+    },
+    {
+      "suite": "vue3",
+      "id": "large/load/paint",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "vue3",
+      "id": "large/load/paint",
+      "role": "week",
+      "median": 1025.9,
+      "delta": -0.0031192123988693643,
+      "repeats": [
+        -0.003022031585104168,
+        -0.005653572472950619,
+        0.0027171276079571705,
+        -0.00739299610894939,
+        -0.0006851996867659471
+      ]
+    },
+    {
+      "suite": "vue3",
+      "id": "large/load/paint",
+      "role": "month",
+      "median": 1147.8,
+      "delta": -0.11003659174072133,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.1125522284122562,
+        -0.1103243290497421,
+        -0.11409569873898762,
+        -0.1061559986009093,
+        -0.1110047013755876
+      ]
+    },
+    {
+      "suite": "vue3",
+      "id": "manyPages/load/paint",
+      "role": "today",
+      "median": 484.04999999999995
+    },
+    {
+      "suite": "vue3",
+      "id": "manyPages/load/paint",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "vue3",
+      "id": "manyPages/load/paint",
+      "role": "week",
+      "median": 488.6,
+      "delta": -0.009619320507572748,
+      "repeats": [
+        0.0073007926574886195,
+        -0.031218118751275226,
+        0.017813267813267863,
+        -0.0035066006600660282,
+        -0.0003886513797124458
+      ]
+    },
+    {
+      "suite": "vue3",
+      "id": "manyPages/load/paint",
+      "role": "month",
+      "median": 493,
+      "delta": -0.01784989858012176,
+      "repeats": [
+        -0.031294165152432885,
+        -0.0026433509556730295,
+        -0.026792908944399563,
+        -0.01821493624772308,
+        0
+      ]
+    },
+    {
+      "suite": "vue3",
+      "id": "manyPages/pages/next10",
+      "role": "today",
+      "median": 295.5
+    },
+    {
+      "suite": "vue3",
+      "id": "manyPages/pages/next10",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "vue3",
+      "id": "manyPages/pages/next10",
+      "role": "week",
+      "median": 300.5,
+      "delta": -0.008652246256239726,
+      "repeats": [
+        -0.01517150395778355,
+        -0.04212218649517696,
+        -0.006384408602150615,
+        0.05553602811950786,
+        0.037256267409470745
+      ]
+    },
+    {
+      "suite": "vue3",
+      "id": "manyPages/pages/next10",
+      "role": "month",
+      "median": 302,
+      "delta": -0.02516556291390737,
+      "repeats": [
+        -0.06085842408712361,
+        -0.0027100271002710175,
+        -0.0734426229508196,
+        -0.013694054776218989,
+        -0.020032840722496004
+      ]
+    },
+    {
+      "suite": "vue3",
+      "id": "records-10k/load/paint",
+      "role": "today",
+      "median": 1203.75
+    },
+    {
+      "suite": "vue3",
+      "id": "records-10k/load/paint",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "vue3",
+      "id": "records-10k/load/paint",
+      "role": "week",
+      "median": 1322,
+      "delta": -0.0870650529500756,
+      "repeats": [
+        -0.039788199697428084,
+        -0.08552531549338604,
+        -0.08495053990787582,
+        -0.08884859474161377,
+        -0.08971934336939269
+      ]
+    },
+    {
+      "suite": "vue3",
+      "id": "records-10k/load/paint",
+      "role": "month",
+      "median": 1872.6,
+      "delta": -0.36446651714194167,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.3477284874398717,
+        -0.3596439169139466,
+        -0.37458423525685025,
+        -0.3571009233068261,
+        -0.35221674876847286
+      ]
+    },
+    {
+      "suite": "vue3",
+      "id": "records-10k/records/edit-cell@orders",
+      "role": "today",
+      "median": 276.25
+    },
+    {
+      "suite": "vue3",
+      "id": "records-10k/records/edit-cell@orders",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "vue3",
+      "id": "records-10k/records/edit-cell@orders",
+      "role": "week",
+      "median": 336,
+      "delta": -0.16815476190476186,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.22231496939343343,
+        -0.13155555555555554,
+        -0.15784726398075766,
+        -0.15704183853859743,
+        -0.2003025718608169
+      ]
+    },
+    {
+      "suite": "vue3",
+      "id": "records-10k/records/edit-cell@orders",
+      "role": "month",
+      "median": 336.4,
+      "delta": -0.1923305588585018,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.1923305588585018,
+        -0.10116977552956052,
+        -0.2050902633915358,
+        -0.1781592187037585,
+        -0.22421524663677128
+      ]
+    },
+    {
+      "suite": "vue3",
+      "id": "records-10k/records/sort-header@orders",
+      "role": "today",
+      "median": 231.25
+    },
+    {
+      "suite": "vue3",
+      "id": "records-10k/records/sort-header@orders",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "vue3",
+      "id": "records-10k/records/sort-header@orders",
+      "role": "week",
+      "median": 288.1,
+      "delta": -0.198542172856647,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.1975095122794881,
+        -0.16410439756882367,
+        -0.1871657754010695,
+        -0.23857526881720437,
+        -0.18204849800941014
+      ]
+    },
+    {
+      "suite": "vue3",
+      "id": "records-10k/records/sort-header@orders",
+      "role": "month",
+      "median": 277.2,
+      "delta": -0.16486291486291482,
+      "verdict": "up",
+      "counterKind": "heap",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.15010877447425675,
+        -0.21107628004179735,
+        -0.16666666666666663,
+        -0.17579250720461093,
+        -0.127100073046019
+      ]
+    },
+    {
+      "suite": "vue3",
+      "id": "records-1k/load/paint",
+      "role": "today",
+      "median": 1183.65
+    },
+    {
+      "suite": "vue3",
+      "id": "records-1k/load/paint",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "vue3",
+      "id": "records-1k/load/paint",
+      "role": "week",
+      "median": 1220.1,
+      "delta": -0.02475206950249964,
+      "repeats": [
+        -0.012385394884992795,
+        -0.059741526456961735,
+        -0.015132514003845743,
+        -0.016566882637578995,
+        -0.05671666256864172
+      ]
+    },
+    {
+      "suite": "vue3",
+      "id": "records-1k/load/paint",
+      "role": "month",
+      "median": 1304,
+      "delta": -0.09386503067484675,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.1300243605359318,
+        -0.08681352302279333,
+        -0.08667773083886532,
+        -0.10217184527584011,
+        -0.07100262383716305
+      ]
+    },
+    {
+      "suite": "vue3",
+      "id": "records-plain/records/sort-header@orders30",
+      "role": "today",
+      "median": 180.85
+    },
+    {
+      "suite": "vue3",
+      "id": "records-plain/records/sort-header@orders30",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "vue3",
+      "id": "records-plain/records/sort-header@orders30",
+      "role": "week",
+      "median": 178.9,
+      "delta": -0.0005589714924538747,
+      "repeats": [
+        -0.002293577981651418,
+        0.010555555555555651,
+        -0.0005589714924538747,
+        -0.005599104143337086,
+        -0.0005482456140351033
+      ]
+    },
+    {
+      "suite": "vue3",
+      "id": "records-plain/records/sort-header@orders30",
+      "role": "month",
+      "median": 179.9,
+      "delta": 0.006670372429127269,
+      "repeats": [
+        -0.0005518763796908965,
+        -0.019011406844106515,
+        0.0044543429844099425,
+        0.046830382638492374,
+        -0.03391684901531733
+      ]
+    },
+    {
+      "suite": "vue3",
+      "id": "records-plain/records/sort-header@ordersPaged",
+      "role": "today",
+      "median": 85.25
+    },
+    {
+      "suite": "vue3",
+      "id": "records-plain/records/sort-header@ordersPaged",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "vue3",
+      "id": "records-plain/records/sort-header@ordersPaged",
+      "role": "week",
+      "median": 85.7,
+      "delta": -0.014002333722287097,
+      "repeats": [
+        -0.036739380022961954,
+        -0.019883040935672502,
+        -0.035388127853881235,
+        -0.030963302752293642,
+        0.01670644391408116
+      ]
+    },
+    {
+      "suite": "vue3",
+      "id": "records-plain/records/sort-header@ordersPaged",
+      "role": "month",
+      "median": 88.1,
+      "delta": -0.017026106696935273,
+      "repeats": [
+        -0.006984866123399436,
+        0.01292596944770863,
+        -0.04932735426008972,
+        0.04761904761904767,
+        -0.021444695259593582
+      ]
+    },
+    {
+      "suite": "angular",
+      "id": "calculations/load/paint",
+      "role": "today",
+      "median": 834.4
+    },
+    {
+      "suite": "angular",
+      "id": "calculations/load/paint",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "angular",
+      "id": "calculations/load/paint",
+      "role": "week",
+      "median": 832.6,
+      "delta": 0.0021619024741772463,
+      "repeats": [
+        -0.00047755491881562584,
+        0.00927040693474579,
+        0.005336567616737398,
+        0.005044439106413501,
+        -0.01145311381531855
+      ]
+    },
+    {
+      "suite": "angular",
+      "id": "calculations/load/paint",
+      "role": "month",
+      "median": 951.2,
+      "delta": -0.12268713204373427,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.11218527568256653,
+        -0.11393606920561239,
+        -0.11981518429066462,
+        -0.1328108672936259,
+        -0.12614221195252606
+      ]
+    },
+    {
+      "suite": "angular",
+      "id": "complexLogic/answer/type",
+      "role": "today",
+      "median": 463.75
+    },
+    {
+      "suite": "angular",
+      "id": "complexLogic/answer/type",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "angular",
+      "id": "complexLogic/answer/type",
+      "role": "week",
+      "median": 533.6,
+      "delta": -0.12481259370314846,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.1458496476115897,
+        -0.14636790748102635,
+        -0.09812270176117677,
+        -0.14845735027223228,
+        -0.08669715649234433
+      ]
+    },
+    {
+      "suite": "angular",
+      "id": "complexLogic/answer/type",
+      "role": "month",
+      "median": 611,
+      "delta": -0.2543371522094926,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.21603193081656413,
+        -0.2657070279424216,
+        -0.2914638104511522,
+        -0.25955249569707406,
+        -0.2456628477905074
+      ]
+    },
+    {
+      "suite": "angular",
+      "id": "complexLogic/load/paint",
+      "role": "today",
+      "median": 1310.1999999999998
+    },
+    {
+      "suite": "angular",
+      "id": "complexLogic/load/paint",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "angular",
+      "id": "complexLogic/load/paint",
+      "role": "week",
+      "median": 1478.1,
+      "delta": -0.11230633921926803,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.10913110470958676,
+        -0.1240652617267165,
+        -0.1043736902589062,
+        -0.12193819662283922,
+        -0.11644299850887907
+      ]
+    },
+    {
+      "suite": "angular",
+      "id": "complexLogic/load/paint",
+      "role": "month",
+      "median": 1564.7,
+      "delta": -0.16757205854157353,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.15929936305732473,
+        -0.1631165208571067,
+        -0.16815180460285928,
+        -0.17357230037900695,
+        -0.1690647482014389
+      ]
+    },
+    {
+      "suite": "angular",
+      "id": "expressions/load/paint",
+      "role": "today",
+      "median": 3809.75
+    },
+    {
+      "suite": "angular",
+      "id": "expressions/load/paint",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "angular",
+      "id": "expressions/load/paint",
+      "role": "week",
+      "median": 3793.7,
+      "delta": 0.003980283100930571,
+      "repeats": [
+        0.0010762284754304297,
+        0.003574076035158358,
+        -0.0009420877711774356,
+        0.0027687682936476943,
+        0.0052741225178660756
+      ]
+    },
+    {
+      "suite": "angular",
+      "id": "expressions/load/paint",
+      "role": "month",
+      "median": 3948.7,
+      "delta": -0.034922886013118104,
+      "repeats": [
+        -0.04401803026869122,
+        -0.04669806593847081,
+        -0.03188221855565421,
+        -0.03170204652345232,
+        -0.026305098517164338
+      ]
+    },
+    {
+      "suite": "angular",
+      "id": "large/load/paint",
+      "role": "today",
+      "median": 771.85
+    },
+    {
+      "suite": "angular",
+      "id": "large/load/paint",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "angular",
+      "id": "large/load/paint",
+      "role": "week",
+      "median": 784.1,
+      "delta": -0.006121668154572157,
+      "repeats": [
+        0.009979529170931256,
+        -0.01992385786802031,
+        -0.0024087221095334677,
+        0.007453096890259525,
+        -0.029841349785948212
+      ]
+    },
+    {
+      "suite": "angular",
+      "id": "large/load/paint",
+      "role": "month",
+      "median": 867.9,
+      "delta": -0.11441410300725885,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.11694895725313981,
+        -0.10768517445230097,
+        -0.11678915939366097,
+        -0.11261778901401975,
+        -0.11770821300681544
+      ]
+    },
+    {
+      "suite": "angular",
+      "id": "manyPages/load/paint",
+      "role": "today",
+      "median": 878.8
+    },
+    {
+      "suite": "angular",
+      "id": "manyPages/load/paint",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "angular",
+      "id": "manyPages/load/paint",
+      "role": "week",
+      "median": 880.6,
+      "delta": 0.00022711787417661888,
+      "repeats": [
+        0.008507702920211635,
+        0.0032973280272881045,
+        -0.00508302270416805,
+        0.003662165255207128,
+        -0.005851243389220273
+      ]
+    },
+    {
+      "suite": "angular",
+      "id": "manyPages/load/paint",
+      "role": "month",
+      "median": 911.1,
+      "delta": -0.036110196465810485,
+      "repeats": [
+        -0.03830954994511526,
+        -0.03296703296703296,
+        -0.0347835568640279,
+        -0.042287467134092815,
+        -0.04357370211831857
+      ]
+    },
+    {
+      "suite": "angular",
+      "id": "manyPages/pages/next10",
+      "role": "today",
+      "median": 340.7
+    },
+    {
+      "suite": "angular",
+      "id": "manyPages/pages/next10",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "angular",
+      "id": "manyPages/pages/next10",
+      "role": "week",
+      "median": 346.8,
+      "delta": -0.018742791234140688,
+      "repeats": [
+        -0.025352924229328777,
+        -0.004692082111437013,
+        -0.018742791234140688,
+        -0.005187319884726205,
+        -0.008663008951775963
+      ]
+    },
+    {
+      "suite": "angular",
+      "id": "manyPages/pages/next10",
+      "role": "month",
+      "median": 364.4,
+      "delta": -0.06421514818880347,
+      "repeats": [
+        -0.05751238304898176,
+        -0.05905077262693148,
+        -0.11726128016789084,
+        -0.06833150384193187,
+        -0.060989010989010994
+      ]
+    },
+    {
+      "suite": "angular",
+      "id": "records-10k/load/paint",
+      "role": "today",
+      "median": 1287.75
+    },
+    {
+      "suite": "angular",
+      "id": "records-10k/load/paint",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "angular",
+      "id": "records-10k/load/paint",
+      "role": "week",
+      "median": 1419.3,
+      "delta": -0.08898752906362284,
+      "repeats": [
+        -0.10638888888888887,
+        -0.09075642012455376,
+        -0.06905899978597418,
+        -0.07729675667952574,
+        -0.09321260616270088
+      ]
+    },
+    {
+      "suite": "angular",
+      "id": "records-10k/load/paint",
+      "role": "month",
+      "median": 2019.8,
+      "delta": -0.36627388850381226,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.37279534929549707,
+        -0.36013899230578306,
+        -0.370284186553124,
+        -0.3614541143929665,
+        -0.36721639180409793
+      ]
+    },
+    {
+      "suite": "angular",
+      "id": "records-10k/records/edit-cell@orders",
+      "role": "today",
+      "median": 283.35
+    },
+    {
+      "suite": "angular",
+      "id": "records-10k/records/edit-cell@orders",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "angular",
+      "id": "records-10k/records/edit-cell@orders",
+      "role": "week",
+      "median": 330.4,
+      "delta": -0.15042372881355925,
+      "rerun": "unconfirmed",
+      "repeats": [
+        -0.12798264642082435,
+        -0.24084350721420633,
+        -0.010664993726474337,
+        -0.23494140092668303,
+        -0.13020509633312627
+      ]
+    },
+    {
+      "suite": "angular",
+      "id": "records-10k/records/edit-cell@orders",
+      "role": "month",
+      "median": 419.7,
+      "delta": -0.32094353109363827,
+      "verdict": "down",
+      "counterKind": "heap",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.3458856345885635,
+        -0.3128425065522993,
+        -0.3195375722543352,
+        -0.3174028481776491,
+        -0.30724497213472257
+      ]
+    },
+    {
+      "suite": "angular",
+      "id": "records-10k/records/sort-header@orders",
+      "role": "today",
+      "median": 219.3
+    },
+    {
+      "suite": "angular",
+      "id": "records-10k/records/sort-header@orders",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "angular",
+      "id": "records-10k/records/sort-header@orders",
+      "role": "week",
+      "median": 264.7,
+      "delta": -0.18133736305251225,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.15171650055370978,
+        -0.15803108808290156,
+        -0.1554949337490258,
+        -0.17700799390940236,
+        -0.1813292354975029
+      ]
+    },
+    {
+      "suite": "angular",
+      "id": "records-10k/records/sort-header@orders",
+      "role": "month",
+      "median": 282.9,
+      "delta": -0.22234004948745134,
+      "verdict": "up",
+      "counterKind": "heap",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.19427328742297922,
+        -0.24315789473684213,
+        -0.20799143774527296,
+        -0.22810734463276838,
+        -0.22273208612777984
+      ]
+    },
+    {
+      "suite": "angular",
+      "id": "records-1k/load/paint",
+      "role": "today",
+      "median": 1145
+    },
+    {
+      "suite": "angular",
+      "id": "records-1k/load/paint",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "angular",
+      "id": "records-1k/load/paint",
+      "role": "week",
+      "median": 1166.6,
+      "delta": -0.02794445396879819,
+      "repeats": [
+        -0.0068795651435367144,
+        -0.06971606251534235,
+        -0.026884508990318023,
+        -0.023926327566916372,
+        -0.029915995199725542
+      ]
+    },
+    {
+      "suite": "angular",
+      "id": "records-1k/load/paint",
+      "role": "month",
+      "median": 1349.9,
+      "delta": -0.14156604192903188,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.13706929193487316,
+        -0.1527580270937804,
+        -0.135752688172043,
+        -0.13664640686449758,
+        -0.133978785505802
+      ]
+    },
+    {
+      "suite": "angular",
+      "id": "records-plain/records/sort-header@orders30",
+      "role": "today",
+      "median": 126.25
+    },
+    {
+      "suite": "angular",
+      "id": "records-plain/records/sort-header@orders30",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "angular",
+      "id": "records-plain/records/sort-header@orders30",
+      "role": "week",
+      "median": 127.55,
+      "delta": -0.016072128577028555,
+      "repeats": [
+        -0.033984374999999956,
+        -0.036060488561457826,
+        0.005462348809988304,
+        0.005973715651135025,
+        -0.011521652761223633
+      ]
+    },
+    {
+      "suite": "angular",
+      "id": "records-plain/records/sort-header@orders30",
+      "role": "month",
+      "median": 193.3,
+      "delta": -0.33962752198654944,
+      "verdict": "down",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.33498953974895396,
+        -0.3335913312693498,
+        -0.3464154892726321,
+        -0.34505949301603733,
+        -0.3329896907216494
+      ]
+    },
+    {
+      "suite": "angular",
+      "id": "records-plain/records/sort-header@ordersPaged",
+      "role": "today",
+      "median": 44.349999999999994
+    },
+    {
+      "suite": "angular",
+      "id": "records-plain/records/sort-header@ordersPaged",
+      "role": "yesterday",
+      "mark": "same",
+      "reason": "today"
+    },
+    {
+      "suite": "angular",
+      "id": "records-plain/records/sort-header@ordersPaged",
+      "role": "week",
+      "median": 45.6,
+      "delta": -0.013157894736842146,
+      "repeats": [
+        -0.01333333333333342,
+        -0.17902350813743217,
+        0.034324942791762014,
+        -0.026200873362445365,
+        0.017857142857143016
+      ]
+    },
+    {
+      "suite": "angular",
+      "id": "records-plain/records/sort-header@ordersPaged",
+      "role": "month",
+      "median": 62.1,
+      "delta": -0.29468599033816434,
+      "verdict": "down",
+      "counterKind": "heap",
+      "rerun": "confirmed",
+      "repeats": [
+        -0.3015873015873016,
+        -0.28503184713375795,
+        -0.2961165048543689,
+        -0.3230016313213703,
+        -0.30114566284779043
+      ]
+    }
+  ]
+}
