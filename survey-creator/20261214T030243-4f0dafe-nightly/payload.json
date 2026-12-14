@@ -1,0 +1,42 @@
+{
+  "content": "⚠️ survey-creator nightly\nnot run (worker failed): react typical/edit/title-type <https://github.com/surveyjs/surveyjs-performance-monitor/actions/runs/49202505944/job/151365643339>\nrun: <https://github.com/surveyjs/surveyjs-performance-monitor/actions/runs/49202505944>",
+  "embeds": [
+    {
+      "title": "Builds",
+      "description": "**today** [4f0dafecf](https://github.com/surveyjs/survey-creator/commit/4f0dafecf7ea68568024532b07f71ed2db55e087) · 11.12.2026 · library [346b5bc5b](https://github.com/surveyjs/survey-library/commit/346b5bc5be259a57436e9f264fd3cd31691f09ab)\n**yesterday** [4f0dafecf](https://github.com/surveyjs/survey-creator/commit/4f0dafecf7ea68568024532b07f71ed2db55e087) · 11.12.2026 · = today · library [346b5bc5b](https://github.com/surveyjs/survey-library/commit/346b5bc5be259a57436e9f264fd3cd31691f09ab)\n**week** [9ca5473c9](https://github.com/surveyjs/survey-creator/commit/9ca5473c951d2641a0b991882de2a48d6eb79154) · 04.12.2026 · library [77af82893](https://github.com/surveyjs/survey-library/commit/77af82893420fc9b94e80851e52660be91847aab)\n**month** [2cba69fdb](https://github.com/surveyjs/survey-creator/commit/2cba69fdb90e88b1a4cee3066d2093ea97c8c32f) · 13.11.2026 · library [5f275a7d8](https://github.com/surveyjs/survey-library/commit/5f275a7d8daa4ae5a499c5d5302964474fd78e62)"
+    }
+  ],
+  "allowed_mentions": {
+    "parse": []
+  },
+  "attachments": [
+    {
+      "id": 0,
+      "filename": "overview.png"
+    },
+    {
+      "id": 1,
+      "filename": "core.md"
+    },
+    {
+      "id": 2,
+      "filename": "react.md"
+    },
+    {
+      "id": 3,
+      "filename": "vue3.md"
+    },
+    {
+      "id": 4,
+      "filename": "angular.md"
+    },
+    {
+      "id": 5,
+      "filename": "survey-creator-js.md"
+    },
+    {
+      "id": 6,
+      "filename": "results.tar.gz"
+    }
+  ]
+}
