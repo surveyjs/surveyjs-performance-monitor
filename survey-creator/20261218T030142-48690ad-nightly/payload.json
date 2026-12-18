@@ -1,0 +1,50 @@
+{
+  "content": "📊 survey-creator nightly\nrun: <https://github.com/surveyjs/surveyjs-performance-monitor/actions/runs/50213910499>",
+  "embeds": [
+    {
+      "title": "Builds",
+      "description": "**today** [48690ad9f](https://github.com/surveyjs/survey-creator/commit/48690ad9f95289b4a91ecd96906be4474241131f) · 17.12.2026 · library [fd4432a25](https://github.com/surveyjs/survey-library/commit/fd4432a25dfd47fac9913ea395192cce2c88d426)\n**yesterday** [2e86257b8](https://github.com/surveyjs/survey-creator/commit/2e86257b867ba102c670ff5a42d12019270bed0f) · 16.12.2026 · library [4830153ea](https://github.com/surveyjs/survey-library/commit/4830153eacfdcdfcaba0260ceea8d45e76700e90)\n**week** [141411698](https://github.com/surveyjs/survey-creator/commit/14141169856cfe269835010ab19c443fa829e217) · 10.12.2026 · library [eda3f9337](https://github.com/surveyjs/survey-library/commit/eda3f93378e2a9b32746693c560e2f4108b5b2cf)\n**month** [0841d9bb3](https://github.com/surveyjs/survey-creator/commit/0841d9bb3ed0db5eeb5f3889cd98efe60d0a8d35) · 17.11.2026 · library [598c0b174](https://github.com/surveyjs/survey-library/commit/598c0b174c63e788956d935970c907535f8d1cac)"
+    },
+    {
+      "title": "Commits since yesterday (1)",
+      "description": "[#8293](https://github.com/surveyjs/survey-creator/pull/8293) fix(expression-editor): render the variable picker's title as HTML"
+    },
+    {
+      "title": "survey-library commits since yesterday (4)",
+      "description": "[#12564](https://github.com/surveyjs/survey-library/pull/12564) fix(survey-core): report only the completed ranking on a partial assignment\n[#12565](https://github.com/surveyjs/survey-library/pull/12565) perf(survey-core): build progress bar items lazily and stop handling onPageVisibleChanged\n[#12562](https://github.com/surveyjs/survey-library/pull/12562) fix(survey-core): keep pages without answers in the TOC and progress bar during an answer…\n[#12563](https://github.com/surveyjs/survey-library/pull/12563) fix(survey-core): expand a lazy-rendered panel to its real height instead of clipping the…"
+    }
+  ],
+  "allowed_mentions": {
+    "parse": []
+  },
+  "attachments": [
+    {
+      "id": 0,
+      "filename": "overview.png"
+    },
+    {
+      "id": 1,
+      "filename": "core.md"
+    },
+    {
+      "id": 2,
+      "filename": "react.md"
+    },
+    {
+      "id": 3,
+      "filename": "vue3.md"
+    },
+    {
+      "id": 4,
+      "filename": "angular.md"
+    },
+    {
+      "id": 5,
+      "filename": "survey-creator-js.md"
+    },
+    {
+      "id": 6,
+      "filename": "results.tar.gz"
+    }
+  ]
+}
