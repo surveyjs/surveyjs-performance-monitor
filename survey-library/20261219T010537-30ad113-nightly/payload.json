@@ -1,0 +1,71 @@
+{
+  "content": "📊 survey-library nightly\nrun: <https://github.com/surveyjs/surveyjs-performance-monitor/actions/runs/50422776518>",
+  "embeds": [
+    {
+      "title": "Builds",
+      "description": "**today** [30ad11357](https://github.com/surveyjs/survey-library/commit/30ad113575862a1e2a505da35bdf4a2cf1672c7a) · 18.12.2026\n**yesterday** [fd4432a25](https://github.com/surveyjs/survey-library/commit/fd4432a25dfd47fac9913ea395192cce2c88d426) · 17.12.2026\n**week** [346b5bc5b](https://github.com/surveyjs/survey-library/commit/346b5bc5be259a57436e9f264fd3cd31691f09ab) · 11.12.2026\n**month** [9e5b74b48](https://github.com/surveyjs/survey-library/commit/9e5b74b48124c0d084c1b5ab07b69729d86674ce) · 18.11.2026"
+    },
+    {
+      "title": "Commits since yesterday (6)",
+      "description": "[#12552](https://github.com/surveyjs/survey-library/pull/12552) refactor(survey-core): one data behavior for Dynamic Panel, matrix and composite question…\n[#12566](https://github.com/surveyjs/survey-library/pull/12566) feat(survey-core): report which locale a localizable string change wrote\n[#12568](https://github.com/surveyjs/survey-library/pull/12568) fix(progress-bar): vertically center inline navigation titles without description\n[2636642d0](https://github.com/surveyjs/survey-library/commit/2636642d0de1bae3d1bf0b366a654032366f95f5) updated survey-library docs \\[azurepipelines skip\\]\n[46a8e01f0](https://github.com/surveyjs/survey-library/commit/46a8e01f02c66c5cc53013960d37f0e30064d89b) Release: 3.4.0 \\[azurepipelines skip\\]\n[74a2ce769](https://github.com/surveyjs/survey-library/commit/74a2ce7690ae0746448359a50e3dc461b8ba1d35) Add survey preview demo links"
+    },
+    {
+      "title": "core · 8 faster vs yesterday",
+      "description": "`records-1k/records/next@orders` 87.4 ms · y 🟢 −27% · w 🟢 −26% · m 🟢 −33%\n`records-1k/records/filter-set@orders` 201 ms · y 🟢 −18% · w 🟢 −18% · m 🟢 −20%\n`records-1k/records/sort-1@orders` 44.3 ms · y 🟢 −15% · w 🟢 −14% · m 🟢 −23%\n`records-10k/records/next@orders` 134 ms · y 🟢 −12% · w 🟢 −12% · m 🟢 −29%\n`records-10k/records/filter-set@orders` 298 ms · y 🟢 −12% · w 🟢 −12% · m 🟢 −22%\n`records-10k/records/first-visit@orders` 404 ms · y 🟢 −11% · w 🟢 −10% · m 🟢 −20%\n`records-10k/records/filter-clear@orders` 475 ms · y 🟢 −10% · w 🟢 −10% · m 🟢 −23%\n`records-10k/records/filter-change@orders` 507 ms · y 🟢 −9% · w −8% · m 🟢 −20%",
+      "color": 6266484
+    },
+    {
+      "title": "react · 1 faster vs yesterday",
+      "description": "`records-plain/records/sort-header@orders30` 80.4 ms · y 🟢 −12% · w −12% · m 🟢 −16%",
+      "color": 6266484
+    },
+    {
+      "title": "survey-js-ui · 1 faster vs yesterday",
+      "description": "`records-plain/records/sort-header@orders30` 72.9 ms · y 🟢 −13% · w 🟢 −13% · m 🟢 −15%",
+      "color": 6266484
+    },
+    {
+      "title": "vue3 · 1 faster vs yesterday",
+      "description": "`records-plain/records/sort-header@orders30` 154 ms · y 🟢 −13% · w 🟢 −13% · m 🟢 −15%",
+      "color": 6266484
+    },
+    {
+      "title": "angular · 1 faster vs yesterday",
+      "description": "`records-plain/records/sort-header@orders30` 117 ms · y 🟢 −13% · w −9% · m 🟢 −41%",
+      "color": 6266484
+    }
+  ],
+  "allowed_mentions": {
+    "parse": []
+  },
+  "attachments": [
+    {
+      "id": 0,
+      "filename": "overview.png"
+    },
+    {
+      "id": 1,
+      "filename": "core.md"
+    },
+    {
+      "id": 2,
+      "filename": "react.md"
+    },
+    {
+      "id": 3,
+      "filename": "survey-js-ui.md"
+    },
+    {
+      "id": 4,
+      "filename": "vue3.md"
+    },
+    {
+      "id": 5,
+      "filename": "angular.md"
+    },
+    {
+      "id": 6,
+      "filename": "results.tar.gz"
+    }
+  ]
+}
