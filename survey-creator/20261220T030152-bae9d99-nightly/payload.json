@@ -1,0 +1,46 @@
+{
+  "content": "📊 survey-creator nightly\nrun: <https://github.com/surveyjs/surveyjs-performance-monitor/actions/runs/50573367520>",
+  "embeds": [
+    {
+      "title": "Builds",
+      "description": "**today** [bae9d9994](https://github.com/surveyjs/survey-creator/commit/bae9d999485541f53cf5e3e4b5d354477a106066) · 18.12.2026 · library [28eeb3c8a](https://github.com/surveyjs/survey-library/commit/28eeb3c8a93133973167b0eb87f639bd1424218c)\n**yesterday** [bae9d9994](https://github.com/surveyjs/survey-creator/commit/bae9d999485541f53cf5e3e4b5d354477a106066) · 18.12.2026 · library [30ad11357](https://github.com/surveyjs/survey-library/commit/30ad113575862a1e2a505da35bdf4a2cf1672c7a)\n**week** [4f0dafecf](https://github.com/surveyjs/survey-creator/commit/4f0dafecf7ea68568024532b07f71ed2db55e087) · 11.12.2026 · library [346b5bc5b](https://github.com/surveyjs/survey-library/commit/346b5bc5be259a57436e9f264fd3cd31691f09ab)\n**month** [c86fd7ca2](https://github.com/surveyjs/survey-creator/commit/c86fd7ca2295294cdb0e06019c523fdb2393b370) · 19.11.2026 · library [c5faf6d2f](https://github.com/surveyjs/survey-library/commit/c5faf6d2f0d724afd20fd2fc2bf65503660f718e)"
+    },
+    {
+      "title": "survey-library commits since yesterday (2)",
+      "description": "[28eeb3c8a](https://github.com/surveyjs/survey-library/commit/28eeb3c8a93133973167b0eb87f639bd1424218c) updated survey-library translation for master \\[azurepipelines skip\\]\n[#12573](https://github.com/surveyjs/survey-library/pull/12573) fix(i18n): review and improve Swedish (sv) localization"
+    }
+  ],
+  "allowed_mentions": {
+    "parse": []
+  },
+  "attachments": [
+    {
+      "id": 0,
+      "filename": "overview.png"
+    },
+    {
+      "id": 1,
+      "filename": "core.md"
+    },
+    {
+      "id": 2,
+      "filename": "react.md"
+    },
+    {
+      "id": 3,
+      "filename": "vue3.md"
+    },
+    {
+      "id": 4,
+      "filename": "angular.md"
+    },
+    {
+      "id": 5,
+      "filename": "survey-creator-js.md"
+    },
+    {
+      "id": 6,
+      "filename": "results.tar.gz"
+    }
+  ]
+}
