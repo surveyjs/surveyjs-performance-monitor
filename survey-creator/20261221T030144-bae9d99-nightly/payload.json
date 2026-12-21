@@ -1,0 +1,46 @@
+{
+  "content": "📊 survey-creator nightly\nrun: <https://github.com/surveyjs/surveyjs-performance-monitor/actions/runs/50718220823>",
+  "embeds": [
+    {
+      "title": "Builds",
+      "description": "**today** [bae9d9994](https://github.com/surveyjs/survey-creator/commit/bae9d999485541f53cf5e3e4b5d354477a106066) · 18.12.2026 · library [f32560389](https://github.com/surveyjs/survey-library/commit/f32560389f063b99988102da0a31cfbeac1fb1d1)\n**yesterday** [bae9d9994](https://github.com/surveyjs/survey-creator/commit/bae9d999485541f53cf5e3e4b5d354477a106066) · 18.12.2026 · library [28eeb3c8a](https://github.com/surveyjs/survey-library/commit/28eeb3c8a93133973167b0eb87f639bd1424218c)\n**week** [4f0dafecf](https://github.com/surveyjs/survey-creator/commit/4f0dafecf7ea68568024532b07f71ed2db55e087) · 11.12.2026 · library [346b5bc5b](https://github.com/surveyjs/survey-library/commit/346b5bc5be259a57436e9f264fd3cd31691f09ab)\n**month** [b59784acb](https://github.com/surveyjs/survey-creator/commit/b59784acbee739c000e61ced47d18f4cc35ea6c0) · 20.11.2026 · library [12123f42f](https://github.com/surveyjs/survey-library/commit/12123f42f38d113258d785cb42c7da49f0ee8abe)"
+    },
+    {
+      "title": "survey-library commits since yesterday (2)",
+      "description": "[f32560389](https://github.com/surveyjs/survey-library/commit/f32560389f063b99988102da0a31cfbeac1fb1d1) fix(paneldynamic): keep the template in design mode when the question's page is moved, fi…\n[#12595](https://github.com/surveyjs/survey-library/pull/12595) fix(survey-core): regex validator no longer fails an array whose items all match"
+    }
+  ],
+  "allowed_mentions": {
+    "parse": []
+  },
+  "attachments": [
+    {
+      "id": 0,
+      "filename": "overview.png"
+    },
+    {
+      "id": 1,
+      "filename": "core.md"
+    },
+    {
+      "id": 2,
+      "filename": "react.md"
+    },
+    {
+      "id": 3,
+      "filename": "vue3.md"
+    },
+    {
+      "id": 4,
+      "filename": "angular.md"
+    },
+    {
+      "id": 5,
+      "filename": "survey-creator-js.md"
+    },
+    {
+      "id": 6,
+      "filename": "results.tar.gz"
+    }
+  ]
+}
