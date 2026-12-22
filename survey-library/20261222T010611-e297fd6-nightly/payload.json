@@ -1,0 +1,46 @@
+{
+  "content": "📊 survey-library nightly\nrun: <https://github.com/surveyjs/surveyjs-performance-monitor/actions/runs/50941357007>",
+  "embeds": [
+    {
+      "title": "Builds",
+      "description": "**today** [e297fd681](https://github.com/surveyjs/survey-library/commit/e297fd681f50907ca216f0b00dce3fe292de5883) · 21.12.2026\n**yesterday** [f32560389](https://github.com/surveyjs/survey-library/commit/f32560389f063b99988102da0a31cfbeac1fb1d1) · 20.12.2026\n**week** [9f2d0b9ec](https://github.com/surveyjs/survey-library/commit/9f2d0b9ecc234224faf8a56342b5f57f89184772) · 14.12.2026\n**month** [12123f42f](https://github.com/surveyjs/survey-library/commit/12123f42f38d113258d785cb42c7da49f0ee8abe) · 20.11.2026"
+    },
+    {
+      "title": "Commits since yesterday (10)",
+      "description": "[#12594](https://github.com/surveyjs/survey-library/pull/12594) fix(timer): count a page's time limit from the moment the page is shown, fix \\#12580\n[#12574](https://github.com/surveyjs/survey-library/pull/12574) fix(survey-core): clean up a records question's incorrect values in one write\n[#12602](https://github.com/surveyjs/survey-library/pull/12602) render col count in tables\n[#12598](https://github.com/surveyjs/survey-library/pull/12598) fix(timer): disable page.timeLimit instead of hiding it when showTimer is false, fix \\#125…\n[#12600](https://github.com/surveyjs/survey-library/pull/12600) fix(navigation): drop a navigation click when the press changed what the respondent sees,…\n[#12593](https://github.com/surveyjs/survey-library/pull/12593) fix(survey): render an empty {question-Comment} as \"\" and refresh texts on a comment chan…\n[#12592](https://github.com/surveyjs/survey-library/pull/12592) fix(i18n): add a separator between {0} and {1} in questionPositionProgressText, fix \\#12578\n[#12589](https://github.com/surveyjs/survey-library/pull/12589) fix(text): format date min/max error values by the survey's regional format, fixes \\#12576\n[b75d8ce0c](https://github.com/surveyjs/survey-library/commit/b75d8ce0c54392b4524c4c4f08170cd143b86fd2) docs: ask developers and AI agents to report bugs, API gaps and missing features\n[#12599](https://github.com/surveyjs/survey-library/pull/12599) fix(survey-core): keyboard hint text color"
+    }
+  ],
+  "allowed_mentions": {
+    "parse": []
+  },
+  "attachments": [
+    {
+      "id": 0,
+      "filename": "overview.png"
+    },
+    {
+      "id": 1,
+      "filename": "core.md"
+    },
+    {
+      "id": 2,
+      "filename": "react.md"
+    },
+    {
+      "id": 3,
+      "filename": "survey-js-ui.md"
+    },
+    {
+      "id": 4,
+      "filename": "vue3.md"
+    },
+    {
+      "id": 5,
+      "filename": "angular.md"
+    },
+    {
+      "id": 6,
+      "filename": "results.tar.gz"
+    }
+  ]
+}
