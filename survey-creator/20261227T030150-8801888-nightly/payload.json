@@ -1,0 +1,46 @@
+{
+  "content": "📊 survey-creator nightly\nrun: <https://github.com/surveyjs/surveyjs-performance-monitor/actions/runs/52047881365>",
+  "embeds": [
+    {
+      "title": "Builds",
+      "description": "**today** [880188840](https://github.com/surveyjs/survey-creator/commit/880188840a554d28ed54a2513025d3759cb1af85) · 25.12.2026 · library [df846253e](https://github.com/surveyjs/survey-library/commit/df846253ed0679af541faf7fcbad4496af56fb06)\n**yesterday** [880188840](https://github.com/surveyjs/survey-creator/commit/880188840a554d28ed54a2513025d3759cb1af85) · 25.12.2026 · library [5d29d1860](https://github.com/surveyjs/survey-library/commit/5d29d1860fce1c2dd9ede8bb719352fb73a1c0e5)\n**week** [bae9d9994](https://github.com/surveyjs/survey-creator/commit/bae9d999485541f53cf5e3e4b5d354477a106066) · 18.12.2026 · library [28eeb3c8a](https://github.com/surveyjs/survey-library/commit/28eeb3c8a93133973167b0eb87f639bd1424218c)\n**month** [b6eb4e787](https://github.com/surveyjs/survey-creator/commit/b6eb4e78727c4136d955e842f55ac267a0542227) · 26.11.2026 · library [09cfe4293](https://github.com/surveyjs/survey-library/commit/09cfe4293f07991064d99382b7b468ad96b271f8)"
+    },
+    {
+      "title": "survey-library commits since yesterday (2)",
+      "description": "[#12662](https://github.com/surveyjs/survey-library/pull/12662) fix(survey-core): ignore click order when scoring matrix checkboxes and multi-select imag…\n[#12657](https://github.com/surveyjs/survey-library/pull/12657) fix(survey-core): round() and trunc() with a precision return NaN for an empty value"
+    }
+  ],
+  "allowed_mentions": {
+    "parse": []
+  },
+  "attachments": [
+    {
+      "id": 0,
+      "filename": "overview.png"
+    },
+    {
+      "id": 1,
+      "filename": "core.md"
+    },
+    {
+      "id": 2,
+      "filename": "react.md"
+    },
+    {
+      "id": 3,
+      "filename": "vue3.md"
+    },
+    {
+      "id": 4,
+      "filename": "angular.md"
+    },
+    {
+      "id": 5,
+      "filename": "survey-creator-js.md"
+    },
+    {
+      "id": 6,
+      "filename": "results.tar.gz"
+    }
+  ]
+}
