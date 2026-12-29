@@ -1,0 +1,50 @@
+{
+  "content": "📊 survey-creator nightly\nrun: <https://github.com/surveyjs/surveyjs-performance-monitor/actions/runs/52437647953>",
+  "embeds": [
+    {
+      "title": "Builds",
+      "description": "**today** [1786f4a5a](https://github.com/surveyjs/survey-creator/commit/1786f4a5a0b6c5b4ecefdb80cb068bb2a0481c66) · 28.12.2026 · library [b726114dd](https://github.com/surveyjs/survey-library/commit/b726114ddc979c3585db1597ef613d4d8334d85b)\n**yesterday** [39545af8b](https://github.com/surveyjs/survey-creator/commit/39545af8b80f60b76bf3b6c65af8985257f654d0) · 27.12.2026 · library [69d150da8](https://github.com/surveyjs/survey-library/commit/69d150da8c6dabf32e7fd59f4f3b7316dbcdb103)\n**week** [d05559b9a](https://github.com/surveyjs/survey-creator/commit/d05559b9a0a6e0d86bcb926b9cbab1ecdd447304) · 21.12.2026 · library [e297fd681](https://github.com/surveyjs/survey-library/commit/e297fd681f50907ca216f0b00dce3fe292de5883)\n**month** [4765fcfe2](https://github.com/surveyjs/survey-creator/commit/4765fcfe220c8888864c6ab1dafc8bc8943e299e) · 27.11.2026 · library [64a5757ab](https://github.com/surveyjs/survey-library/commit/64a5757abeb973fb464603689d7290ee60f25fa7)"
+    },
+    {
+      "title": "Commits since yesterday (2)",
+      "description": "[#8332](https://github.com/surveyjs/survey-creator/pull/8332) fix: Preview and Theme tabs render on the server without a DOM\n[#8316](https://github.com/surveyjs/survey-creator/pull/8316) feat(designer): choice drag handles and choice rows like ranking items \\[library:12633\\] \\[a…"
+    },
+    {
+      "title": "survey-library commits since yesterday (15)",
+      "description": "[#12680](https://github.com/surveyjs/survey-library/pull/12680) fix(ranking): correct the rank dropdown during drag and selectToRank transitions\n[#12686](https://github.com/surveyjs/survey-library/pull/12686) feat(survey-core): the filter searches Yes/No answers by their displayed text\n[ccfead97e](https://github.com/surveyjs/survey-library/commit/ccfead97ee294dee99ac4add5ed07870d859578c) updated survey-library translation for master \\[azurepipelines skip\\]\n[#12685](https://github.com/surveyjs/survey-library/pull/12685) fix(survey-core): readable accessible names in the filter's condition editor\n[b9ce35d36](https://github.com/surveyjs/survey-library/commit/b9ce35d36a5ae6bda771d42a170915ff9693f0ad) Add Rich Text demo links\n[#12682](https://github.com/surveyjs/survey-library/pull/12682) perf(survey-core): find the names in a text with indexOf\n[5410df6d6](https://github.com/surveyjs/survey-library/commit/5410df6d688b3e7c028d44cb777ab0bcda85a3af) Merge branch 'master' of <https://github.com/surveyjs/survey-library>\n+8 more"
+    }
+  ],
+  "allowed_mentions": {
+    "parse": []
+  },
+  "attachments": [
+    {
+      "id": 0,
+      "filename": "overview.png"
+    },
+    {
+      "id": 1,
+      "filename": "core.md"
+    },
+    {
+      "id": 2,
+      "filename": "react.md"
+    },
+    {
+      "id": 3,
+      "filename": "vue3.md"
+    },
+    {
+      "id": 4,
+      "filename": "angular.md"
+    },
+    {
+      "id": 5,
+      "filename": "survey-creator-js.md"
+    },
+    {
+      "id": 6,
+      "filename": "results.tar.gz"
+    }
+  ]
+}
