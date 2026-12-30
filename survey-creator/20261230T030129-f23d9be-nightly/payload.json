@@ -1,0 +1,75 @@
+{
+  "content": "⚠️ survey-creator nightly\nrun: <https://github.com/surveyjs/surveyjs-performance-monitor/actions/runs/52667490071>",
+  "embeds": [
+    {
+      "title": "Builds",
+      "description": "**today** [f23d9be03](https://github.com/surveyjs/survey-creator/commit/f23d9be0361029d5cefb69996d3e126bc4a6ea5b) · 29.12.2026 · library [294e5f521](https://github.com/surveyjs/survey-library/commit/294e5f5216f9ebadd62cb300dd2f2d65d23c8a6a)\n**yesterday** [1786f4a5a](https://github.com/surveyjs/survey-creator/commit/1786f4a5a0b6c5b4ecefdb80cb068bb2a0481c66) · 28.12.2026 · library [b726114dd](https://github.com/surveyjs/survey-library/commit/b726114ddc979c3585db1597ef613d4d8334d85b)\n**week** [ea9ab9135](https://github.com/surveyjs/survey-creator/commit/ea9ab9135ee05b22f6caeafdf206016f5aeb5967) · 22.12.2026 · library [ba1c127ac](https://github.com/surveyjs/survey-library/commit/ba1c127ac119a985c2aa758d59a0b66bff0551ec)\n**month** [4765fcfe2](https://github.com/surveyjs/survey-creator/commit/4765fcfe220c8888864c6ab1dafc8bc8943e299e) · 27.11.2026 · library [c881972fd](https://github.com/surveyjs/survey-library/commit/c881972fd1d69372300e18b43218cd3dc69e00d0)"
+    },
+    {
+      "title": "Commits since yesterday (5)",
+      "description": "[#8329](https://github.com/surveyjs/survey-creator/pull/8329) feat(core): a question name has to be unique only inside its Dynamic Panel or matrix \\[lib…\n[c085bfd87](https://github.com/surveyjs/survey-creator/commit/c085bfd87de5bd7511b14b2645ddbc14f0ffadf1) updated survey-creator docs \\[azurepipelines skip\\]\n[22010898f](https://github.com/surveyjs/survey-creator/commit/22010898f4db6f1e4645b86e2d74565496c579da) Release: 3.6.0 \\[azurepipelines skip\\]\n[#8334](https://github.com/surveyjs/survey-creator/pull/8334) fix(designer): fade the hover fill of choice rows\n[#8317](https://github.com/surveyjs/survey-creator/pull/8317) feat(designer): add a choice from the \"new item\" row"
+    },
+    {
+      "title": "survey-library commits since yesterday (9)",
+      "description": "[#12641](https://github.com/surveyjs/survey-library/pull/12641) fix rich text italic clipping in items\n[#12642](https://github.com/surveyjs/survey-library/pull/12642) fix bold font setting\n[a7c737f44](https://github.com/surveyjs/survey-library/commit/a7c737f447266abc8a1aed94daa290bc7c7498a9) updated survey-library docs \\[azurepipelines skip\\]\n[#12665](https://github.com/surveyjs/survey-library/pull/12665) feat(survey-core): a question name has to be unique inside its record, not in the whole s…\n[a31ad5fc4](https://github.com/surveyjs/survey-library/commit/a31ad5fc49bc7114d926f53d0c084a530b7ed17a) updated survey-library docs \\[azurepipelines skip\\]\n[1bfb45834](https://github.com/surveyjs/survey-library/commit/1bfb45834732a0658b46226e3e47401db3d2e79b) Release: 3.6.0 \\[azurepipelines skip\\]\n[8d089b3e8](https://github.com/surveyjs/survey-library/commit/8d089b3e8ff22fc1cca77c783ad32dcbc0f175ce) Merge commit from fork\n[#12691](https://github.com/surveyjs/survey-library/pull/12691) fix ranking transitions\n[#12646](https://github.com/surveyjs/survey-library/pull/12646) Focus the rich text editor when toolbar button is clicked"
+    },
+    {
+      "title": "core",
+      "description": "**yesterday: build failed**\nthe build job failed",
+      "color": 14171198
+    },
+    {
+      "title": "react",
+      "description": "**yesterday: build failed**\nthe build job failed",
+      "color": 14171198
+    },
+    {
+      "title": "vue3",
+      "description": "**yesterday: build failed**\nthe build job failed",
+      "color": 14171198
+    },
+    {
+      "title": "angular",
+      "description": "**yesterday: build failed**\nthe build job failed",
+      "color": 14171198
+    },
+    {
+      "title": "survey-creator-js",
+      "description": "**yesterday: build failed**\nthe build job failed",
+      "color": 14171198
+    }
+  ],
+  "allowed_mentions": {
+    "parse": []
+  },
+  "attachments": [
+    {
+      "id": 0,
+      "filename": "overview.png"
+    },
+    {
+      "id": 1,
+      "filename": "core.md"
+    },
+    {
+      "id": 2,
+      "filename": "react.md"
+    },
+    {
+      "id": 3,
+      "filename": "vue3.md"
+    },
+    {
+      "id": 4,
+      "filename": "angular.md"
+    },
+    {
+      "id": 5,
+      "filename": "survey-creator-js.md"
+    },
+    {
+      "id": 6,
+      "filename": "results.tar.gz"
+    }
+  ]
+}
