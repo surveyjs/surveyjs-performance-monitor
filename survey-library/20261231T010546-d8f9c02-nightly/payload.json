@@ -1,0 +1,46 @@
+{
+  "content": "📊 survey-library nightly\nrun: <https://github.com/surveyjs/surveyjs-performance-monitor/actions/runs/52875773100>",
+  "embeds": [
+    {
+      "title": "Builds",
+      "description": "**today** [d8f9c02f8](https://github.com/surveyjs/survey-library/commit/d8f9c02f80462dd6a1e42df2a8d35ad282b48d7b) · 30.12.2026\n**yesterday** [294e5f521](https://github.com/surveyjs/survey-library/commit/294e5f5216f9ebadd62cb300dd2f2d65d23c8a6a) · 29.12.2026\n**week** [1940bbe2c](https://github.com/surveyjs/survey-library/commit/1940bbe2ccc689e0071ddb5d2ce3c0352f5e818b) · 23.12.2026\n**month** [828a6242b](https://github.com/surveyjs/survey-library/commit/828a6242b31ac2d2c3115ddd36409798a8d126d2) · 30.11.2026"
+    },
+    {
+      "title": "Commits since yesterday (12)",
+      "description": "[#12670](https://github.com/surveyjs/survey-library/pull/12670) feat(popup): an open popup follows its target on a scroll and keeps its side \\[creator:833…\n[#12707](https://github.com/surveyjs/survey-library/pull/12707) fix(survey-core): gotoName, choicesFromQuestion and server errors find a question by its …\n[#12706](https://github.com/surveyjs/survey-library/pull/12706) fix(survey-core): {panel.x} follows an edit of x in a panel, a detail panel and a composi…\n[#12704](https://github.com/surveyjs/survey-library/pull/12704) fix(survey-core): questions nested in a choice store their answers in the record of the s…\n[#12705](https://github.com/surveyjs/survey-library/pull/12705) fix(survey-core): comparing a date in an expression changes the stored date\n[#12696](https://github.com/surveyjs/survey-library/pull/12696) fix(bootstrap CSS adapter): render a check mark in Quick Filters\n[#12701](https://github.com/surveyjs/survey-library/pull/12701) fix(survey-core): events and auto-advance use the question that changed when questions sh…\n[#12699](https://github.com/surveyjs/survey-library/pull/12699) fix(survey-core): text validator with allowDigits: false finds a digit anywhere in the te…\n[#12698](https://github.com/surveyjs/survey-library/pull/12698) fix(survey-core): score a quiz answer typed with other Unicode code points as correct\n[#12703](https://github.com/surveyjs/survey-library/pull/12703) refactor(survey-core): the survey reads an answer from what holds the question's data\n[7613822fe](https://github.com/surveyjs/survey-library/commit/7613822fe6914dec0eec6759acaffb8a466a87ad) Merge branch 'master' of <https://github.com/surveyjs/survey-library>\n[fca51837e](https://github.com/surveyjs/survey-library/commit/fca51837eb677d3e900bc6ce898e2102f8cd8b68) Fix a typo in doccomments"
+    }
+  ],
+  "allowed_mentions": {
+    "parse": []
+  },
+  "attachments": [
+    {
+      "id": 0,
+      "filename": "overview.png"
+    },
+    {
+      "id": 1,
+      "filename": "core.md"
+    },
+    {
+      "id": 2,
+      "filename": "react.md"
+    },
+    {
+      "id": 3,
+      "filename": "survey-js-ui.md"
+    },
+    {
+      "id": 4,
+      "filename": "vue3.md"
+    },
+    {
+      "id": 5,
+      "filename": "angular.md"
+    },
+    {
+      "id": 6,
+      "filename": "results.tar.gz"
+    }
+  ]
+}
